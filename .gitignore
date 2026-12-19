@@ -28,3 +28,7 @@ Desktop.ini
 02_SQL_Data_Analysis/07_Customer_Retention_Analysis/Database/retention.db
 02_SQL_Data_Analysis/08_Product_Performance_Analysis/Dataset/olist.sqlite
 02_SQL_Data_Analysis/08_Product_Performance_Analysis/Database/products.db
+
+# Junk files from upstream dataset zips
+.Rhistory
+
