@@ -4,8 +4,8 @@
 
 ### 50 Data Analyst projects across 16 categories — Excel, SQL, Python, Statistics, Visualization, Power BI, Tableau, Databases, Cloud, Warehousing, ETL, Big Data, Advanced Analytics and a Capstone.
 
-![Progress](https://img.shields.io/badge/Progress-30%25-red?style=for-the-badge)
-![Projects](https://img.shields.io/badge/Projects-15%2F50-orange?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-32%25-red?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Projects-16%2F50-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -96,11 +96,11 @@ Every project is developed one at a time, validated (numbers cross-checked indep
 </details>
 
 <details>
-<summary><b>04. Statistics & Business Analysis</b> (0/3)</summary>
+<summary><b>04. Statistics & Business Analysis</b> (1/3)</summary>
 
 | # | Project | Status |
 |---|---|---|
-| 16 | A/B Testing Analysis | ⏳ Pending |
+| 16 | A/B Testing Analysis | ✅ Completed |
 | 17 | Customer Churn Statistical Analysis | ⏳ Pending |
 | 18 | Sales Forecasting Analysis | ⏳ Pending |
 
@@ -238,11 +238,11 @@ Every project is developed one at a time, validated (numbers cross-checked indep
 
 ## 📊 Progress
 
-- Completed: **15 / 50**
-- In progress: **Project 16 (Statistics category)**
-- Completion: **30%**
+- Completed: **16 / 50**
+- In progress: **Project 17**
+- Completion: **32%**
 
-![Progress Bar](https://progress-bar.xyz/30/?title=Completed&width=400)
+![Progress Bar](https://progress-bar.xyz/32/?title=Completed&width=400)
 
 ---
 

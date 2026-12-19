@@ -1,0 +1,34 @@
+{
+  "repo": "mobile-games-ab-testing-retention",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "cookie_cats.parquet",
+      "rows": 90189,
+      "bytes": 461720,
+      "columns": [
+        {
+          "column": "userid",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "version",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sum_gamerounds",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "retention_1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "retention_7",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
