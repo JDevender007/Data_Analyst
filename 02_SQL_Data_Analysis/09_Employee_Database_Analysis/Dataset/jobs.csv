@@ -1,0 +1,6 @@
+job_id,title,level,min_salary,max_salary
+1,Analyst,1,480000,700000
+2,Senior Analyst,2,700000,1000000
+3,Manager,3,1000000,1500000
+4,Senior Manager,4,1500000,2200000
+5,Director,5,2200000,3200000
