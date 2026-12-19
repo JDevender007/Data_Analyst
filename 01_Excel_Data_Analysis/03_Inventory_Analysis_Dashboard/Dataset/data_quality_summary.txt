@@ -1,0 +1,14 @@
+raw shape: 5,100 rows x 8 columns
+nulls in inventory_level: 53
+negative inventory_level: 11
+duplicate rows: 0
+unique store_id: 5,100 (rows: 5,100) -> not a usable store key
+unique store_name: 4,571 -> not a usable store key
+products: 500 | regions: 4
+date range: 2024-11-01 00:00:00 -> 2024-12-31 00:00:00
+rows excluded (null/negative stock): 64
+clean rows: 5,036
+total inventory value: 652,394,185.46
+units in stock: 2,586,975 | units sold: 1,252,744
+stock status counts: {'Healthy': 2138, 'Overstock': 1737, 'Understock': 1161}
+ABC (inventory value) product counts: {'A': 320, 'B': 110, 'C': 70}
