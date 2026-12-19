@@ -22,3 +22,5 @@ Desktop.ini
 01_Excel_Data_Analysis/01_Sales_Performance_Dashboard/Dataset/online_retail_ii.zip
 01_Excel_Data_Analysis/01_Sales_Performance_Dashboard/Dataset/online_retail_II.xlsx
 01_Excel_Data_Analysis/01_Sales_Performance_Dashboard/Dataset/cleaned_transactions.csv
+02_SQL_Data_Analysis/06_E-Commerce_Sales_Analysis/Dataset/olist.sqlite
+02_SQL_Data_Analysis/06_E-Commerce_Sales_Analysis/Database/ecommerce.db
