@@ -2,15 +2,15 @@
 
 # 📊 Data Analyst Projects
 
-### A structured collection of 50 Data Analyst projects — Excel, SQL, Python, Statistics, Data Visualization, Power BI, Tableau, Databases, Cloud Platforms, Data Warehousing, ETL, Big Data, and Business Intelligence.
+### 50 Data Analyst projects across 16 categories — Excel, SQL, Python, Statistics, Visualization, Power BI, Tableau, Databases, Cloud, Warehousing, ETL, Big Data, Advanced Analytics and a Capstone.
 
-![Progress](https://img.shields.io/badge/Progress-8%25-red?style=for-the-badge)
-![Projects](https://img.shields.io/badge/Projects-4%2F50-orange?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-2%25-red?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Projects-1%2F50-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
 <p>
   <a href="https://github.com/JDevender007"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
@@ -21,179 +21,50 @@
 
 ---
 
-## 📑 Table of Contents
-
-- [About](#-about)
-- [Repository Statistics](#-repository-statistics)
-- [Categories](#-categories)
-- [Technologies](#-technologies)
-- [Repository Structure](#-repository-structure)
-- [Project Roadmap](#-project-roadmap)
-- [Current Progress](#-current-progress)
-- [Skills Developed](#-skills-developed)
-- [Portfolio Workflow](#-portfolio-workflow)
-- [Goal](#-goal)
-- [Author](#-author)
-
----
-
 ## 📖 About
 
-This repository documents my journey of building **50 practical Data Analyst projects**, progressing from beginner-level data analysis to advanced business intelligence and enterprise data analytics.
+This repository documents 50 practical Data Analyst projects built to solve realistic business problems end to end: data collection, cleaning, transformation, exploratory and statistical analysis, SQL, visualization, dashboards, business intelligence, cloud analytics, data engineering and predictive analytics.
 
-Every project focuses on solving a practical business problem through data collection, data cleaning, data transformation, exploratory analysis, statistical analysis, visualization, dashboard development, and business insight generation.
+Every project is developed one at a time, validated (numbers cross-checked independently in SQL or code), documented with a professional README, and only then marked complete.
 
-The repository serves as a structured roadmap for developing industry-ready Data Analyst skills using **Microsoft Excel, SQL, Python, Power BI, Tableau, cloud platforms, data warehouses, ETL tools, and big data technologies**.
-
----
-
-## 📊 Repository Statistics
-
-| Item | Count |
-|---|---|
-| Categories | 16 |
-| Main Projects | 50 |
-| Completed Projects | 4 |
-| Projects in Progress | 0 |
-| **Total Projects** | **50** |
+**Restarted:** the portfolio is being rebuilt from Project 01 with the final category structure; progress below reflects only verified, completed work.
 
 ---
 
-## 📂 Categories
+## 📂 Categories (16) and Projects (50)
 
-| No. | Category | Projects |
+| # | Category | Projects |
 |---|---|---|
-| 01 | Excel Data Analysis | 5 |
-| 02 | SQL Data Analysis | 5 |
-| 03 | Python Data Analysis | 5 |
-| 04 | Statistics & Business Analysis | 3 |
-| 05 | Data Visualization | 3 |
-| 06 | Power BI | 5 |
-| 07 | Tableau | 3 |
-| 08 | Database Analysis | 3 |
-| 09 | Data Cleaning & Transformation | 3 |
-| 10 | Business Intelligence | 3 |
-| 11 | Cloud Data Analytics | 3 |
-| 12 | Data Warehousing | 2 |
-| 13 | ETL & Data Pipelines | 2 |
-| 14 | Big Data Analytics | 2 |
-| 15 | Advanced Analytics | 2 |
-| 16 | Capstone Projects | 1 |
-| | **Total** | **50** |
+| 01 | Excel Data Analysis | 01–05 |
+| 02 | SQL Data Analysis | 06–10 |
+| 03 | Python Data Analysis | 11–15 |
+| 04 | Statistics & Business Analysis | 16–18 |
+| 05 | Data Visualization | 19–21 |
+| 06 | Power BI | 22–26 |
+| 07 | Tableau | 27–29 |
+| 08 | Database Analysis | 30–32 |
+| 09 | Data Cleaning & Transformation | 33–35 |
+| 10 | Business Intelligence | 36–38 |
+| 11 | Cloud Data Analytics | 39–41 |
+| 12 | Data Warehousing | 42–43 |
+| 13 | ETL & Data Pipelines | 44–45 |
+| 14 | Big Data Analytics | 46–47 |
+| 15 | Advanced Analytics | 48–49 |
+| 16 | Capstone Projects | 50 |
 
 ---
 
-## 🛠 Technologies
-
-<table>
-<tr>
-<td valign="top" width="33%">
-
-**Programming**
-- Python
-- SQL
-
-**Spreadsheet Tools**
-- Microsoft Excel / Google Sheets
-- PivotTables & PivotCharts
-- XLOOKUP, INDEX MATCH
-- Conditional Formatting
-- Power Query
-- Excel Formulas & Dashboards
-
-**Python Data Analysis**
-- Pandas, NumPy
-- Matplotlib, Seaborn, Plotly
-- SciPy
-
-</td>
-<td valign="top" width="33%">
-
-**SQL**
-- MySQL, SQL Server, SQLite
-- SELECT, WHERE, GROUP BY, JOIN
-- CASE, Subqueries, CTEs
-- Window Functions, Stored Procedures
-- Database Design
-
-**Business Intelligence**
-- Power BI, Power BI Service
-- Tableau, Tableau Public
-- Microsoft Fabric
-- Power Query, DAX
-- Data Modeling, Measures, Relationships
-
-**Data Cleaning**
-- Excel Power Query, Pandas
-- SQL, OpenRefine
-
-</td>
-<td valign="top" width="33%">
-
-**Statistics**
-- Descriptive Statistics, Probability
-- Correlation & Regression Analysis
-- Hypothesis Testing
-
-**Cloud & Data Engineering**
-- Azure, AWS, Google Cloud Platform
-- Azure Synapse, AWS S3, BigQuery
-- Snowflake, Redshift
-- Apache Airflow, Azure Data Factory, dbt, Talend
-- Apache Spark, PySpark, Hadoop, Kafka
-
-**ML for Analytics**
-- Scikit-learn, XGBoost
-
-**Environment & Docs**
-- VS Code, Jupyter, Colab, Anaconda
-- Git, GitHub
-- Word, PowerPoint, Notion, Confluence
-
-</td>
-</tr>
-</table>
-
----
-
-## 📁 Repository Structure
-
-```text
-Data_Analyst/
-│
-├── 01_Excel_Data_Analysis/
-├── 02_SQL_Data_Analysis/
-├── 03_Python_Data_Analysis/
-├── 04_Statistics_Business_Analysis/
-├── 05_Data_Visualization/
-├── 06_Power_BI/
-├── 07_Tableau/
-├── 08_Database_Analysis/
-├── 09_Data_Cleaning_Transformation/
-├── 10_Business_Intelligence/
-├── 11_Cloud_Data_Analytics/
-├── 12_Data_Warehousing/
-├── 13_ETL_Data_Pipelines/
-├── 14_Big_Data_Analytics/
-├── 15_Advanced_Analytics/
-├── 16_Capstone_Projects/
-│
-└── README.md
-```
-
----
-
-## 📈 Project Roadmap
+## 🗺️ Roadmap
 
 <details>
-<summary><b>01. Excel Data Analysis</b> (4/5)</summary>
+<summary><b>01. Excel Data Analysis</b> (1/5)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 01 | Sales Performance Dashboard | ✅ Completed |
-| 02 | Customer Purchase Analysis | ✅ Completed |
-| 03 | Inventory Analysis Dashboard | ✅ Completed |
-| 04 | Employee Performance Analysis | ✅ Completed |
+| 02 | Customer Purchase Analysis | ⏳ Pending |
+| 03 | Inventory Analysis Dashboard | ⏳ Pending |
+| 04 | Employee Performance Analysis | ⏳ Pending |
 | 05 | Financial Expense Analysis | ⏳ Pending |
 
 </details>
@@ -201,7 +72,7 @@ Data_Analyst/
 <details>
 <summary><b>02. SQL Data Analysis</b> (0/5)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 06 | E-Commerce Sales Analysis | ⏳ Pending |
 | 07 | Customer Retention Analysis | ⏳ Pending |
@@ -214,7 +85,7 @@ Data_Analyst/
 <details>
 <summary><b>03. Python Data Analysis</b> (0/5)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 11 | Customer Purchase Behavior Analysis | ⏳ Pending |
 | 12 | E-Commerce Data Analysis | ⏳ Pending |
@@ -227,7 +98,7 @@ Data_Analyst/
 <details>
 <summary><b>04. Statistics & Business Analysis</b> (0/3)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 16 | A/B Testing Analysis | ⏳ Pending |
 | 17 | Customer Churn Statistical Analysis | ⏳ Pending |
@@ -238,7 +109,7 @@ Data_Analyst/
 <details>
 <summary><b>05. Data Visualization</b> (0/3)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 19 | Global Sales Visualization | ⏳ Pending |
 | 20 | COVID-19 Data Visualization | ⏳ Pending |
@@ -249,7 +120,7 @@ Data_Analyst/
 <details>
 <summary><b>06. Power BI</b> (0/5)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 22 | Executive Sales Dashboard | ⏳ Pending |
 | 23 | HR Analytics Dashboard | ⏳ Pending |
@@ -262,7 +133,7 @@ Data_Analyst/
 <details>
 <summary><b>07. Tableau</b> (0/3)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 27 | Superstore Analytics Dashboard | ⏳ Pending |
 | 28 | Customer Analytics Dashboard | ⏳ Pending |
@@ -273,7 +144,7 @@ Data_Analyst/
 <details>
 <summary><b>08. Database Analysis</b> (0/3)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 30 | Retail Database Analysis | ⏳ Pending |
 | 31 | Banking Database Analysis | ⏳ Pending |
@@ -284,7 +155,7 @@ Data_Analyst/
 <details>
 <summary><b>09. Data Cleaning & Transformation</b> (0/3)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 33 | Messy Retail Dataset Cleaning | ⏳ Pending |
 | 34 | Customer Data Quality Project | ⏳ Pending |
@@ -295,7 +166,7 @@ Data_Analyst/
 <details>
 <summary><b>10. Business Intelligence</b> (0/3)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 36 | Retail Business Intelligence System | ⏳ Pending |
 | 37 | Executive KPI Reporting System | ⏳ Pending |
@@ -306,7 +177,7 @@ Data_Analyst/
 <details>
 <summary><b>11. Cloud Data Analytics</b> (0/3)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 39 | Azure Sales Analytics | ⏳ Pending |
 | 40 | AWS Data Analytics Pipeline | ⏳ Pending |
@@ -317,7 +188,7 @@ Data_Analyst/
 <details>
 <summary><b>12. Data Warehousing</b> (0/2)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 42 | Snowflake Retail Data Warehouse | ⏳ Pending |
 | 43 | Enterprise Sales Data Warehouse | ⏳ Pending |
@@ -327,7 +198,7 @@ Data_Analyst/
 <details>
 <summary><b>13. ETL & Data Pipelines</b> (0/2)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 44 | Automated Sales ETL Pipeline | ⏳ Pending |
 | 45 | Airflow Business Data Pipeline | ⏳ Pending |
@@ -337,7 +208,7 @@ Data_Analyst/
 <details>
 <summary><b>14. Big Data Analytics</b> (0/2)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 46 | PySpark E-Commerce Analytics | ⏳ Pending |
 | 47 | Kafka Real-Time Sales Analytics | ⏳ Pending |
@@ -347,7 +218,7 @@ Data_Analyst/
 <details>
 <summary><b>15. Advanced Analytics</b> (0/2)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 48 | Customer Churn Prediction Analysis | ⏳ Pending |
 | 49 | Sales Demand Prediction Analysis | ⏳ Pending |
@@ -357,7 +228,7 @@ Data_Analyst/
 <details>
 <summary><b>16. Capstone Projects</b> (0/1)</summary>
 
-| # | Project Title | Status |
+| # | Project | Status |
 |---|---|---|
 | 50 | Enterprise Business Analytics Platform | ⏳ Pending |
 
@@ -365,153 +236,63 @@ Data_Analyst/
 
 ---
 
-## 📊 Current Progress
+## 📊 Progress
 
-| Category | Progress |
+- Completed: **1 / 50**
+- In progress: **Project 02**
+- Completion: **2%**
+
+![Progress Bar](https://progress-bar.xyz/2/?title=Completed&width=400)
+
+---
+
+## 🛠 Technology Stack
+
+| Area | Technologies |
 |---|---|
-| Excel Data Analysis | 4 / 5 |
-| SQL Data Analysis | 0 / 5 |
-| Python Data Analysis | 0 / 5 |
-| Statistics & Business Analysis | 0 / 3 |
-| Data Visualization | 0 / 3 |
-| Power BI | 0 / 5 |
-| Tableau | 0 / 3 |
-| Database Analysis | 0 / 3 |
-| Data Cleaning & Transformation | 0 / 3 |
-| Business Intelligence | 0 / 3 |
-| Cloud Data Analytics | 0 / 3 |
-| Data Warehousing | 0 / 2 |
-| ETL & Data Pipelines | 0 / 2 |
-| Big Data Analytics | 0 / 2 |
-| Advanced Analytics | 0 / 2 |
-| Capstone Projects | 0 / 1 |
-
-**Overall Progress**
-
-- Completed Projects: **4 / 50**
-- Remaining Projects: **46**
-- Completion: **8%**
-
-![Progress Bar](https://progress-bar.xyz/8/?title=Completed&width=400)
+| Programming | Python, SQL |
+| Spreadsheets | Excel, Google Sheets, PivotTables, Power Query, advanced formulas |
+| Databases | MySQL, PostgreSQL, SQL Server, SQLite |
+| Python | pandas, NumPy, Matplotlib, Seaborn, Plotly, SciPy, statsmodels, scikit-learn, XGBoost, Jupyter |
+| BI | Power BI, DAX, Tableau, Fabric |
+| Cloud | Azure (ADF, Synapse), AWS (S3, Redshift), BigQuery |
+| Warehousing | Snowflake, Redshift, BigQuery, Synapse |
+| Engineering | Airflow, dbt, Spark, PySpark, Kafka, ETL/ELT |
+| Documentation | Git, GitHub, Markdown, Notion, Word, PowerPoint |
 
 ---
 
-## 🎯 Skills Developed
+## 📁 Repository Structure
 
-<table>
-<tr>
-<td valign="top" width="33%">
-
-**Data Analysis**
-- Data Collection
-- Data Cleaning
-- Data Transformation
-- Exploratory Data Analysis
-- KPI Analysis
-- Business Analysis & Intelligence
-
-**Excel**
-- Advanced Excel, Power Query
-- PivotTables & PivotCharts
-- Dashboard Development
-
-</td>
-<td valign="top" width="33%">
-
-**SQL**
-- Query Development
-- Data Aggregation, Joins
-- Subqueries, CTEs
-- Window Functions
-- Database Analysis
-
-**Python**
-- Pandas, NumPy
-- Data Cleaning & EDA
-- Statistical Analysis
-- Visualization (Matplotlib, Seaborn, Plotly)
-
-</td>
-<td valign="top" width="33%">
-
-**Statistics**
-- Descriptive Statistics, Probability
-- Hypothesis Testing
-- Correlation & Regression
-- A/B Testing
-
-**Data Engineering Foundations**
-- ETL, Data Pipelines
-- Data Warehousing
-- Cloud Data Platforms
-- Big Data (Spark, Kafka)
-
-**Professional Skills**
-- Business Problem Solving
-- Data Storytelling & Reporting
-- Dashboard Design
-- Git & GitHub
-
-</td>
-</tr>
-</table>
-
----
-
-## 🏆 Portfolio Workflow
-
-This repository aims to demonstrate the complete Data Analyst workflow:
+Each project lives under its category folder, created only when the project starts:
 
 ```text
-Business Problem
-      ↓
-Data Collection
-      ↓
-Data Cleaning
-      ↓
-Data Transformation
-      ↓
-Exploratory Data Analysis
-      ↓
-Statistical Analysis
-      ↓
-SQL Analysis
-      ↓
-Data Visualization
-      ↓
-Dashboard Development
-      ↓
-Business Insights
-      ↓
-Business Recommendations
-      ↓
-Final Report
+Data_Analyst/
+├── README.md
+├── LICENSE
+├── .gitignore
+├── requirements.txt
+├── CONTRIBUTING.md
+├── 01_Excel_Data_Analysis/
+│   └── 01_Sales_Performance_Dashboard/
+├── 02_SQL_Data_Analysis/
+├── ...
+└── 16_Capstone_Projects/
 ```
 
 ---
 
-## 🚀 Goal
+## ✅ Quality Standard
 
-Build and publish **50 practical Data Analyst projects** that demonstrate strong technical, analytical, visualization, and business intelligence skills.
-
-The final portfolio will cover the complete progression from spreadsheet-based analysis to SQL, Python, Power BI, Tableau, cloud analytics, data warehousing, ETL, big data, and enterprise analytics.
+Every completed project must include: a defined business problem, a verified dataset, preserved raw data, a data dictionary, cleaning and analysis, validated calculations, a dashboard or report, documented insights, screenshots, a README and an updated root progress table.
 
 ---
 
 ## 👨‍💻 Author
 
-**Devender J**
-Data Analyst • Python Developer • AI & Machine Learning Enthusiast
+**Devender J** — Data Analyst • Python Developer • AI & ML Enthusiast
 
 <p>
   <a href="https://github.com/JDevender007"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/devender-j"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
 </p>
-
----
-
-<div align="center">
-
-⭐ Building 50 Data Analyst projects, progressing from Excel fundamentals to enterprise-level analytics.
-
-</div>

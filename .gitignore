@@ -2,7 +2,7 @@
 __pycache__/
 *.py[cod]
 .venv/
- *.egg-info/
+*.egg-info/
 
 # Jupyter
 .ipynb_checkpoints/
@@ -18,7 +18,7 @@ Thumbs.db
 Desktop.ini
 .DS_Store
 
-# Large raw/derived data - regenerate with the commands in the project README
-03_Inventory_Analysis_Dashboard/Dataset/online_retail_ii.zip
-03_Inventory_Analysis_Dashboard/Dataset/online_retail_II.xlsx
-03_Inventory_Analysis_Dashboard/Dataset/cleaned_transactions.csv
+# Large raw/derived data - regenerate with the commands in each project README
+01_Excel_Data_Analysis/01_Sales_Performance_Dashboard/Dataset/online_retail_ii.zip
+01_Excel_Data_Analysis/01_Sales_Performance_Dashboard/Dataset/online_retail_II.xlsx
+01_Excel_Data_Analysis/01_Sales_Performance_Dashboard/Dataset/cleaned_transactions.csv
