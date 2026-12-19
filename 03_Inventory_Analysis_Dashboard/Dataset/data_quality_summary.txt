@@ -1,0 +1,14 @@
+raw rows: 1,067,371
+raw columns: ['Invoice', 'StockCode', 'Description', 'Quantity', 'InvoiceDate', 'Price', 'Customer ID', 'Country']
+duplicates dropped: 34,335
+cancellation/return rows excluded from demand: 19,104
+rows missing stock_code/description dropped: 4,275
+non-product stock codes dropped: 4,444
+rows with quantity<=0 or price<=0 dropped: 1,727
+clean rows: 1,003,486
+clean date range: 2009-12-01 07:45:00 -> 2011-12-09 12:50:00
+unique stock codes: 4,737
+unique invoices: 39,568
+unique customers: 5,861 (missing customer_id rows: 226,845)
+total revenue: 19,675,940.59 GBP
+total units: 11,188,234

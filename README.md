@@ -4,8 +4,8 @@
 
 ### A structured collection of 50 Data Analyst projects — Excel, SQL, Python, Statistics, Data Visualization, Power BI, Tableau, Databases, Cloud Platforms, Data Warehousing, ETL, Big Data, and Business Intelligence.
 
-![Progress](https://img.shields.io/badge/Progress-4%25-red?style=for-the-badge)
-![Projects](https://img.shields.io/badge/Projects-2%2F50-orange?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-6%25-red?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Projects-3%2F50-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -53,7 +53,7 @@ The repository serves as a structured roadmap for developing industry-ready Data
 |---|---|
 | Categories | 16 |
 | Main Projects | 50 |
-| Completed Projects | 2 |
+| Completed Projects | 3 |
 | Projects in Progress | 0 |
 | **Total Projects** | **50** |
 
@@ -186,13 +186,13 @@ Data_Analyst/
 ## 📈 Project Roadmap
 
 <details>
-<summary><b>01. Excel Data Analysis</b> (2/5)</summary>
+<summary><b>01. Excel Data Analysis</b> (3/5)</summary>
 
 | # | Project Title | Status |
 |---|---|---|
 | 01 | Sales Performance Dashboard | ✅ Completed |
 | 02 | Customer Purchase Analysis | ✅ Completed |
-| 03 | Inventory Analysis Dashboard | ⏳ Pending |
+| 03 | Inventory Analysis Dashboard | ✅ Completed |
 | 04 | Employee Performance Analysis | ⏳ Pending |
 | 05 | Financial Expense Analysis | ⏳ Pending |
 
@@ -369,7 +369,7 @@ Data_Analyst/
 
 | Category | Progress |
 |---|---|
-| Excel Data Analysis | 2 / 5 |
+| Excel Data Analysis | 3 / 5 |
 | SQL Data Analysis | 0 / 5 |
 | Python Data Analysis | 0 / 5 |
 | Statistics & Business Analysis | 0 / 3 |
@@ -388,11 +388,11 @@ Data_Analyst/
 
 **Overall Progress**
 
-- Completed Projects: **2 / 50**
-- Remaining Projects: **48**
-- Completion: **4%**
+- Completed Projects: **3 / 50**
+- Remaining Projects: **47**
+- Completion: **6%**
 
-![Progress Bar](https://progress-bar.xyz/4/?title=Completed&width=400)
+![Progress Bar](https://progress-bar.xyz/6/?title=Completed&width=400)
 
 ---
 

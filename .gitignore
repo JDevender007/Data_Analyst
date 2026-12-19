@@ -17,3 +17,8 @@ __pycache__/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Large raw/derived data - regenerate with the commands in the project README
+03_Inventory_Analysis_Dashboard/Dataset/online_retail_ii.zip
+03_Inventory_Analysis_Dashboard/Dataset/online_retail_II.xlsx
+03_Inventory_Analysis_Dashboard/Dataset/cleaned_transactions.csv
