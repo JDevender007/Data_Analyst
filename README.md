@@ -4,8 +4,8 @@
 
 ### 50 Data Analyst projects across 16 categories — Excel, SQL, Python, Statistics, Visualization, Power BI, Tableau, Databases, Cloud, Warehousing, ETL, Big Data, Advanced Analytics and a Capstone.
 
-![Progress](https://img.shields.io/badge/Progress-12%25-red?style=for-the-badge)
-![Projects](https://img.shields.io/badge/Projects-6%2F50-orange?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-14%25-red?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Projects-7%2F50-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -70,12 +70,12 @@ Every project is developed one at a time, validated (numbers cross-checked indep
 </details>
 
 <details>
-<summary><b>02. SQL Data Analysis</b> (1/5)</summary>
+<summary><b>02. SQL Data Analysis</b> (2/5)</summary>
 
 | # | Project | Status |
 |---|---|---|
 | 06 | E-Commerce Sales Analysis | ✅ Completed |
-| 07 | Customer Retention Analysis | ⏳ Pending |
+| 07 | Customer Retention Analysis | ✅ Completed |
 | 08 | Product Performance Analysis | ⏳ Pending |
 | 09 | Employee Database Analysis | ⏳ Pending |
 | 10 | Banking Transaction Analysis | ⏳ Pending |
@@ -238,11 +238,11 @@ Every project is developed one at a time, validated (numbers cross-checked indep
 
 ## 📊 Progress
 
-- Completed: **6 / 50**
-- In progress: **Project 07**
-- Completion: **12%**
+- Completed: **7 / 50**
+- In progress: **Project 08**
+- Completion: **14%**
 
-![Progress Bar](https://progress-bar.xyz/12/?title=Completed&width=400)
+![Progress Bar](https://progress-bar.xyz/14/?title=Completed&width=400)
 
 ---
 
