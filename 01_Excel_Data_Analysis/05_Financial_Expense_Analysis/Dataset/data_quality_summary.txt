@@ -1,0 +1,10 @@
+raw shape: 369,928 rows x 10 columns
+exact duplicate rows removed: 38,472
+clean rows: 331,456
+negative amounts kept (refunds/adjustments): 14110
+missing supplier documents: 71,506
+period: 2023-01 -> 2024-12
+total amount: R$ 396,230,490.18
+deputies: 498 | parties: 20 | states: 27 | suppliers: 29434
+expense categories: {'Fuel': 116573, 'Air travel': 73953, 'Taxi / Tolls / Parking': 35750, 'Office support': 34812, 'Publicity': 26952, 'Food': 15655, 'Telecom': 13303, 'Vehicle rental': 12157, 'Ground travel': 1010, 'Security': 795, 'Other': 496}
+expense types: 19
