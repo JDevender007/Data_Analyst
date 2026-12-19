@@ -1,0 +1,707 @@
+employee_id,reason_code,day_code,uci_season_code,transport_expense,distance_km,service_years,age,workload_avg,hit_target,disciplinary_failure,education_code,children,social_drinker,social_smoker,pets,weight_kg,height_cm,bmi,absence_hours,month,reason_label,reason_group,day_name,education_label,season,age_group,bmi_class,hit_target_band,disciplinary_label
+11,26,3,1,289,36,13,33,239.554,97,0,1,2,1,0,1,90,172,30,4,07-Jul,Unjustified absence,Unjustified,Tuesday,High school,Summer,27-35,Obese,96-100,No
+36,0,3,1,118,13,18,50,239.554,97,1,1,1,1,0,0,98,178,31,0,07-Jul,Not specified,Not specified,Tuesday,High school,Summer,46-58,Obese,96-100,Yes
+3,23,4,1,179,51,18,38,239.554,97,0,1,0,1,0,0,89,170,31,2,07-Jul,Medical consultation,Administrative,Wednesday,High school,Summer,36-45,Obese,96-100,No
+7,7,5,1,279,5,14,39,239.554,97,0,1,2,1,1,0,68,168,24,4,07-Jul,Eye diseases,Medical,Thursday,High school,Summer,36-45,Normal,96-100,No
+11,23,5,1,289,36,13,33,239.554,97,0,1,2,1,0,1,90,172,30,2,07-Jul,Medical consultation,Administrative,Thursday,High school,Summer,27-35,Obese,96-100,No
+3,23,6,1,179,51,18,38,239.554,97,0,1,0,1,0,0,89,170,31,2,07-Jul,Medical consultation,Administrative,Friday,High school,Summer,36-45,Obese,96-100,No
+10,22,6,1,361,52,3,28,239.554,97,0,1,1,1,0,4,80,172,27,8,07-Jul,Patient follow-up,Administrative,Friday,High school,Summer,27-35,Overweight,96-100,No
+20,23,6,1,260,50,11,36,239.554,97,0,1,4,1,0,0,65,168,23,4,07-Jul,Medical consultation,Administrative,Friday,High school,Summer,36-45,Normal,96-100,No
+14,19,2,1,155,12,14,34,239.554,97,0,1,2,1,0,0,95,196,25,40,07-Jul,Injury and poisoning,Medical,Monday,High school,Summer,27-35,Overweight,96-100,No
+1,22,2,1,235,11,14,37,239.554,97,0,3,1,0,0,1,88,172,29,8,07-Jul,Patient follow-up,Administrative,Monday,Postgraduate,Summer,36-45,Overweight,96-100,No
+20,1,2,1,260,50,11,36,239.554,97,0,1,4,1,0,0,65,168,23,8,07-Jul,Infectious diseases,Medical,Monday,High school,Summer,36-45,Normal,96-100,No
+20,1,3,1,260,50,11,36,239.554,97,0,1,4,1,0,0,65,168,23,8,07-Jul,Infectious diseases,Medical,Tuesday,High school,Summer,36-45,Normal,96-100,No
+20,11,4,1,260,50,11,36,239.554,97,0,1,4,1,0,0,65,168,23,8,07-Jul,Digestive system,Medical,Wednesday,High school,Summer,36-45,Normal,96-100,No
+3,11,4,1,179,51,18,38,239.554,97,0,1,0,1,0,0,89,170,31,1,07-Jul,Digestive system,Medical,Wednesday,High school,Summer,36-45,Obese,96-100,No
+3,23,4,1,179,51,18,38,239.554,97,0,1,0,1,0,0,89,170,31,4,07-Jul,Medical consultation,Administrative,Wednesday,High school,Summer,36-45,Obese,96-100,No
+24,14,6,1,246,25,16,41,239.554,97,0,1,0,1,0,0,67,170,23,8,07-Jul,Genitourinary,Medical,Friday,High school,Summer,36-45,Normal,96-100,No
+3,21,2,1,179,51,18,38,239.554,97,0,1,0,1,0,0,89,170,31,8,07-Jul,Health-service factors,Medical,Monday,High school,Summer,36-45,Obese,96-100,No
+6,11,5,1,189,29,13,33,239.554,97,0,1,2,0,0,2,69,167,25,8,07-Jul,Digestive system,Medical,Thursday,High school,Summer,27-35,Overweight,96-100,No
+33,23,4,1,248,25,14,47,205.917,92,0,1,2,0,0,1,86,165,32,2,08-Aug,Medical consultation,Administrative,Wednesday,High school,Summer,46-58,Obese,91-95,No
+18,10,4,1,330,16,4,28,205.917,92,0,2,0,0,0,0,84,182,25,8,08-Aug,Respiratory system,Medical,Wednesday,Graduate,Summer,27-35,Overweight,91-95,No
+3,11,2,1,179,51,18,38,205.917,92,0,1,0,1,0,0,89,170,31,1,08-Aug,Digestive system,Medical,Monday,High school,Summer,36-45,Obese,91-95,No
+10,13,2,1,361,52,3,28,205.917,92,0,1,1,1,0,4,80,172,27,40,08-Aug,Musculoskeletal,Medical,Monday,High school,Summer,27-35,Overweight,91-95,No
+20,28,6,1,260,50,11,36,205.917,92,0,1,4,1,0,0,65,168,23,4,08-Aug,Dental consultation,Administrative,Friday,High school,Summer,36-45,Normal,91-95,No
+11,18,2,1,289,36,13,33,205.917,92,0,1,2,1,0,1,90,172,30,8,08-Aug,Symptoms / abnormal findings,Medical,Monday,High school,Summer,27-35,Obese,91-95,No
+10,25,2,1,361,52,3,28,205.917,92,0,1,1,1,0,4,80,172,27,7,08-Aug,Laboratory examination,Administrative,Monday,High school,Summer,27-35,Overweight,91-95,No
+11,23,3,1,289,36,13,33,205.917,92,0,1,2,1,0,1,90,172,30,1,08-Aug,Medical consultation,Administrative,Tuesday,High school,Summer,27-35,Obese,91-95,No
+30,28,4,1,157,27,6,29,205.917,92,0,1,0,1,1,0,75,185,22,4,08-Aug,Dental consultation,Administrative,Wednesday,High school,Summer,27-35,Normal,91-95,No
+11,18,4,1,289,36,13,33,205.917,92,0,1,2,1,0,1,90,172,30,8,08-Aug,Symptoms / abnormal findings,Medical,Wednesday,High school,Summer,27-35,Obese,91-95,No
+3,23,6,1,179,51,18,38,205.917,92,0,1,0,1,0,0,89,170,31,2,08-Aug,Medical consultation,Administrative,Friday,High school,Summer,36-45,Obese,91-95,No
+3,18,2,1,179,51,18,38,205.917,92,0,1,0,1,0,0,89,170,31,8,08-Aug,Symptoms / abnormal findings,Medical,Monday,High school,Summer,36-45,Obese,91-95,No
+2,18,5,1,235,29,12,48,205.917,92,0,1,1,0,1,5,88,163,33,8,08-Aug,Symptoms / abnormal findings,Medical,Thursday,High school,Summer,46-58,Obese,91-95,No
+1,23,5,1,235,11,14,37,205.917,92,0,3,1,0,0,1,88,172,29,4,08-Aug,Medical consultation,Administrative,Thursday,Postgraduate,Summer,36-45,Overweight,91-95,No
+2,18,2,1,235,29,12,48,205.917,92,0,1,1,0,1,5,88,163,33,8,08-Aug,Symptoms / abnormal findings,Medical,Monday,High school,Summer,46-58,Obese,91-95,No
+3,23,2,1,179,51,18,38,205.917,92,0,1,0,1,0,0,89,170,31,2,08-Aug,Medical consultation,Administrative,Monday,High school,Summer,36-45,Obese,91-95,No
+10,23,2,1,361,52,3,28,205.917,92,0,1,1,1,0,4,80,172,27,1,08-Aug,Medical consultation,Administrative,Monday,High school,Summer,27-35,Overweight,91-95,No
+11,24,3,1,289,36,13,33,205.917,92,0,1,2,1,0,1,90,172,30,8,08-Aug,Blood donation,Administrative,Tuesday,High school,Summer,27-35,Obese,91-95,No
+19,11,5,1,291,50,12,32,205.917,92,0,1,0,1,0,0,65,169,23,4,08-Aug,Digestive system,Medical,Thursday,High school,Summer,27-35,Normal,91-95,No
+2,28,6,1,235,29,12,48,205.917,92,0,1,1,0,1,5,88,163,33,8,08-Aug,Dental consultation,Administrative,Friday,High school,Summer,46-58,Obese,91-95,No
+20,23,6,1,260,50,11,36,205.917,92,0,1,4,1,0,0,65,168,23,4,08-Aug,Medical consultation,Administrative,Friday,High school,Summer,36-45,Normal,91-95,No
+27,23,3,1,184,42,7,27,241.476,92,0,1,0,0,0,0,58,167,21,2,09-Sep,Medical consultation,Administrative,Tuesday,High school,Autumn,27-35,Normal,91-95,No
+34,23,2,1,118,10,10,37,241.476,92,0,1,0,0,0,0,83,172,28,4,09-Sep,Medical consultation,Administrative,Monday,High school,Autumn,36-45,Overweight,91-95,No
+3,23,3,1,179,51,18,38,241.476,92,0,1,0,1,0,0,89,170,31,4,09-Sep,Medical consultation,Administrative,Tuesday,High school,Autumn,36-45,Obese,91-95,No
+5,19,3,1,235,20,13,43,241.476,92,0,1,1,1,0,0,106,167,38,8,09-Sep,Injury and poisoning,Medical,Tuesday,High school,Autumn,36-45,Obese,91-95,No
+14,23,4,1,155,12,14,34,241.476,92,0,1,2,1,0,0,95,196,25,2,09-Sep,Medical consultation,Administrative,Wednesday,High school,Autumn,27-35,Overweight,91-95,No
+34,23,2,1,118,10,10,37,241.476,92,0,1,0,0,0,0,83,172,28,3,09-Sep,Medical consultation,Administrative,Monday,High school,Autumn,36-45,Overweight,91-95,No
+3,23,3,1,179,51,18,38,241.476,92,0,1,0,1,0,0,89,170,31,3,09-Sep,Medical consultation,Administrative,Tuesday,High school,Autumn,36-45,Obese,91-95,No
+15,23,5,1,291,31,12,40,241.476,92,0,1,1,1,0,1,73,171,25,4,09-Sep,Medical consultation,Administrative,Thursday,High school,Autumn,36-45,Overweight,91-95,No
+20,22,6,1,260,50,11,36,241.476,92,0,1,4,1,0,0,65,168,23,8,09-Sep,Patient follow-up,Administrative,Friday,High school,Autumn,36-45,Normal,91-95,No
+15,14,2,4,291,31,12,40,241.476,92,0,1,1,1,0,1,73,171,25,32,09-Sep,Genitourinary,Medical,Monday,High school,Autumn,36-45,Overweight,91-95,No
+20,0,2,4,260,50,11,36,241.476,92,1,1,4,1,0,0,65,168,23,0,09-Sep,Not specified,Not specified,Monday,High school,Autumn,36-45,Normal,91-95,Yes
+29,0,2,4,225,26,9,28,241.476,92,1,1,1,0,0,2,69,169,24,0,09-Sep,Not specified,Not specified,Monday,High school,Autumn,27-35,Normal,91-95,Yes
+28,23,3,4,225,26,9,28,241.476,92,0,1,1,0,0,2,69,169,24,2,09-Sep,Medical consultation,Administrative,Tuesday,High school,Autumn,27-35,Normal,91-95,No
+34,23,3,4,118,10,10,37,241.476,92,0,1,0,0,0,0,83,172,28,2,09-Sep,Medical consultation,Administrative,Tuesday,High school,Autumn,36-45,Overweight,91-95,No
+11,0,3,4,289,36,13,33,241.476,92,1,1,2,1,0,1,90,172,30,0,09-Sep,Not specified,Not specified,Tuesday,High school,Autumn,27-35,Obese,91-95,Yes
+36,0,3,4,118,13,18,50,241.476,92,1,1,1,1,0,0,98,178,31,0,09-Sep,Not specified,Not specified,Tuesday,High school,Autumn,46-58,Obese,91-95,Yes
+28,18,4,4,225,26,9,28,241.476,92,0,1,1,0,0,2,69,169,24,3,09-Sep,Symptoms / abnormal findings,Medical,Wednesday,High school,Autumn,27-35,Normal,91-95,No
+3,23,4,4,179,51,18,38,241.476,92,0,1,0,1,0,0,89,170,31,3,09-Sep,Medical consultation,Administrative,Wednesday,High school,Autumn,36-45,Obese,91-95,No
+13,0,4,4,369,17,12,31,241.476,92,1,1,3,1,0,0,70,169,25,0,09-Sep,Not specified,Not specified,Wednesday,High school,Autumn,27-35,Overweight,91-95,Yes
+33,23,6,4,248,25,14,47,241.476,92,0,1,2,0,0,1,86,165,32,1,09-Sep,Medical consultation,Administrative,Friday,High school,Autumn,46-58,Obese,91-95,No
+3,23,6,4,179,51,18,38,241.476,92,0,1,0,1,0,0,89,170,31,3,09-Sep,Medical consultation,Administrative,Friday,High school,Autumn,36-45,Obese,91-95,No
+20,23,6,4,260,50,11,36,241.476,92,0,1,4,1,0,0,65,168,23,4,09-Sep,Medical consultation,Administrative,Friday,High school,Autumn,36-45,Normal,91-95,No
+3,23,3,4,179,51,18,38,253.465,93,0,1,0,1,0,0,89,170,31,3,10-Oct,Medical consultation,Administrative,Tuesday,High school,Autumn,36-45,Obese,91-95,No
+34,23,3,4,118,10,10,37,253.465,93,0,1,0,0,0,0,83,172,28,3,10-Oct,Medical consultation,Administrative,Tuesday,High school,Autumn,36-45,Overweight,91-95,No
+36,0,4,4,118,13,18,50,253.465,93,1,1,1,1,0,0,98,178,31,0,10-Oct,Not specified,Not specified,Wednesday,High school,Autumn,46-58,Obese,91-95,Yes
+22,23,5,4,179,26,9,30,253.465,93,0,3,0,0,0,0,56,171,19,1,10-Oct,Medical consultation,Administrative,Thursday,Postgraduate,Autumn,27-35,Normal,91-95,No
+3,23,6,4,179,51,18,38,253.465,93,0,1,0,1,0,0,89,170,31,3,10-Oct,Medical consultation,Administrative,Friday,High school,Autumn,36-45,Obese,91-95,No
+28,23,6,4,225,26,9,28,253.465,93,0,1,1,0,0,2,69,169,24,3,10-Oct,Medical consultation,Administrative,Friday,High school,Autumn,27-35,Normal,91-95,No
+28,23,4,4,225,26,9,28,253.465,93,0,1,1,0,0,2,69,169,24,2,10-Oct,Medical consultation,Administrative,Wednesday,High school,Autumn,27-35,Normal,91-95,No
+33,23,4,4,248,25,14,47,253.465,93,0,1,2,0,0,1,86,165,32,2,10-Oct,Medical consultation,Administrative,Wednesday,High school,Autumn,46-58,Obese,91-95,No
+15,23,5,4,291,31,12,40,253.465,93,0,1,1,1,0,1,73,171,25,5,10-Oct,Medical consultation,Administrative,Thursday,High school,Autumn,36-45,Overweight,91-95,No
+3,23,4,4,179,51,18,38,253.465,93,0,1,0,1,0,0,89,170,31,8,10-Oct,Medical consultation,Administrative,Wednesday,High school,Autumn,36-45,Obese,91-95,No
+28,23,4,4,225,26,9,28,253.465,93,0,1,1,0,0,2,69,169,24,3,10-Oct,Medical consultation,Administrative,Wednesday,High school,Autumn,27-35,Normal,91-95,No
+20,19,5,4,260,50,11,36,253.465,93,0,1,4,1,0,0,65,168,23,16,10-Oct,Injury and poisoning,Medical,Thursday,High school,Autumn,36-45,Normal,91-95,No
+15,14,3,4,291,31,12,40,253.465,93,0,1,1,1,0,1,73,171,25,8,10-Oct,Genitourinary,Medical,Tuesday,High school,Autumn,36-45,Overweight,91-95,No
+28,28,3,4,225,26,9,28,253.465,93,0,1,1,0,0,2,69,169,24,2,10-Oct,Dental consultation,Administrative,Tuesday,High school,Autumn,27-35,Normal,91-95,No
+11,26,4,4,289,36,13,33,253.465,93,0,1,2,1,0,1,90,172,30,8,10-Oct,Unjustified absence,Unjustified,Wednesday,High school,Autumn,27-35,Obese,91-95,No
+10,23,6,4,361,52,3,28,253.465,93,0,1,1,1,0,4,80,172,27,1,10-Oct,Medical consultation,Administrative,Friday,High school,Autumn,27-35,Overweight,91-95,No
+20,28,6,4,260,50,11,36,253.465,93,0,1,4,1,0,0,65,168,23,3,10-Oct,Dental consultation,Administrative,Friday,High school,Autumn,36-45,Normal,91-95,No
+3,23,5,4,179,51,18,38,306.345,93,0,1,0,1,0,0,89,170,31,1,11-Nov,Medical consultation,Administrative,Thursday,High school,Autumn,36-45,Obese,91-95,No
+28,23,4,4,225,26,9,28,306.345,93,0,1,1,0,0,2,69,169,24,1,11-Nov,Medical consultation,Administrative,Wednesday,High school,Autumn,27-35,Normal,91-95,No
+3,13,5,4,179,51,18,38,306.345,93,0,1,0,1,0,0,89,170,31,8,11-Nov,Musculoskeletal,Medical,Thursday,High school,Autumn,36-45,Obese,91-95,No
+17,21,5,4,179,22,17,40,306.345,93,0,2,2,0,1,0,63,170,22,8,11-Nov,Health-service factors,Medical,Thursday,Graduate,Autumn,36-45,Normal,91-95,No
+15,23,5,4,291,31,12,40,306.345,93,0,1,1,1,0,1,73,171,25,5,11-Nov,Medical consultation,Administrative,Thursday,High school,Autumn,36-45,Overweight,91-95,No
+14,10,2,4,155,12,14,34,306.345,93,0,1,2,1,0,0,95,196,25,32,11-Nov,Respiratory system,Medical,Monday,High school,Autumn,27-35,Overweight,91-95,No
+6,22,2,4,189,29,13,33,306.345,93,0,1,2,0,0,2,69,167,25,8,11-Nov,Patient follow-up,Administrative,Monday,High school,Autumn,27-35,Overweight,91-95,No
+15,14,2,4,291,31,12,40,306.345,93,0,1,1,1,0,1,73,171,25,40,11-Nov,Genitourinary,Medical,Monday,High school,Autumn,36-45,Overweight,91-95,No
+14,6,6,4,155,12,14,34,306.345,93,0,1,2,1,0,0,95,196,25,8,11-Nov,Nervous system,Medical,Friday,High school,Autumn,27-35,Overweight,91-95,No
+28,23,4,4,225,26,9,28,306.345,93,0,1,1,0,0,2,69,169,24,3,11-Nov,Medical consultation,Administrative,Wednesday,High school,Autumn,27-35,Normal,91-95,No
+17,21,4,4,179,22,17,40,306.345,93,0,2,2,0,1,0,63,170,22,8,11-Nov,Health-service factors,Medical,Wednesday,Graduate,Autumn,36-45,Normal,91-95,No
+28,13,6,4,225,26,9,28,306.345,93,0,1,1,0,0,2,69,169,24,3,11-Nov,Musculoskeletal,Medical,Friday,High school,Autumn,27-35,Normal,91-95,No
+20,28,6,4,260,50,11,36,306.345,93,0,1,4,1,0,0,65,168,23,4,11-Nov,Dental consultation,Administrative,Friday,High school,Autumn,36-45,Normal,91-95,No
+33,28,2,4,248,25,14,47,306.345,93,0,1,2,0,0,1,86,165,32,1,11-Nov,Dental consultation,Administrative,Monday,High school,Autumn,46-58,Obese,91-95,No
+28,28,3,4,225,26,9,28,306.345,93,0,1,1,0,0,2,69,169,24,3,11-Nov,Dental consultation,Administrative,Tuesday,High school,Autumn,27-35,Normal,91-95,No
+11,7,4,4,289,36,13,33,306.345,93,0,1,2,1,0,1,90,172,30,24,11-Nov,Eye diseases,Medical,Wednesday,High school,Autumn,27-35,Obese,91-95,No
+15,23,5,4,291,31,12,40,306.345,93,0,1,1,1,0,1,73,171,25,3,11-Nov,Medical consultation,Administrative,Thursday,High school,Autumn,36-45,Overweight,91-95,No
+33,23,3,4,248,25,14,47,261.306,97,0,1,2,0,0,1,86,165,32,1,12-Dec,Medical consultation,Administrative,Tuesday,High school,Winter,46-58,Obese,96-100,No
+34,19,3,4,118,10,10,37,261.306,97,0,1,0,0,0,0,83,172,28,64,12-Dec,Injury and poisoning,Medical,Tuesday,High school,Winter,36-45,Overweight,96-100,No
+36,23,4,4,118,13,18,50,261.306,97,0,1,1,1,0,0,98,178,31,2,12-Dec,Medical consultation,Administrative,Wednesday,High school,Winter,46-58,Obese,96-100,No
+1,26,4,4,235,11,14,37,261.306,97,0,3,1,0,0,1,88,172,29,8,12-Dec,Unjustified absence,Unjustified,Wednesday,Postgraduate,Winter,36-45,Overweight,96-100,No
+28,23,5,4,225,26,9,28,261.306,97,0,1,1,0,0,2,69,169,24,2,12-Dec,Medical consultation,Administrative,Thursday,High school,Winter,27-35,Normal,96-100,No
+20,26,6,4,260,50,11,36,261.306,97,0,1,4,1,0,0,65,168,23,8,12-Dec,Unjustified absence,Unjustified,Friday,High school,Winter,36-45,Normal,96-100,No
+34,19,3,4,118,10,10,37,261.306,97,0,1,0,0,0,0,83,172,28,56,12-Dec,Injury and poisoning,Medical,Tuesday,High school,Winter,36-45,Overweight,96-100,No
+10,22,4,4,361,52,3,28,261.306,97,0,1,1,1,0,4,80,172,27,8,12-Dec,Patient follow-up,Administrative,Wednesday,High school,Winter,27-35,Overweight,96-100,No
+28,28,5,4,225,26,9,28,261.306,97,0,1,1,0,0,2,69,169,24,3,12-Dec,Dental consultation,Administrative,Thursday,High school,Winter,27-35,Normal,96-100,No
+20,28,6,4,260,50,11,36,261.306,97,0,1,4,1,0,0,65,168,23,3,12-Dec,Dental consultation,Administrative,Friday,High school,Winter,36-45,Normal,96-100,No
+28,23,3,4,225,26,9,28,261.306,97,0,1,1,0,0,2,69,169,24,2,12-Dec,Medical consultation,Administrative,Tuesday,High school,Winter,27-35,Normal,96-100,No
+34,27,6,4,118,10,10,37,261.306,97,0,1,0,0,0,0,83,172,28,2,12-Dec,Physiotherapy,Administrative,Friday,High school,Winter,36-45,Overweight,96-100,No
+24,19,6,2,246,25,16,41,261.306,97,0,1,0,1,0,0,67,170,23,8,12-Dec,Injury and poisoning,Medical,Friday,High school,Winter,36-45,Normal,96-100,No
+28,23,6,2,225,26,9,28,261.306,97,0,1,1,0,0,2,69,169,24,2,12-Dec,Medical consultation,Administrative,Friday,High school,Winter,27-35,Normal,96-100,No
+28,23,4,2,225,26,9,28,308.593,95,0,1,1,0,0,2,69,169,24,1,01-Jan,Medical consultation,Administrative,Wednesday,High school,Winter,27-35,Normal,91-95,No
+34,19,2,2,118,10,10,37,308.593,95,0,1,0,0,0,0,83,172,28,1,01-Jan,Injury and poisoning,Medical,Monday,High school,Winter,36-45,Overweight,91-95,No
+34,27,3,2,118,10,10,37,308.593,95,0,1,0,0,0,0,83,172,28,1,01-Jan,Physiotherapy,Administrative,Tuesday,High school,Winter,36-45,Overweight,91-95,No
+14,18,3,2,155,12,14,34,308.593,95,0,1,2,1,0,0,95,196,25,8,01-Jan,Symptoms / abnormal findings,Medical,Tuesday,High school,Winter,27-35,Overweight,91-95,No
+28,27,4,2,225,26,9,28,308.593,95,0,1,1,0,0,2,69,169,24,2,01-Jan,Physiotherapy,Administrative,Wednesday,High school,Winter,27-35,Normal,91-95,No
+27,23,5,2,184,42,7,27,308.593,95,0,1,0,0,0,0,58,167,21,2,01-Jan,Medical consultation,Administrative,Thursday,High school,Winter,27-35,Normal,91-95,No
+28,28,5,2,225,26,9,28,308.593,95,0,1,1,0,0,2,69,169,24,2,01-Jan,Dental consultation,Administrative,Thursday,High school,Winter,27-35,Normal,91-95,No
+28,27,6,2,225,26,9,28,308.593,95,0,1,1,0,0,2,69,169,24,1,01-Jan,Physiotherapy,Administrative,Friday,High school,Winter,27-35,Normal,91-95,No
+34,27,2,2,118,10,10,37,308.593,95,0,1,0,0,0,0,83,172,28,2,01-Jan,Physiotherapy,Administrative,Monday,High school,Winter,36-45,Overweight,91-95,No
+28,27,3,2,225,26,9,28,308.593,95,0,1,1,0,0,2,69,169,24,2,01-Jan,Physiotherapy,Administrative,Tuesday,High school,Winter,27-35,Normal,91-95,No
+34,27,3,2,118,10,10,37,308.593,95,0,1,0,0,0,0,83,172,28,2,01-Jan,Physiotherapy,Administrative,Tuesday,High school,Winter,36-45,Overweight,91-95,No
+34,27,4,2,118,10,10,37,308.593,95,0,1,0,0,0,0,83,172,28,2,01-Jan,Physiotherapy,Administrative,Wednesday,High school,Winter,36-45,Overweight,91-95,No
+34,27,5,2,118,10,10,37,308.593,95,0,1,0,0,0,0,83,172,28,2,01-Jan,Physiotherapy,Administrative,Thursday,High school,Winter,36-45,Overweight,91-95,No
+34,27,6,2,118,10,10,37,308.593,95,0,1,0,0,0,0,83,172,28,2,01-Jan,Physiotherapy,Administrative,Friday,High school,Winter,36-45,Overweight,91-95,No
+22,18,3,2,179,26,9,30,308.593,95,0,3,0,0,0,0,56,171,19,8,01-Jan,Symptoms / abnormal findings,Medical,Tuesday,Postgraduate,Winter,27-35,Normal,91-95,No
+11,18,3,2,289,36,13,33,308.593,95,0,1,2,1,0,1,90,172,30,8,01-Jan,Symptoms / abnormal findings,Medical,Tuesday,High school,Winter,27-35,Obese,91-95,No
+34,27,2,2,118,10,10,37,308.593,95,0,1,0,0,0,0,83,172,28,0,01-Jan,Physiotherapy,Administrative,Monday,High school,Winter,36-45,Overweight,91-95,No
+28,23,3,2,225,26,9,28,308.593,95,0,1,1,0,0,2,69,169,24,1,01-Jan,Medical consultation,Administrative,Tuesday,High school,Winter,27-35,Normal,91-95,No
+11,22,5,2,289,36,13,33,308.593,95,0,1,2,1,0,1,90,172,30,3,01-Jan,Patient follow-up,Administrative,Thursday,High school,Winter,27-35,Obese,91-95,No
+27,23,6,2,184,42,7,27,302.585,99,0,1,0,0,0,0,58,167,21,1,02-Feb,Medical consultation,Administrative,Friday,High school,Winter,27-35,Normal,96-100,No
+24,1,4,2,246,25,16,41,302.585,99,0,1,0,1,0,0,67,170,23,8,02-Feb,Infectious diseases,Medical,Wednesday,High school,Winter,36-45,Normal,96-100,No
+3,11,4,2,179,51,18,38,302.585,99,0,1,0,1,0,0,89,170,31,8,02-Feb,Digestive system,Medical,Wednesday,High school,Winter,36-45,Obese,96-100,No
+14,28,5,2,155,12,14,34,302.585,99,0,1,2,1,0,0,95,196,25,2,02-Feb,Dental consultation,Administrative,Thursday,High school,Winter,27-35,Overweight,96-100,No
+6,23,5,2,189,29,13,33,302.585,99,0,1,2,0,0,2,69,167,25,8,02-Feb,Medical consultation,Administrative,Thursday,High school,Winter,27-35,Overweight,96-100,No
+20,28,6,2,260,50,11,36,302.585,99,0,1,4,1,0,0,65,168,23,2,02-Feb,Dental consultation,Administrative,Friday,High school,Winter,36-45,Normal,96-100,No
+11,22,6,2,289,36,13,33,302.585,99,0,1,2,1,0,1,90,172,30,8,02-Feb,Patient follow-up,Administrative,Friday,High school,Winter,27-35,Obese,96-100,No
+31,11,2,2,388,15,9,50,302.585,99,0,1,0,0,0,0,76,178,24,8,02-Feb,Digestive system,Medical,Monday,High school,Winter,46-58,Normal,96-100,No
+31,1,3,2,388,15,9,50,302.585,99,0,1,0,0,0,0,76,178,24,8,02-Feb,Infectious diseases,Medical,Tuesday,High school,Winter,46-58,Normal,96-100,No
+28,28,2,2,225,26,9,28,302.585,99,0,1,1,0,0,2,69,169,24,2,02-Feb,Dental consultation,Administrative,Monday,High school,Winter,27-35,Normal,96-100,No
+28,23,3,2,225,26,9,28,302.585,99,0,1,1,0,0,2,69,169,24,2,02-Feb,Medical consultation,Administrative,Tuesday,High school,Winter,27-35,Normal,96-100,No
+22,23,3,2,179,26,9,30,302.585,99,0,3,0,0,0,0,56,171,19,1,02-Feb,Medical consultation,Administrative,Tuesday,Postgraduate,Winter,27-35,Normal,96-100,No
+27,23,3,2,184,42,7,27,302.585,99,0,1,0,0,0,0,58,167,21,8,02-Feb,Medical consultation,Administrative,Tuesday,High school,Winter,27-35,Normal,96-100,No
+28,25,5,2,225,26,9,28,302.585,99,0,1,1,0,0,2,69,169,24,3,02-Feb,Laboratory examination,Administrative,Thursday,High school,Winter,27-35,Normal,96-100,No
+18,18,2,2,330,16,4,28,302.585,99,0,2,0,0,0,0,84,182,25,8,02-Feb,Symptoms / abnormal findings,Medical,Monday,Graduate,Winter,27-35,Overweight,96-100,No
+18,23,3,2,330,16,4,28,302.585,99,0,2,0,0,0,0,84,182,25,1,02-Feb,Medical consultation,Administrative,Tuesday,Graduate,Winter,27-35,Overweight,96-100,No
+28,23,4,2,225,26,9,28,302.585,99,0,1,1,0,0,2,69,169,24,1,02-Feb,Medical consultation,Administrative,Wednesday,High school,Winter,27-35,Normal,96-100,No
+6,19,5,2,189,29,13,33,302.585,99,0,1,2,0,0,2,69,167,25,8,02-Feb,Injury and poisoning,Medical,Thursday,High school,Winter,27-35,Overweight,96-100,No
+19,28,3,2,291,50,12,32,343.253,95,0,1,0,1,0,0,65,169,23,2,03-Mar,Dental consultation,Administrative,Tuesday,High school,Spring,27-35,Normal,91-95,No
+20,19,3,2,260,50,11,36,343.253,95,0,1,4,1,0,0,65,168,23,8,03-Mar,Injury and poisoning,Medical,Tuesday,High school,Spring,36-45,Normal,91-95,No
+30,19,3,2,157,27,6,29,343.253,95,0,1,0,1,1,0,75,185,22,3,03-Mar,Injury and poisoning,Medical,Tuesday,High school,Spring,27-35,Normal,91-95,No
+17,17,3,2,179,22,17,40,343.253,95,0,2,2,0,1,0,63,170,22,8,03-Mar,Congenital anomalies,Medical,Tuesday,Graduate,Spring,36-45,Normal,91-95,No
+15,22,4,2,291,31,12,40,343.253,95,0,1,1,1,0,1,73,171,25,8,03-Mar,Patient follow-up,Administrative,Wednesday,High school,Spring,36-45,Overweight,91-95,No
+20,13,4,2,260,50,11,36,343.253,95,0,1,4,1,0,0,65,168,23,8,03-Mar,Musculoskeletal,Medical,Wednesday,High school,Spring,36-45,Normal,91-95,No
+22,13,5,2,179,26,9,30,343.253,95,0,3,0,0,0,0,56,171,19,8,03-Mar,Musculoskeletal,Medical,Thursday,Postgraduate,Spring,27-35,Normal,91-95,No
+33,14,6,2,248,25,14,47,343.253,95,0,1,2,0,0,1,86,165,32,3,03-Mar,Genitourinary,Medical,Friday,High school,Spring,46-58,Obese,91-95,No
+20,13,6,2,260,50,11,36,343.253,95,0,1,4,1,0,0,65,168,23,40,03-Mar,Musculoskeletal,Medical,Friday,High school,Spring,36-45,Normal,91-95,No
+17,11,2,2,179,22,17,40,343.253,95,0,2,2,0,1,0,63,170,22,40,03-Mar,Digestive system,Medical,Monday,Graduate,Spring,36-45,Normal,91-95,No
+14,1,2,2,155,12,14,34,343.253,95,0,1,2,1,0,0,95,196,25,16,03-Mar,Infectious diseases,Medical,Monday,High school,Spring,27-35,Overweight,91-95,No
+20,26,2,2,260,50,11,36,343.253,95,0,1,4,1,0,0,65,168,23,16,03-Mar,Unjustified absence,Unjustified,Monday,High school,Spring,36-45,Normal,91-95,No
+14,13,3,2,155,12,14,34,343.253,95,0,1,2,1,0,0,95,196,25,8,03-Mar,Musculoskeletal,Medical,Tuesday,High school,Spring,27-35,Overweight,91-95,No
+11,6,5,2,289,36,13,33,343.253,95,0,1,2,1,0,1,90,172,30,8,03-Mar,Nervous system,Medical,Thursday,High school,Spring,27-35,Obese,91-95,No
+17,8,5,2,179,22,17,40,343.253,95,0,2,2,0,1,0,63,170,22,8,03-Mar,Ear diseases,Medical,Thursday,Graduate,Spring,36-45,Normal,91-95,No
+20,28,6,2,260,50,11,36,343.253,95,0,1,4,1,0,0,65,168,23,4,03-Mar,Dental consultation,Administrative,Friday,High school,Spring,36-45,Normal,91-95,No
+28,23,6,2,225,26,9,28,343.253,95,0,1,1,0,0,2,69,169,24,1,03-Mar,Medical consultation,Administrative,Friday,High school,Spring,27-35,Normal,91-95,No
+7,14,2,2,279,5,14,39,343.253,95,0,1,2,1,1,0,68,168,24,8,03-Mar,Genitourinary,Medical,Monday,High school,Spring,36-45,Normal,91-95,No
+3,13,3,2,179,51,18,38,343.253,95,0,1,0,1,0,0,89,170,31,24,03-Mar,Musculoskeletal,Medical,Tuesday,High school,Spring,36-45,Obese,91-95,No
+28,23,4,2,225,26,9,28,343.253,95,0,1,1,0,0,2,69,169,24,2,03-Mar,Medical consultation,Administrative,Wednesday,High school,Spring,27-35,Normal,91-95,No
+28,11,2,3,225,26,9,28,343.253,95,0,1,1,0,0,2,69,169,24,8,03-Mar,Digestive system,Medical,Monday,High school,Spring,27-35,Normal,91-95,No
+22,13,2,3,179,26,9,30,343.253,95,0,3,0,0,0,0,56,171,19,1,03-Mar,Musculoskeletal,Medical,Monday,Postgraduate,Spring,27-35,Normal,91-95,No
+28,11,3,3,225,26,9,28,343.253,95,0,1,1,0,0,2,69,169,24,8,03-Mar,Digestive system,Medical,Tuesday,High school,Spring,27-35,Normal,91-95,No
+28,11,4,3,225,26,9,28,343.253,95,0,1,1,0,0,2,69,169,24,16,03-Mar,Digestive system,Medical,Wednesday,High school,Spring,27-35,Normal,91-95,No
+3,13,4,3,179,51,18,38,343.253,95,0,1,0,1,0,0,89,170,31,3,03-Mar,Musculoskeletal,Medical,Wednesday,High school,Spring,36-45,Obese,91-95,No
+7,14,5,3,279,5,14,39,343.253,95,0,1,2,1,1,0,68,168,24,16,03-Mar,Genitourinary,Medical,Thursday,High school,Spring,36-45,Normal,91-95,No
+28,28,6,3,225,26,9,28,343.253,95,0,1,1,0,0,2,69,169,24,2,03-Mar,Dental consultation,Administrative,Friday,High school,Spring,27-35,Normal,91-95,No
+33,14,6,3,248,25,14,47,343.253,95,0,1,2,0,0,1,86,165,32,3,03-Mar,Genitourinary,Medical,Friday,High school,Spring,46-58,Obese,91-95,No
+28,28,2,3,225,26,9,28,343.253,95,0,1,1,0,0,2,69,169,24,1,03-Mar,Dental consultation,Administrative,Monday,High school,Spring,27-35,Normal,91-95,No
+15,28,4,3,291,31,12,40,326.452,96,0,1,1,1,0,1,73,171,25,1,04-Apr,Dental consultation,Administrative,Wednesday,High school,Spring,36-45,Overweight,96-100,No
+28,23,4,3,225,26,9,28,326.452,96,0,1,1,0,0,2,69,169,24,1,04-Apr,Medical consultation,Administrative,Wednesday,High school,Spring,27-35,Normal,96-100,No
+14,28,3,3,155,12,14,34,326.452,96,0,1,2,1,0,0,95,196,25,1,04-Apr,Dental consultation,Administrative,Tuesday,High school,Spring,27-35,Overweight,96-100,No
+24,13,4,3,246,25,16,41,326.452,96,0,1,0,1,0,0,67,170,23,24,04-Apr,Musculoskeletal,Medical,Wednesday,High school,Spring,36-45,Normal,96-100,No
+14,23,5,3,155,12,14,34,326.452,96,0,1,2,1,0,0,95,196,25,1,04-Apr,Medical consultation,Administrative,Thursday,High school,Spring,27-35,Overweight,96-100,No
+28,28,6,3,225,26,9,28,326.452,96,0,1,1,0,0,2,69,169,24,2,04-Apr,Dental consultation,Administrative,Friday,High school,Spring,27-35,Normal,96-100,No
+20,28,6,3,260,50,11,36,326.452,96,0,1,4,1,0,0,65,168,23,4,04-Apr,Dental consultation,Administrative,Friday,High school,Spring,36-45,Normal,96-100,No
+3,13,4,3,179,51,18,38,326.452,96,0,1,0,1,0,0,89,170,31,24,04-Apr,Musculoskeletal,Medical,Wednesday,High school,Spring,36-45,Obese,96-100,No
+36,23,5,3,118,13,18,50,326.452,96,0,1,1,1,0,0,98,178,31,1,04-Apr,Medical consultation,Administrative,Thursday,High school,Spring,46-58,Obese,96-100,No
+15,23,6,3,291,31,12,40,326.452,96,0,1,1,1,0,1,73,171,25,3,04-Apr,Medical consultation,Administrative,Friday,High school,Spring,36-45,Overweight,96-100,No
+24,14,6,3,246,25,16,41,326.452,96,0,1,0,1,0,0,67,170,23,8,04-Apr,Genitourinary,Medical,Friday,High school,Spring,36-45,Normal,96-100,No
+15,28,6,3,291,31,12,40,326.452,96,0,1,1,1,0,1,73,171,25,1,04-Apr,Dental consultation,Administrative,Friday,High school,Spring,36-45,Overweight,96-100,No
+33,28,6,3,248,25,14,47,326.452,96,0,1,2,0,0,1,86,165,32,8,04-Apr,Dental consultation,Administrative,Friday,High school,Spring,46-58,Obese,96-100,No
+20,19,6,3,260,50,11,36,326.452,96,0,1,4,1,0,0,65,168,23,56,04-Apr,Injury and poisoning,Medical,Friday,High school,Spring,36-45,Normal,96-100,No
+11,19,3,3,289,36,13,33,326.452,96,0,1,2,1,0,1,90,172,30,8,04-Apr,Injury and poisoning,Medical,Tuesday,High school,Spring,27-35,Obese,96-100,No
+14,12,4,3,155,12,14,34,326.452,96,0,1,2,1,0,0,95,196,25,24,04-Apr,Skin diseases,Medical,Wednesday,High school,Spring,27-35,Overweight,96-100,No
+23,19,4,3,378,49,11,36,326.452,96,0,1,2,0,1,4,65,174,21,8,04-Apr,Injury and poisoning,Medical,Wednesday,High school,Spring,36-45,Normal,96-100,No
+11,13,5,3,289,36,13,33,326.452,96,0,1,2,1,0,1,90,172,30,16,04-Apr,Musculoskeletal,Medical,Thursday,High school,Spring,27-35,Obese,96-100,No
+1,7,6,3,235,11,14,37,326.452,96,0,3,1,0,0,1,88,172,29,3,04-Apr,Eye diseases,Medical,Friday,Postgraduate,Spring,36-45,Overweight,96-100,No
+2,0,2,3,235,29,12,48,326.452,96,1,1,1,0,1,5,88,163,33,0,04-Apr,Not specified,Not specified,Monday,High school,Spring,46-58,Obese,96-100,Yes
+11,13,4,3,289,36,13,33,378.884,92,0,1,2,1,0,1,90,172,30,8,05-May,Musculoskeletal,Medical,Wednesday,High school,Spring,27-35,Obese,91-95,No
+14,28,5,3,155,12,14,34,378.884,92,0,1,2,1,0,0,95,196,25,2,05-May,Dental consultation,Administrative,Thursday,High school,Spring,27-35,Overweight,91-95,No
+14,28,2,3,155,12,14,34,378.884,92,0,1,2,1,0,0,95,196,25,1,05-May,Dental consultation,Administrative,Monday,High school,Spring,27-35,Overweight,91-95,No
+3,18,3,3,179,51,18,38,378.884,92,0,1,0,1,0,0,89,170,31,8,05-May,Symptoms / abnormal findings,Medical,Tuesday,High school,Spring,36-45,Obese,91-95,No
+28,19,3,3,225,26,9,28,378.884,92,0,1,1,0,0,2,69,169,24,8,05-May,Injury and poisoning,Medical,Tuesday,High school,Spring,27-35,Normal,91-95,No
+27,7,4,3,184,42,7,27,378.884,92,0,1,0,0,0,0,58,167,21,4,05-May,Eye diseases,Medical,Wednesday,High school,Spring,27-35,Normal,91-95,No
+14,28,2,3,155,12,14,34,378.884,92,0,1,2,1,0,0,95,196,25,2,05-May,Dental consultation,Administrative,Monday,High school,Spring,27-35,Overweight,91-95,No
+3,12,3,3,179,51,18,38,378.884,92,0,1,0,1,0,0,89,170,31,1,05-May,Skin diseases,Medical,Tuesday,High school,Spring,36-45,Obese,91-95,No
+11,13,4,3,289,36,13,33,378.884,92,0,1,2,1,0,1,90,172,30,24,05-May,Musculoskeletal,Medical,Wednesday,High school,Spring,27-35,Obese,91-95,No
+7,0,4,3,279,5,14,39,378.884,92,1,1,2,1,1,0,68,168,24,0,05-May,Not specified,Not specified,Wednesday,High school,Spring,36-45,Normal,91-95,Yes
+18,0,4,3,330,16,4,28,378.884,92,1,2,0,0,0,0,84,182,25,0,05-May,Not specified,Not specified,Wednesday,Graduate,Spring,27-35,Overweight,91-95,Yes
+23,0,4,3,378,49,11,36,378.884,92,1,1,2,0,1,4,65,174,21,0,05-May,Not specified,Not specified,Wednesday,High school,Spring,36-45,Normal,91-95,Yes
+31,0,4,3,388,15,9,50,378.884,92,1,1,0,0,0,0,76,178,24,0,05-May,Not specified,Not specified,Wednesday,High school,Spring,46-58,Normal,91-95,Yes
+3,11,3,3,179,51,18,38,378.884,92,0,1,0,1,0,0,89,170,31,1,05-May,Digestive system,Medical,Tuesday,High school,Spring,36-45,Obese,91-95,No
+36,13,4,3,118,13,18,50,378.884,92,0,1,1,1,0,0,98,178,31,24,05-May,Musculoskeletal,Medical,Wednesday,High school,Spring,46-58,Obese,91-95,No
+10,22,6,3,361,52,3,28,378.884,92,0,1,1,1,0,4,80,172,27,8,05-May,Patient follow-up,Administrative,Friday,High school,Spring,27-35,Overweight,91-95,No
+24,19,2,3,246,25,16,41,377.55,94,0,1,0,1,0,0,67,170,23,8,06-Jun,Injury and poisoning,Medical,Monday,High school,Summer,36-45,Normal,91-95,No
+10,22,2,3,361,52,3,28,377.55,94,0,1,1,1,0,4,80,172,27,8,06-Jun,Patient follow-up,Administrative,Monday,High school,Summer,27-35,Overweight,91-95,No
+24,10,3,3,246,25,16,41,377.55,94,0,1,0,1,0,0,67,170,23,24,06-Jun,Respiratory system,Medical,Tuesday,High school,Summer,36-45,Normal,91-95,No
+15,23,5,3,291,31,12,40,377.55,94,0,1,1,1,0,1,73,171,25,4,06-Jun,Medical consultation,Administrative,Thursday,High school,Summer,36-45,Overweight,91-95,No
+24,10,6,3,246,25,16,41,377.55,94,0,1,0,1,0,0,67,170,23,8,06-Jun,Respiratory system,Medical,Friday,High school,Summer,36-45,Normal,91-95,No
+3,11,2,3,179,51,18,38,377.55,94,0,1,0,1,0,0,89,170,31,8,06-Jun,Digestive system,Medical,Monday,High school,Summer,36-45,Obese,91-95,No
+14,23,2,3,155,12,14,34,377.55,94,0,1,2,1,0,0,95,196,25,4,06-Jun,Medical consultation,Administrative,Monday,High school,Summer,27-35,Overweight,91-95,No
+24,10,2,3,246,25,16,41,377.55,94,0,1,0,1,0,0,67,170,23,8,06-Jun,Respiratory system,Medical,Monday,High school,Summer,36-45,Normal,91-95,No
+36,13,4,3,118,13,18,50,377.55,94,0,1,1,1,0,0,98,178,31,8,06-Jun,Musculoskeletal,Medical,Wednesday,High school,Summer,46-58,Obese,91-95,No
+1,13,6,3,235,11,14,37,377.55,94,0,3,1,0,0,1,88,172,29,16,06-Jun,Musculoskeletal,Medical,Friday,Postgraduate,Summer,36-45,Overweight,91-95,No
+36,23,3,3,118,13,18,50,377.55,94,0,1,1,1,0,0,98,178,31,1,06-Jun,Medical consultation,Administrative,Tuesday,High school,Summer,46-58,Obese,91-95,No
+36,13,4,3,118,13,18,50,377.55,94,0,1,1,1,0,0,98,178,31,80,06-Jun,Musculoskeletal,Medical,Wednesday,High school,Summer,46-58,Obese,91-95,No
+23,22,5,3,378,49,11,36,377.55,94,0,1,2,0,1,4,65,174,21,8,06-Jun,Patient follow-up,Administrative,Thursday,High school,Summer,36-45,Normal,91-95,No
+3,11,6,3,179,51,18,38,377.55,94,0,1,0,1,0,0,89,170,31,2,06-Jun,Digestive system,Medical,Friday,High school,Summer,36-45,Obese,91-95,No
+32,28,2,1,289,48,29,49,377.55,94,0,1,0,0,0,2,108,172,36,2,06-Jun,Dental consultation,Administrative,Monday,High school,Summer,46-58,Obese,91-95,No
+28,28,5,1,225,26,9,28,377.55,94,0,1,1,0,0,2,69,169,24,2,06-Jun,Dental consultation,Administrative,Thursday,High school,Summer,27-35,Normal,91-95,No
+14,19,3,1,155,12,14,34,275.312,98,0,1,2,1,0,0,95,196,25,16,07-Jul,Injury and poisoning,Medical,Tuesday,High school,Summer,27-35,Overweight,96-100,No
+36,1,4,1,118,13,18,50,275.312,98,0,1,1,1,0,0,98,178,31,8,07-Jul,Infectious diseases,Medical,Wednesday,High school,Summer,46-58,Obese,96-100,No
+34,5,6,1,118,10,10,37,275.312,98,0,1,0,0,0,0,83,172,28,8,07-Jul,Mental disorders,Medical,Friday,High school,Summer,36-45,Overweight,96-100,No
+34,26,6,1,118,10,10,37,275.312,98,0,1,0,0,0,0,83,172,28,4,07-Jul,Unjustified absence,Unjustified,Friday,High school,Summer,36-45,Overweight,96-100,No
+18,26,3,1,330,16,4,28,275.312,98,0,2,0,0,0,0,84,182,25,8,07-Jul,Unjustified absence,Unjustified,Tuesday,Graduate,Summer,27-35,Overweight,96-100,No
+22,18,5,1,179,26,9,30,275.312,98,0,3,0,0,0,0,56,171,19,8,07-Jul,Symptoms / abnormal findings,Medical,Thursday,Postgraduate,Summer,27-35,Normal,96-100,No
+14,25,6,1,155,12,14,34,275.312,98,0,1,2,1,0,0,95,196,25,2,07-Jul,Laboratory examination,Administrative,Friday,High school,Summer,27-35,Overweight,96-100,No
+18,1,2,1,330,16,4,28,275.312,98,0,2,0,0,0,0,84,182,25,8,07-Jul,Infectious diseases,Medical,Monday,Graduate,Summer,27-35,Overweight,96-100,No
+18,1,3,1,330,16,4,28,275.312,98,0,2,0,0,0,0,84,182,25,8,07-Jul,Infectious diseases,Medical,Tuesday,Graduate,Summer,27-35,Overweight,96-100,No
+30,25,2,1,157,27,6,29,275.312,98,0,1,0,1,1,0,75,185,22,3,07-Jul,Laboratory examination,Administrative,Monday,High school,Summer,27-35,Normal,96-100,No
+10,22,3,1,361,52,3,28,275.312,98,0,1,1,1,0,4,80,172,27,8,07-Jul,Patient follow-up,Administrative,Tuesday,High school,Summer,27-35,Overweight,96-100,No
+11,26,4,1,289,36,13,33,275.312,98,0,1,2,1,0,1,90,172,30,8,07-Jul,Unjustified absence,Unjustified,Wednesday,High school,Summer,27-35,Obese,96-100,No
+3,26,5,1,179,51,18,38,275.312,98,0,1,0,1,0,0,89,170,31,8,07-Jul,Unjustified absence,Unjustified,Thursday,High school,Summer,36-45,Obese,96-100,No
+11,19,2,1,289,36,13,33,275.312,98,0,1,2,1,0,1,90,172,30,32,07-Jul,Injury and poisoning,Medical,Monday,High school,Summer,27-35,Obese,96-100,No
+11,19,5,1,289,36,13,33,275.312,98,0,1,2,1,0,1,90,172,30,8,07-Jul,Injury and poisoning,Medical,Thursday,High school,Summer,27-35,Obese,96-100,No
+20,0,5,1,260,50,11,36,275.312,98,1,1,4,1,0,0,65,168,23,0,07-Jul,Not specified,Not specified,Thursday,High school,Summer,36-45,Normal,96-100,Yes
+11,19,6,1,289,36,13,33,265.615,94,0,1,2,1,0,1,90,172,30,8,08-Aug,Injury and poisoning,Medical,Friday,High school,Summer,27-35,Obese,91-95,No
+30,19,6,1,157,27,6,29,265.615,94,0,1,0,1,1,0,75,185,22,3,08-Aug,Injury and poisoning,Medical,Friday,High school,Summer,27-35,Normal,91-95,No
+11,23,2,1,289,36,13,33,265.615,94,0,1,2,1,0,1,90,172,30,1,08-Aug,Medical consultation,Administrative,Monday,High school,Summer,27-35,Obese,91-95,No
+9,18,3,1,228,14,16,58,265.615,94,0,1,2,0,0,1,65,172,22,8,08-Aug,Symptoms / abnormal findings,Medical,Tuesday,High school,Summer,46-58,Normal,91-95,No
+26,13,5,1,300,26,13,43,265.615,94,0,1,2,1,1,1,77,175,25,1,08-Aug,Musculoskeletal,Medical,Thursday,High school,Summer,36-45,Overweight,91-95,No
+26,14,5,1,300,26,13,43,265.615,94,0,1,2,1,1,1,77,175,25,2,08-Aug,Genitourinary,Medical,Thursday,High school,Summer,36-45,Overweight,91-95,No
+20,28,6,1,260,50,11,36,265.615,94,0,1,4,1,0,0,65,168,23,4,08-Aug,Dental consultation,Administrative,Friday,High school,Summer,36-45,Normal,91-95,No
+11,23,3,1,289,36,13,33,265.615,94,0,1,2,1,0,1,90,172,30,4,08-Aug,Medical consultation,Administrative,Tuesday,High school,Summer,27-35,Obese,91-95,No
+33,23,4,1,248,25,14,47,265.615,94,0,1,2,0,0,1,86,165,32,1,08-Aug,Medical consultation,Administrative,Wednesday,High school,Summer,46-58,Obese,91-95,No
+21,11,5,1,268,11,8,33,265.615,94,0,2,0,0,0,0,79,178,25,8,08-Aug,Digestive system,Medical,Thursday,Graduate,Summer,27-35,Overweight,91-95,No
+22,23,5,1,179,26,9,30,265.615,94,0,3,0,0,0,0,56,171,19,1,08-Aug,Medical consultation,Administrative,Thursday,Postgraduate,Summer,27-35,Normal,91-95,No
+36,13,5,1,118,13,18,50,265.615,94,0,1,1,1,0,0,98,178,31,3,08-Aug,Musculoskeletal,Medical,Thursday,High school,Summer,46-58,Obese,91-95,No
+33,25,2,1,248,25,14,47,265.615,94,0,1,2,0,0,1,86,165,32,2,08-Aug,Laboratory examination,Administrative,Monday,High school,Summer,46-58,Obese,91-95,No
+1,23,3,1,235,11,14,37,265.615,94,0,3,1,0,0,1,88,172,29,1,08-Aug,Medical consultation,Administrative,Tuesday,Postgraduate,Summer,36-45,Overweight,91-95,No
+36,23,5,1,118,13,18,50,265.615,94,0,1,1,1,0,0,98,178,31,1,08-Aug,Medical consultation,Administrative,Thursday,High school,Summer,46-58,Obese,91-95,No
+1,19,5,1,235,11,14,37,265.615,94,0,3,1,0,0,1,88,172,29,8,08-Aug,Injury and poisoning,Medical,Thursday,Postgraduate,Summer,36-45,Overweight,91-95,No
+10,8,3,1,361,52,3,28,265.615,94,0,1,1,1,0,4,80,172,27,8,08-Aug,Ear diseases,Medical,Tuesday,High school,Summer,27-35,Overweight,91-95,No
+27,6,4,1,184,42,7,27,265.615,94,0,1,0,0,0,0,58,167,21,8,08-Aug,Nervous system,Medical,Wednesday,High school,Summer,27-35,Normal,91-95,No
+3,11,2,1,179,51,18,38,294.217,81,0,1,0,1,0,0,89,170,31,8,09-Sep,Digestive system,Medical,Monday,High school,Autumn,36-45,Obese,81-90,No
+3,23,6,1,179,51,18,38,294.217,81,0,1,0,1,0,0,89,170,31,3,09-Sep,Medical consultation,Administrative,Friday,High school,Autumn,36-45,Obese,81-90,No
+11,19,4,1,289,36,13,33,294.217,81,0,1,2,1,0,1,90,172,30,24,09-Sep,Injury and poisoning,Medical,Wednesday,High school,Autumn,27-35,Obese,81-90,No
+5,0,5,1,235,20,13,43,294.217,81,1,1,1,1,0,0,106,167,38,0,09-Sep,Not specified,Not specified,Thursday,High school,Autumn,36-45,Obese,81-90,Yes
+24,9,2,1,246,25,16,41,294.217,81,0,1,0,1,0,0,67,170,23,16,09-Sep,Circulatory system,Medical,Monday,High school,Autumn,36-45,Normal,81-90,No
+15,28,3,1,291,31,12,40,294.217,81,0,1,1,1,0,1,73,171,25,3,09-Sep,Dental consultation,Administrative,Tuesday,High school,Autumn,36-45,Overweight,81-90,No
+8,0,3,1,231,35,14,39,294.217,81,1,1,2,1,0,2,100,170,35,0,09-Sep,Not specified,Not specified,Tuesday,High school,Autumn,36-45,Obese,81-90,Yes
+19,0,3,1,291,50,12,32,294.217,81,1,1,0,1,0,0,65,169,23,0,09-Sep,Not specified,Not specified,Tuesday,High school,Autumn,27-35,Normal,81-90,Yes
+3,13,4,1,179,51,18,38,294.217,81,0,1,0,1,0,0,89,170,31,8,09-Sep,Musculoskeletal,Medical,Wednesday,High school,Autumn,36-45,Obese,81-90,No
+24,9,4,1,246,25,16,41,294.217,81,0,1,0,1,0,0,67,170,23,32,09-Sep,Circulatory system,Medical,Wednesday,High school,Autumn,36-45,Normal,81-90,No
+3,23,5,1,179,51,18,38,294.217,81,0,1,0,1,0,0,89,170,31,1,09-Sep,Medical consultation,Administrative,Thursday,High school,Autumn,36-45,Obese,81-90,No
+15,28,6,1,291,31,12,40,294.217,81,0,1,1,1,0,1,73,171,25,4,09-Sep,Dental consultation,Administrative,Friday,High school,Autumn,36-45,Overweight,81-90,No
+20,28,6,1,260,50,11,36,294.217,81,0,1,4,1,0,0,65,168,23,4,09-Sep,Dental consultation,Administrative,Friday,High school,Autumn,36-45,Normal,81-90,No
+5,26,4,4,235,20,13,43,294.217,81,0,1,1,1,0,0,106,167,38,8,09-Sep,Unjustified absence,Unjustified,Wednesday,High school,Autumn,36-45,Obese,81-90,No
+36,28,5,4,118,13,18,50,294.217,81,0,1,1,1,0,0,98,178,31,1,09-Sep,Dental consultation,Administrative,Thursday,High school,Autumn,46-58,Obese,81-90,No
+5,0,5,4,235,20,13,43,294.217,81,1,1,1,1,0,0,106,167,38,0,09-Sep,Not specified,Not specified,Thursday,High school,Autumn,36-45,Obese,81-90,Yes
+15,28,6,4,291,31,12,40,294.217,81,0,1,1,1,0,1,73,171,25,3,09-Sep,Dental consultation,Administrative,Friday,High school,Autumn,36-45,Overweight,81-90,No
+15,7,2,4,291,31,12,40,294.217,81,0,1,1,1,0,1,73,171,25,40,09-Sep,Eye diseases,Medical,Monday,High school,Autumn,36-45,Overweight,81-90,No
+3,13,2,4,179,51,18,38,294.217,81,0,1,0,1,0,0,89,170,31,8,09-Sep,Musculoskeletal,Medical,Monday,High school,Autumn,36-45,Obese,81-90,No
+11,24,2,4,289,36,13,33,265.017,88,0,1,2,1,0,1,90,172,30,8,10-Oct,Blood donation,Administrative,Monday,High school,Autumn,27-35,Obese,81-90,No
+1,26,2,4,235,11,14,37,265.017,88,0,3,1,0,0,1,88,172,29,4,10-Oct,Unjustified absence,Unjustified,Monday,Postgraduate,Autumn,36-45,Overweight,81-90,No
+11,26,2,4,289,36,13,33,265.017,88,0,1,2,1,0,1,90,172,30,8,10-Oct,Unjustified absence,Unjustified,Monday,High school,Autumn,27-35,Obese,81-90,No
+11,22,6,4,289,36,13,33,265.017,88,0,1,2,1,0,1,90,172,30,8,10-Oct,Patient follow-up,Administrative,Friday,High school,Autumn,27-35,Obese,81-90,No
+36,0,6,4,118,13,18,50,265.017,88,1,1,1,1,0,0,98,178,31,0,10-Oct,Not specified,Not specified,Friday,High school,Autumn,46-58,Obese,81-90,Yes
+33,0,6,4,248,25,14,47,265.017,88,1,1,2,0,0,1,86,165,32,0,10-Oct,Not specified,Not specified,Friday,High school,Autumn,46-58,Obese,81-90,Yes
+22,1,2,4,179,26,9,30,265.017,88,0,3,0,0,0,0,56,171,19,8,10-Oct,Infectious diseases,Medical,Monday,Postgraduate,Autumn,27-35,Normal,81-90,No
+34,7,2,4,118,10,10,37,265.017,88,0,1,0,0,0,0,83,172,28,3,10-Oct,Eye diseases,Medical,Monday,High school,Autumn,36-45,Overweight,81-90,No
+13,22,2,4,369,17,12,31,265.017,88,0,1,3,1,0,0,70,169,25,8,10-Oct,Patient follow-up,Administrative,Monday,High school,Autumn,27-35,Overweight,81-90,No
+3,28,4,4,179,51,18,38,265.017,88,0,1,0,1,0,0,89,170,31,1,10-Oct,Dental consultation,Administrative,Wednesday,High school,Autumn,36-45,Obese,81-90,No
+22,1,4,4,179,26,9,30,265.017,88,0,3,0,0,0,0,56,171,19,64,10-Oct,Infectious diseases,Medical,Wednesday,Postgraduate,Autumn,27-35,Normal,81-90,No
+5,0,4,4,235,20,13,43,265.017,88,1,1,1,1,0,0,106,167,38,0,10-Oct,Not specified,Not specified,Wednesday,High school,Autumn,36-45,Obese,81-90,Yes
+11,19,5,4,289,36,13,33,265.017,88,0,1,2,1,0,1,90,172,30,16,10-Oct,Injury and poisoning,Medical,Thursday,High school,Autumn,27-35,Obese,81-90,No
+20,28,6,4,260,50,11,36,265.017,88,0,1,4,1,0,0,65,168,23,3,10-Oct,Dental consultation,Administrative,Friday,High school,Autumn,36-45,Normal,81-90,No
+5,0,6,4,235,20,13,43,265.017,88,1,1,1,1,0,0,106,167,38,0,10-Oct,Not specified,Not specified,Friday,High school,Autumn,36-45,Obese,81-90,Yes
+5,23,2,4,235,20,13,43,265.017,88,0,1,1,1,0,0,106,167,38,2,10-Oct,Medical consultation,Administrative,Monday,High school,Autumn,36-45,Obese,81-90,No
+36,28,3,4,118,13,18,50,265.017,88,0,1,1,1,0,0,98,178,31,1,10-Oct,Dental consultation,Administrative,Tuesday,High school,Autumn,46-58,Obese,81-90,No
+15,28,3,4,291,31,12,40,265.017,88,0,1,1,1,0,1,73,171,25,4,10-Oct,Dental consultation,Administrative,Tuesday,High school,Autumn,36-45,Overweight,81-90,No
+22,23,5,4,179,26,9,30,265.017,88,0,3,0,0,0,0,56,171,19,16,10-Oct,Medical consultation,Administrative,Thursday,Postgraduate,Autumn,27-35,Normal,81-90,No
+36,28,5,4,118,13,18,50,265.017,88,0,1,1,1,0,0,98,178,31,1,10-Oct,Dental consultation,Administrative,Thursday,High school,Autumn,46-58,Obese,81-90,No
+10,10,2,4,361,52,3,28,265.017,88,0,1,1,1,0,4,80,172,27,8,10-Oct,Respiratory system,Medical,Monday,High school,Autumn,27-35,Overweight,81-90,No
+20,0,3,4,260,50,11,36,265.017,88,1,1,4,1,0,0,65,168,23,0,10-Oct,Not specified,Not specified,Tuesday,High school,Autumn,36-45,Normal,81-90,Yes
+15,0,3,4,291,31,12,40,265.017,88,1,1,1,1,0,1,73,171,25,0,10-Oct,Not specified,Not specified,Tuesday,High school,Autumn,36-45,Overweight,81-90,Yes
+30,0,3,4,157,27,6,29,265.017,88,1,1,0,1,1,0,75,185,22,0,10-Oct,Not specified,Not specified,Tuesday,High school,Autumn,27-35,Normal,81-90,Yes
+22,1,4,4,179,26,9,30,265.017,88,0,3,0,0,0,0,56,171,19,5,10-Oct,Infectious diseases,Medical,Wednesday,Postgraduate,Autumn,27-35,Normal,81-90,No
+22,7,4,4,179,26,9,30,265.017,88,0,3,0,0,0,0,56,171,19,5,10-Oct,Eye diseases,Medical,Wednesday,Postgraduate,Autumn,27-35,Normal,81-90,No
+36,23,5,4,118,13,18,50,265.017,88,0,1,1,1,0,0,98,178,31,1,10-Oct,Medical consultation,Administrative,Thursday,High school,Autumn,46-58,Obese,81-90,No
+34,11,2,4,118,10,10,37,284.031,97,0,1,0,0,0,0,83,172,28,8,11-Nov,Digestive system,Medical,Monday,High school,Autumn,36-45,Overweight,96-100,No
+33,23,2,4,248,25,14,47,284.031,97,0,1,2,0,0,1,86,165,32,2,11-Nov,Medical consultation,Administrative,Monday,High school,Autumn,46-58,Obese,96-100,No
+3,6,3,4,179,51,18,38,284.031,97,0,1,0,1,0,0,89,170,31,8,11-Nov,Nervous system,Medical,Tuesday,High school,Autumn,36-45,Obese,96-100,No
+20,28,6,4,260,50,11,36,284.031,97,0,1,4,1,0,0,65,168,23,3,11-Nov,Dental consultation,Administrative,Friday,High school,Autumn,36-45,Normal,96-100,No
+15,23,2,4,291,31,12,40,284.031,97,0,1,1,1,0,1,73,171,25,1,11-Nov,Medical consultation,Administrative,Monday,High school,Autumn,36-45,Overweight,96-100,No
+23,1,2,4,378,49,11,36,284.031,97,0,1,2,0,1,4,65,174,21,8,11-Nov,Infectious diseases,Medical,Monday,High school,Autumn,36-45,Normal,96-100,No
+14,11,2,4,155,12,14,34,284.031,97,0,1,2,1,0,0,95,196,25,120,11-Nov,Digestive system,Medical,Monday,High school,Autumn,27-35,Overweight,96-100,No
+5,26,2,4,235,20,13,43,284.031,97,0,1,1,1,0,0,106,167,38,8,11-Nov,Unjustified absence,Unjustified,Monday,High school,Autumn,36-45,Obese,96-100,No
+18,0,3,4,330,16,4,28,284.031,97,1,2,0,0,0,0,84,182,25,0,11-Nov,Not specified,Not specified,Tuesday,Graduate,Autumn,27-35,Overweight,96-100,Yes
+1,18,4,4,235,11,14,37,284.031,97,0,3,1,0,0,1,88,172,29,1,11-Nov,Symptoms / abnormal findings,Medical,Wednesday,Postgraduate,Autumn,36-45,Overweight,96-100,No
+34,11,4,4,118,10,10,37,284.031,97,0,1,0,0,0,0,83,172,28,3,11-Nov,Digestive system,Medical,Wednesday,High school,Autumn,36-45,Overweight,96-100,No
+1,25,5,4,235,11,14,37,284.031,97,0,3,1,0,0,1,88,172,29,2,11-Nov,Laboratory examination,Administrative,Thursday,Postgraduate,Autumn,36-45,Overweight,96-100,No
+3,28,5,4,179,51,18,38,284.031,97,0,1,0,1,0,0,89,170,31,3,11-Nov,Dental consultation,Administrative,Thursday,High school,Autumn,36-45,Obese,96-100,No
+24,13,6,4,246,25,16,41,284.031,97,0,1,0,1,0,0,67,170,23,8,11-Nov,Musculoskeletal,Medical,Friday,High school,Autumn,36-45,Normal,96-100,No
+15,12,6,4,291,31,12,40,284.031,97,0,1,1,1,0,1,73,171,25,4,11-Nov,Skin diseases,Medical,Friday,High school,Autumn,36-45,Overweight,96-100,No
+24,13,2,4,246,25,16,41,284.031,97,0,1,0,1,0,0,67,170,23,8,11-Nov,Musculoskeletal,Medical,Monday,High school,Autumn,36-45,Normal,96-100,No
+3,28,3,4,179,51,18,38,284.031,97,0,1,0,1,0,0,89,170,31,1,11-Nov,Dental consultation,Administrative,Tuesday,High school,Autumn,36-45,Obese,96-100,No
+20,10,4,4,260,50,11,36,284.031,97,0,1,4,1,0,0,65,168,23,8,11-Nov,Respiratory system,Medical,Wednesday,High school,Autumn,36-45,Normal,96-100,No
+20,15,6,4,260,50,11,36,284.031,97,0,1,4,1,0,0,65,168,23,8,11-Nov,Pregnancy,Medical,Friday,High school,Autumn,36-45,Normal,96-100,No
+23,0,6,4,378,49,11,36,284.031,97,1,1,2,0,1,4,65,174,21,0,11-Nov,Not specified,Not specified,Friday,High school,Autumn,36-45,Normal,96-100,Yes
+7,0,3,4,279,5,14,39,284.031,97,1,1,2,1,1,0,68,168,24,0,11-Nov,Not specified,Not specified,Tuesday,High school,Autumn,36-45,Normal,96-100,Yes
+3,23,5,4,179,51,18,38,284.031,97,0,1,0,1,0,0,89,170,31,1,11-Nov,Medical consultation,Administrative,Thursday,High school,Autumn,36-45,Obese,96-100,No
+28,12,2,4,225,26,9,28,236.629,93,0,1,1,0,0,2,69,169,24,3,12-Dec,Skin diseases,Medical,Monday,High school,Winter,27-35,Normal,91-95,No
+3,28,2,4,179,51,18,38,236.629,93,0,1,0,1,0,0,89,170,31,2,12-Dec,Dental consultation,Administrative,Monday,High school,Winter,36-45,Obese,91-95,No
+3,28,2,4,179,51,18,38,236.629,93,0,1,0,1,0,0,89,170,31,1,12-Dec,Dental consultation,Administrative,Monday,High school,Winter,36-45,Obese,91-95,No
+1,23,2,4,235,11,14,37,236.629,93,0,3,1,0,0,1,88,172,29,3,12-Dec,Medical consultation,Administrative,Monday,Postgraduate,Winter,36-45,Overweight,91-95,No
+36,28,3,4,118,13,18,50,236.629,93,0,1,1,1,0,0,98,178,31,1,12-Dec,Dental consultation,Administrative,Tuesday,High school,Winter,46-58,Obese,91-95,No
+20,28,6,4,260,50,11,36,236.629,93,0,1,4,1,0,0,65,168,23,4,12-Dec,Dental consultation,Administrative,Friday,High school,Winter,36-45,Normal,91-95,No
+24,4,5,4,246,25,16,41,236.629,93,0,1,0,1,0,0,67,170,23,8,12-Dec,Endocrine disorders,Medical,Thursday,High school,Winter,36-45,Normal,91-95,No
+3,28,5,4,179,51,18,38,236.629,93,0,1,0,1,0,0,89,170,31,1,12-Dec,Dental consultation,Administrative,Thursday,High school,Winter,36-45,Obese,91-95,No
+3,28,6,4,179,51,18,38,236.629,93,0,1,0,1,0,0,89,170,31,1,12-Dec,Dental consultation,Administrative,Friday,High school,Winter,36-45,Obese,91-95,No
+22,23,3,4,179,26,9,30,236.629,93,0,3,0,0,0,0,56,171,19,1,12-Dec,Medical consultation,Administrative,Tuesday,Postgraduate,Winter,27-35,Normal,91-95,No
+34,25,3,4,118,10,10,37,236.629,93,0,1,0,0,0,0,83,172,28,8,12-Dec,Laboratory examination,Administrative,Tuesday,High school,Winter,36-45,Overweight,91-95,No
+1,25,5,4,235,11,14,37,236.629,93,0,3,1,0,0,1,88,172,29,2,12-Dec,Laboratory examination,Administrative,Thursday,Postgraduate,Winter,36-45,Overweight,91-95,No
+5,13,3,2,235,20,13,43,236.629,93,0,1,1,1,0,0,106,167,38,8,12-Dec,Musculoskeletal,Medical,Tuesday,High school,Winter,36-45,Obese,91-95,No
+1,14,3,2,235,11,14,37,236.629,93,0,3,1,0,0,1,88,172,29,4,12-Dec,Genitourinary,Medical,Tuesday,Postgraduate,Winter,36-45,Overweight,91-95,No
+20,26,4,2,260,50,11,36,236.629,93,0,1,4,1,0,0,65,168,23,8,12-Dec,Unjustified absence,Unjustified,Wednesday,High school,Winter,36-45,Normal,91-95,No
+30,28,2,2,157,27,6,29,236.629,93,0,1,0,1,1,0,75,185,22,2,12-Dec,Dental consultation,Administrative,Monday,High school,Winter,27-35,Normal,91-95,No
+3,28,2,2,179,51,18,38,236.629,93,0,1,0,1,0,0,89,170,31,3,12-Dec,Dental consultation,Administrative,Monday,High school,Winter,36-45,Obese,91-95,No
+11,19,2,2,289,36,13,33,236.629,93,0,1,2,1,0,1,90,172,30,8,12-Dec,Injury and poisoning,Medical,Monday,High school,Winter,27-35,Obese,91-95,No
+28,23,4,2,225,26,9,28,330.061,100,0,1,1,0,0,2,69,169,24,5,01-Jan,Medical consultation,Administrative,Wednesday,High school,Winter,27-35,Normal,96-100,No
+34,19,2,2,118,10,10,37,330.061,100,0,1,0,0,0,0,83,172,28,32,01-Jan,Injury and poisoning,Medical,Monday,High school,Winter,36-45,Overweight,96-100,No
+14,23,2,2,155,12,14,34,330.061,100,0,1,2,1,0,0,95,196,25,2,01-Jan,Medical consultation,Administrative,Monday,High school,Winter,27-35,Overweight,96-100,No
+1,13,3,2,235,11,14,37,330.061,100,0,3,1,0,0,1,88,172,29,1,01-Jan,Musculoskeletal,Medical,Tuesday,Postgraduate,Winter,36-45,Overweight,96-100,No
+14,23,3,2,155,12,14,34,330.061,100,0,1,2,1,0,0,95,196,25,4,01-Jan,Medical consultation,Administrative,Tuesday,High school,Winter,27-35,Overweight,96-100,No
+11,26,2,2,289,36,13,33,330.061,100,0,1,2,1,0,1,90,172,30,8,01-Jan,Unjustified absence,Unjustified,Monday,High school,Winter,27-35,Obese,96-100,No
+15,3,4,2,291,31,12,40,330.061,100,0,1,1,1,0,1,73,171,25,8,01-Jan,Blood disorders,Medical,Wednesday,High school,Winter,36-45,Overweight,96-100,No
+5,26,2,2,235,20,13,43,330.061,100,0,1,1,1,0,0,106,167,38,8,01-Jan,Unjustified absence,Unjustified,Monday,High school,Winter,36-45,Obese,96-100,No
+36,26,2,2,118,13,18,50,330.061,100,0,1,1,1,0,0,98,178,31,4,01-Jan,Unjustified absence,Unjustified,Monday,High school,Winter,46-58,Obese,96-100,No
+3,28,4,2,179,51,18,38,330.061,100,0,1,0,1,0,0,89,170,31,1,01-Jan,Dental consultation,Administrative,Wednesday,High school,Winter,36-45,Obese,96-100,No
+3,28,6,2,179,51,18,38,330.061,100,0,1,0,1,0,0,89,170,31,1,01-Jan,Dental consultation,Administrative,Friday,High school,Winter,36-45,Obese,96-100,No
+34,28,3,2,118,10,10,37,251.818,96,0,1,0,0,0,0,83,172,28,2,02-Feb,Dental consultation,Administrative,Tuesday,High school,Winter,36-45,Overweight,96-100,No
+3,27,4,2,179,51,18,38,251.818,96,0,1,0,1,0,0,89,170,31,3,02-Feb,Physiotherapy,Administrative,Wednesday,High school,Winter,36-45,Obese,96-100,No
+28,7,4,2,225,26,9,28,251.818,96,0,1,1,0,0,2,69,169,24,1,02-Feb,Eye diseases,Medical,Wednesday,High school,Winter,27-35,Normal,96-100,No
+11,22,6,2,289,36,13,33,251.818,96,0,1,2,1,0,1,90,172,30,3,02-Feb,Patient follow-up,Administrative,Friday,High school,Winter,27-35,Obese,96-100,No
+20,28,6,2,260,50,11,36,251.818,96,0,1,4,1,0,0,65,168,23,3,02-Feb,Dental consultation,Administrative,Friday,High school,Winter,36-45,Normal,96-100,No
+3,23,6,2,179,51,18,38,251.818,96,0,1,0,1,0,0,89,170,31,3,02-Feb,Medical consultation,Administrative,Friday,High school,Winter,36-45,Obese,96-100,No
+3,27,2,2,179,51,18,38,251.818,96,0,1,0,1,0,0,89,170,31,2,02-Feb,Physiotherapy,Administrative,Monday,High school,Winter,36-45,Obese,96-100,No
+3,10,5,2,179,51,18,38,251.818,96,0,1,0,1,0,0,89,170,31,8,02-Feb,Respiratory system,Medical,Thursday,High school,Winter,36-45,Obese,96-100,No
+24,26,5,2,246,25,16,41,251.818,96,0,1,0,1,0,0,67,170,23,8,02-Feb,Unjustified absence,Unjustified,Thursday,High school,Winter,36-45,Normal,96-100,No
+3,27,6,2,179,51,18,38,251.818,96,0,1,0,1,0,0,89,170,31,3,02-Feb,Physiotherapy,Administrative,Friday,High school,Winter,36-45,Obese,96-100,No
+6,22,2,2,189,29,13,33,251.818,96,0,1,2,0,0,2,69,167,25,8,02-Feb,Patient follow-up,Administrative,Monday,High school,Winter,27-35,Overweight,96-100,No
+3,27,2,2,179,51,18,38,251.818,96,0,1,0,1,0,0,89,170,31,3,02-Feb,Physiotherapy,Administrative,Monday,High school,Winter,36-45,Obese,96-100,No
+24,23,3,2,246,25,16,41,251.818,96,0,1,0,1,0,0,67,170,23,2,02-Feb,Medical consultation,Administrative,Tuesday,High school,Winter,36-45,Normal,96-100,No
+15,23,3,2,291,31,12,40,251.818,96,0,1,1,1,0,1,73,171,25,2,02-Feb,Medical consultation,Administrative,Tuesday,High school,Winter,36-45,Overweight,96-100,No
+30,11,4,2,157,27,6,29,251.818,96,0,1,0,1,1,0,75,185,22,16,02-Feb,Digestive system,Medical,Wednesday,High school,Winter,27-35,Normal,96-100,No
+24,10,6,2,246,25,16,41,251.818,96,0,1,0,1,0,0,67,170,23,24,02-Feb,Respiratory system,Medical,Friday,High school,Winter,36-45,Normal,96-100,No
+34,18,3,2,118,10,10,37,244.387,98,0,1,0,0,0,0,83,172,28,8,03-Mar,Symptoms / abnormal findings,Medical,Tuesday,High school,Spring,36-45,Overweight,96-100,No
+24,19,4,2,246,25,16,41,244.387,98,0,1,0,1,0,0,67,170,23,16,03-Mar,Injury and poisoning,Medical,Wednesday,High school,Spring,36-45,Normal,96-100,No
+24,28,6,2,246,25,16,41,244.387,98,0,1,0,1,0,0,67,170,23,2,03-Mar,Dental consultation,Administrative,Friday,High school,Spring,36-45,Normal,96-100,No
+20,28,6,2,260,50,11,36,244.387,98,0,1,4,1,0,0,65,168,23,4,03-Mar,Dental consultation,Administrative,Friday,High school,Spring,36-45,Normal,96-100,No
+3,28,2,2,179,51,18,38,244.387,98,0,1,0,1,0,0,89,170,31,2,03-Mar,Dental consultation,Administrative,Monday,High school,Spring,36-45,Obese,96-100,No
+1,22,2,2,235,11,14,37,244.387,98,0,3,1,0,0,1,88,172,29,8,03-Mar,Patient follow-up,Administrative,Monday,Postgraduate,Spring,36-45,Overweight,96-100,No
+17,22,3,2,179,22,17,40,244.387,98,0,2,2,0,1,0,63,170,22,8,03-Mar,Patient follow-up,Administrative,Tuesday,Graduate,Spring,36-45,Normal,96-100,No
+23,22,3,2,378,49,11,36,244.387,98,0,1,2,0,1,4,65,174,21,8,03-Mar,Patient follow-up,Administrative,Tuesday,High school,Spring,36-45,Normal,96-100,No
+3,28,2,2,179,51,18,38,244.387,98,0,1,0,1,0,0,89,170,31,16,03-Mar,Dental consultation,Administrative,Monday,High school,Spring,36-45,Obese,96-100,No
+10,22,4,2,361,52,3,28,244.387,98,0,1,1,1,0,4,80,172,27,8,03-Mar,Patient follow-up,Administrative,Wednesday,High school,Spring,27-35,Overweight,96-100,No
+13,0,4,2,369,17,12,31,244.387,98,1,1,3,1,0,0,70,169,25,0,03-Mar,Not specified,Not specified,Wednesday,High school,Spring,27-35,Overweight,96-100,Yes
+1,21,5,2,235,11,14,37,244.387,98,0,3,1,0,0,1,88,172,29,8,03-Mar,Health-service factors,Medical,Thursday,Postgraduate,Spring,36-45,Overweight,96-100,No
+36,23,6,3,118,13,18,50,244.387,98,0,1,1,1,0,0,98,178,31,2,03-Mar,Medical consultation,Administrative,Friday,High school,Spring,46-58,Obese,96-100,No
+36,14,3,3,118,13,18,50,244.387,98,0,1,1,1,0,0,98,178,31,3,03-Mar,Genitourinary,Medical,Tuesday,High school,Spring,46-58,Obese,96-100,No
+36,13,4,3,118,13,18,50,244.387,98,0,1,1,1,0,0,98,178,31,8,03-Mar,Musculoskeletal,Medical,Wednesday,High school,Spring,46-58,Obese,96-100,No
+1,0,5,3,235,11,14,37,244.387,98,1,3,1,0,0,1,88,172,29,0,03-Mar,Not specified,Not specified,Thursday,Postgraduate,Spring,36-45,Overweight,96-100,Yes
+24,0,5,3,246,25,16,41,244.387,98,1,1,0,1,0,0,67,170,23,0,03-Mar,Not specified,Not specified,Thursday,High school,Spring,36-45,Normal,96-100,Yes
+36,0,5,3,118,13,18,50,244.387,98,1,1,1,1,0,0,98,178,31,0,03-Mar,Not specified,Not specified,Thursday,High school,Spring,46-58,Obese,96-100,Yes
+3,28,6,3,179,51,18,38,244.387,98,0,1,0,1,0,0,89,170,31,8,03-Mar,Dental consultation,Administrative,Friday,High school,Spring,36-45,Obese,96-100,No
+11,22,6,3,289,36,13,33,244.387,98,0,1,2,1,0,1,90,172,30,8,03-Mar,Patient follow-up,Administrative,Friday,High school,Spring,27-35,Obese,96-100,No
+20,19,2,3,260,50,11,36,244.387,98,0,1,4,1,0,0,65,168,23,8,03-Mar,Injury and poisoning,Medical,Monday,High school,Spring,36-45,Normal,96-100,No
+24,28,3,3,246,25,16,41,244.387,98,0,1,0,1,0,0,67,170,23,2,03-Mar,Dental consultation,Administrative,Tuesday,High school,Spring,36-45,Normal,96-100,No
+3,28,4,3,179,51,18,38,239.409,98,0,1,0,1,0,0,89,170,31,4,04-Apr,Dental consultation,Administrative,Wednesday,High school,Spring,36-45,Obese,96-100,No
+20,28,6,3,260,50,11,36,239.409,98,0,1,4,1,0,0,65,168,23,3,04-Apr,Dental consultation,Administrative,Friday,High school,Spring,36-45,Normal,96-100,No
+18,26,6,3,330,16,4,28,239.409,98,0,2,0,0,0,0,84,182,25,4,04-Apr,Unjustified absence,Unjustified,Friday,Graduate,Spring,27-35,Overweight,96-100,No
+13,22,2,3,369,17,12,31,239.409,98,0,1,3,1,0,0,70,169,25,4,04-Apr,Patient follow-up,Administrative,Monday,High school,Spring,27-35,Overweight,96-100,No
+33,26,2,3,248,25,14,47,239.409,98,0,1,2,0,0,1,86,165,32,4,04-Apr,Unjustified absence,Unjustified,Monday,High school,Spring,46-58,Obese,96-100,No
+18,23,4,3,330,16,4,28,239.409,98,0,2,0,0,0,0,84,182,25,8,04-Apr,Medical consultation,Administrative,Wednesday,Graduate,Spring,27-35,Overweight,96-100,No
+3,28,4,3,179,51,18,38,239.409,98,0,1,0,1,0,0,89,170,31,8,04-Apr,Dental consultation,Administrative,Wednesday,High school,Spring,36-45,Obese,96-100,No
+36,23,2,3,118,13,18,50,239.409,98,0,1,1,1,0,0,98,178,31,1,04-Apr,Medical consultation,Administrative,Monday,High school,Spring,46-58,Obese,96-100,No
+36,13,4,3,118,13,18,50,239.409,98,0,1,1,1,0,0,98,178,31,120,04-Apr,Musculoskeletal,Medical,Wednesday,High school,Spring,46-58,Obese,96-100,No
+26,28,6,3,300,26,13,43,239.409,98,0,1,2,1,1,1,77,175,25,8,04-Apr,Dental consultation,Administrative,Friday,High school,Spring,36-45,Overweight,96-100,No
+20,28,6,3,260,50,11,36,239.409,98,0,1,4,1,0,0,65,168,23,4,04-Apr,Dental consultation,Administrative,Friday,High school,Spring,36-45,Normal,96-100,No
+3,28,2,3,179,51,18,38,239.409,98,0,1,0,1,0,0,89,170,31,4,04-Apr,Dental consultation,Administrative,Monday,High school,Spring,36-45,Obese,96-100,No
+34,11,4,3,118,10,10,37,239.409,98,0,1,0,0,0,0,83,172,28,2,04-Apr,Digestive system,Medical,Wednesday,High school,Spring,36-45,Overweight,96-100,No
+5,13,2,3,235,20,13,43,246.074,99,0,1,1,1,0,0,106,167,38,16,05-May,Musculoskeletal,Medical,Monday,High school,Spring,36-45,Obese,96-100,No
+33,23,4,3,248,25,14,47,246.074,99,0,1,2,0,0,1,86,165,32,2,05-May,Medical consultation,Administrative,Wednesday,High school,Spring,46-58,Obese,96-100,No
+13,10,2,3,369,17,12,31,246.074,99,0,1,3,1,0,0,70,169,25,8,05-May,Respiratory system,Medical,Monday,High school,Spring,27-35,Overweight,96-100,No
+22,23,4,3,179,26,9,30,246.074,99,0,3,0,0,0,0,56,171,19,3,05-May,Medical consultation,Administrative,Wednesday,Postgraduate,Spring,27-35,Normal,96-100,No
+3,28,4,3,179,51,18,38,246.074,99,0,1,0,1,0,0,89,170,31,4,05-May,Dental consultation,Administrative,Wednesday,High school,Spring,36-45,Obese,96-100,No
+10,23,5,3,361,52,3,28,246.074,99,0,1,1,1,0,4,80,172,27,1,05-May,Medical consultation,Administrative,Thursday,High school,Spring,27-35,Overweight,96-100,No
+20,28,6,3,260,50,11,36,246.074,99,0,1,4,1,0,0,65,168,23,3,05-May,Dental consultation,Administrative,Friday,High school,Spring,36-45,Normal,96-100,No
+17,11,2,3,179,22,17,40,246.074,99,0,2,2,0,1,0,63,170,22,2,05-May,Digestive system,Medical,Monday,Graduate,Spring,36-45,Normal,96-100,No
+17,8,2,3,179,22,17,40,246.074,99,0,2,2,0,1,0,63,170,22,3,05-May,Ear diseases,Medical,Monday,Graduate,Spring,36-45,Normal,96-100,No
+9,18,4,3,228,14,16,58,246.074,99,0,1,2,0,0,1,65,172,22,8,05-May,Symptoms / abnormal findings,Medical,Wednesday,High school,Spring,46-58,Normal,96-100,No
+28,25,4,3,225,26,9,28,246.074,99,0,1,1,0,0,2,69,169,24,3,05-May,Laboratory examination,Administrative,Wednesday,High school,Spring,27-35,Normal,96-100,No
+18,13,6,3,330,16,4,28,246.074,99,0,2,0,0,0,0,84,182,25,8,05-May,Musculoskeletal,Medical,Friday,Graduate,Spring,27-35,Overweight,96-100,No
+22,25,2,3,179,26,9,30,246.074,99,0,3,0,0,0,0,56,171,19,2,05-May,Laboratory examination,Administrative,Monday,Postgraduate,Spring,27-35,Normal,96-100,No
+34,28,2,3,118,10,10,37,246.074,99,0,1,0,0,0,0,83,172,28,1,05-May,Dental consultation,Administrative,Monday,High school,Spring,36-45,Overweight,96-100,No
+1,1,2,3,235,11,14,37,246.074,99,0,3,1,0,0,1,88,172,29,8,05-May,Infectious diseases,Medical,Monday,Postgraduate,Spring,36-45,Overweight,96-100,No
+34,23,2,3,118,10,10,37,253.957,95,0,1,0,0,0,0,83,172,28,3,06-Jun,Medical consultation,Administrative,Monday,High school,Summer,36-45,Overweight,91-95,No
+3,28,2,3,179,51,18,38,253.957,95,0,1,0,1,0,0,89,170,31,3,06-Jun,Dental consultation,Administrative,Monday,High school,Summer,36-45,Obese,91-95,No
+34,28,3,3,118,10,10,37,253.957,95,0,1,0,0,0,0,83,172,28,2,06-Jun,Dental consultation,Administrative,Tuesday,High school,Summer,36-45,Overweight,91-95,No
+28,23,5,3,225,26,9,28,253.957,95,0,1,1,0,0,2,69,169,24,4,06-Jun,Medical consultation,Administrative,Thursday,High school,Summer,27-35,Normal,91-95,No
+20,28,6,3,260,50,11,36,253.957,95,0,1,4,1,0,0,65,168,23,4,06-Jun,Dental consultation,Administrative,Friday,High school,Summer,36-45,Normal,91-95,No
+3,0,6,3,179,51,18,38,253.957,95,1,1,0,1,0,0,89,170,31,0,06-Jun,Not specified,Not specified,Friday,High school,Summer,36-45,Obese,91-95,Yes
+15,13,2,3,291,31,12,40,253.957,95,0,1,1,1,0,1,73,171,25,40,06-Jun,Musculoskeletal,Medical,Monday,High school,Summer,36-45,Overweight,91-95,No
+3,28,2,3,179,51,18,38,253.957,95,0,1,0,1,0,0,89,170,31,24,06-Jun,Dental consultation,Administrative,Monday,High school,Summer,36-45,Obese,91-95,No
+24,28,3,3,246,25,16,41,253.957,95,0,1,0,1,0,0,67,170,23,3,06-Jun,Dental consultation,Administrative,Tuesday,High school,Summer,36-45,Normal,91-95,No
+3,28,2,3,179,51,18,38,253.957,95,0,1,0,1,0,0,89,170,31,4,06-Jun,Dental consultation,Administrative,Monday,High school,Summer,36-45,Obese,91-95,No
+5,26,3,3,235,20,13,43,253.957,95,0,1,1,1,0,0,106,167,38,8,06-Jun,Unjustified absence,Unjustified,Tuesday,High school,Summer,36-45,Obese,91-95,No
+3,28,2,1,179,51,18,38,253.957,95,0,1,0,1,0,0,89,170,31,2,06-Jun,Dental consultation,Administrative,Monday,High school,Summer,36-45,Obese,91-95,No
+28,23,4,1,225,26,9,28,253.957,95,0,1,1,0,0,2,69,169,24,2,06-Jun,Medical consultation,Administrative,Wednesday,High school,Summer,27-35,Normal,91-95,No
+36,23,4,1,118,13,18,50,253.957,95,0,1,1,1,0,0,98,178,31,2,06-Jun,Medical consultation,Administrative,Wednesday,High school,Summer,46-58,Obese,91-95,No
+3,5,4,1,179,51,18,38,253.957,95,0,1,0,1,0,0,89,170,31,8,06-Jun,Mental disorders,Medical,Wednesday,High school,Summer,36-45,Obese,91-95,No
+22,21,4,1,179,26,9,30,253.957,95,0,3,0,0,0,0,56,171,19,2,06-Jun,Health-service factors,Medical,Wednesday,Postgraduate,Summer,27-35,Normal,91-95,No
+24,28,6,1,246,25,16,41,253.957,95,0,1,0,1,0,0,67,170,23,2,06-Jun,Dental consultation,Administrative,Friday,High school,Summer,36-45,Normal,91-95,No
+18,11,3,1,330,16,4,28,253.957,95,0,2,0,0,0,0,84,182,25,1,06-Jun,Digestive system,Medical,Tuesday,Graduate,Summer,27-35,Overweight,91-95,No
+1,13,3,1,235,11,14,37,253.957,95,0,3,1,0,0,1,88,172,29,8,06-Jun,Musculoskeletal,Medical,Tuesday,Postgraduate,Summer,36-45,Overweight,91-95,No
+22,23,5,1,179,26,9,30,230.29,92,0,3,0,0,0,0,56,171,19,2,07-Jul,Medical consultation,Administrative,Thursday,Postgraduate,Summer,27-35,Normal,91-95,No
+28,25,5,1,225,26,9,28,230.29,92,0,1,1,0,0,2,69,169,24,4,07-Jul,Laboratory examination,Administrative,Thursday,High school,Summer,27-35,Normal,91-95,No
+20,13,6,1,260,50,11,36,230.29,92,0,1,4,1,0,0,65,168,23,8,07-Jul,Musculoskeletal,Medical,Friday,High school,Summer,36-45,Normal,91-95,No
+21,7,2,1,268,11,8,33,230.29,92,0,2,0,0,0,0,79,178,25,8,07-Jul,Eye diseases,Medical,Monday,Graduate,Summer,27-35,Overweight,91-95,No
+18,25,6,1,330,16,4,28,230.29,92,0,2,0,0,0,0,84,182,25,8,07-Jul,Laboratory examination,Administrative,Friday,Graduate,Summer,27-35,Overweight,91-95,No
+34,26,6,1,118,10,10,37,230.29,92,0,1,0,0,0,0,83,172,28,8,07-Jul,Unjustified absence,Unjustified,Friday,High school,Summer,36-45,Overweight,91-95,No
+20,26,2,1,260,50,11,36,230.29,92,0,1,4,1,0,0,65,168,23,4,07-Jul,Unjustified absence,Unjustified,Monday,High school,Summer,36-45,Normal,91-95,No
+34,28,3,1,118,10,10,37,230.29,92,0,1,0,0,0,0,83,172,28,8,07-Jul,Dental consultation,Administrative,Tuesday,High school,Summer,36-45,Overweight,91-95,No
+26,15,2,1,300,26,13,43,230.29,92,0,1,2,1,1,1,77,175,25,8,07-Jul,Pregnancy,Medical,Monday,High school,Summer,36-45,Overweight,91-95,No
+2,23,2,1,235,29,12,48,230.29,92,0,1,1,0,1,5,88,163,33,1,07-Jul,Medical consultation,Administrative,Monday,High school,Summer,46-58,Obese,91-95,No
+24,28,3,1,246,25,16,41,230.29,92,0,1,0,1,0,0,67,170,23,2,07-Jul,Dental consultation,Administrative,Tuesday,High school,Summer,36-45,Normal,91-95,No
+28,9,3,1,225,26,9,28,230.29,92,0,1,1,0,0,2,69,169,24,112,07-Jul,Circulatory system,Medical,Tuesday,High school,Summer,27-35,Normal,91-95,No
+3,28,3,1,179,51,18,38,230.29,92,0,1,0,1,0,0,89,170,31,1,07-Jul,Dental consultation,Administrative,Tuesday,High school,Summer,36-45,Obese,91-95,No
+36,23,6,1,118,13,18,50,230.29,92,0,1,1,1,0,0,98,178,31,1,07-Jul,Medical consultation,Administrative,Friday,High school,Summer,46-58,Obese,91-95,No
+10,22,6,1,361,52,3,28,230.29,92,0,1,1,1,0,4,80,172,27,8,07-Jul,Patient follow-up,Administrative,Friday,High school,Summer,27-35,Overweight,91-95,No
+11,22,2,1,289,36,13,33,230.29,92,0,1,2,1,0,1,90,172,30,8,07-Jul,Patient follow-up,Administrative,Monday,High school,Summer,27-35,Obese,91-95,No
+5,26,2,1,235,20,13,43,230.29,92,0,1,1,1,0,0,106,167,38,8,07-Jul,Unjustified absence,Unjustified,Monday,High school,Summer,36-45,Obese,91-95,No
+15,28,5,1,291,31,12,40,230.29,92,0,1,1,1,0,1,73,171,25,1,07-Jul,Dental consultation,Administrative,Thursday,High school,Summer,36-45,Overweight,91-95,No
+7,23,5,1,279,5,14,39,230.29,92,0,1,2,1,1,0,68,168,24,2,07-Jul,Medical consultation,Administrative,Thursday,High school,Summer,36-45,Normal,91-95,No
+3,25,5,1,179,51,18,38,249.797,93,0,1,0,1,0,0,89,170,31,4,08-Aug,Laboratory examination,Administrative,Thursday,High school,Summer,36-45,Obese,91-95,No
+17,25,2,1,179,22,17,40,249.797,93,0,2,2,0,1,0,63,170,22,1,08-Aug,Laboratory examination,Administrative,Monday,Graduate,Summer,36-45,Normal,91-95,No
+24,28,3,1,246,25,16,41,249.797,93,0,1,0,1,0,0,67,170,23,4,08-Aug,Dental consultation,Administrative,Tuesday,High school,Summer,36-45,Normal,91-95,No
+34,28,3,1,118,10,10,37,249.797,93,0,1,0,0,0,0,83,172,28,4,08-Aug,Dental consultation,Administrative,Tuesday,High school,Summer,36-45,Overweight,91-95,No
+11,26,3,1,289,36,13,33,249.797,93,0,1,2,1,0,1,90,172,30,8,08-Aug,Unjustified absence,Unjustified,Tuesday,High school,Summer,27-35,Obese,91-95,No
+5,26,3,1,235,20,13,43,249.797,93,0,1,1,1,0,0,106,167,38,8,08-Aug,Unjustified absence,Unjustified,Tuesday,High school,Summer,36-45,Obese,91-95,No
+15,28,5,1,291,31,12,40,249.797,93,0,1,1,1,0,1,73,171,25,4,08-Aug,Dental consultation,Administrative,Thursday,High school,Summer,36-45,Overweight,91-95,No
+3,25,2,1,179,51,18,38,249.797,93,0,1,0,1,0,0,89,170,31,4,08-Aug,Laboratory examination,Administrative,Monday,High school,Summer,36-45,Obese,91-95,No
+17,25,3,1,179,22,17,40,249.797,93,0,2,2,0,1,0,63,170,22,8,08-Aug,Laboratory examination,Administrative,Tuesday,Graduate,Summer,36-45,Normal,91-95,No
+18,23,5,1,330,16,4,28,249.797,93,0,2,0,0,0,0,84,182,25,16,08-Aug,Medical consultation,Administrative,Thursday,Graduate,Summer,27-35,Overweight,91-95,No
+1,23,3,1,235,11,14,37,249.797,93,0,3,1,0,0,1,88,172,29,4,08-Aug,Medical consultation,Administrative,Tuesday,Postgraduate,Summer,36-45,Overweight,91-95,No
+24,28,3,1,246,25,16,41,249.797,93,0,1,0,1,0,0,67,170,23,1,08-Aug,Dental consultation,Administrative,Tuesday,High school,Summer,36-45,Normal,91-95,No
+34,28,3,1,118,10,10,37,249.797,93,0,1,0,0,0,0,83,172,28,5,08-Aug,Dental consultation,Administrative,Tuesday,High school,Summer,36-45,Overweight,91-95,No
+15,28,5,1,291,31,12,40,249.797,93,0,1,1,1,0,1,73,171,25,2,08-Aug,Dental consultation,Administrative,Thursday,High school,Summer,36-45,Overweight,91-95,No
+20,28,2,1,260,50,11,36,249.797,93,0,1,4,1,0,0,65,168,23,3,08-Aug,Dental consultation,Administrative,Monday,High school,Summer,36-45,Normal,91-95,No
+24,28,3,1,246,25,16,41,261.756,87,0,1,0,1,0,0,67,170,23,1,09-Sep,Dental consultation,Administrative,Tuesday,High school,Autumn,36-45,Normal,81-90,No
+34,28,3,1,118,10,10,37,261.756,87,0,1,0,0,0,0,83,172,28,3,09-Sep,Dental consultation,Administrative,Tuesday,High school,Autumn,36-45,Overweight,81-90,No
+14,23,3,1,155,12,14,34,261.756,87,0,1,2,1,0,0,95,196,25,2,09-Sep,Medical consultation,Administrative,Tuesday,High school,Autumn,27-35,Overweight,81-90,No
+15,28,5,1,291,31,12,40,261.756,87,0,1,1,1,0,1,73,171,25,2,09-Sep,Dental consultation,Administrative,Thursday,High school,Autumn,36-45,Overweight,81-90,No
+22,23,6,1,179,26,9,30,261.756,87,0,3,0,0,0,0,56,171,19,8,09-Sep,Medical consultation,Administrative,Friday,Postgraduate,Autumn,27-35,Normal,81-90,No
+33,23,6,1,248,25,14,47,261.756,87,0,1,2,0,0,1,86,165,32,1,09-Sep,Medical consultation,Administrative,Friday,High school,Autumn,46-58,Obese,81-90,No
+3,23,2,1,179,51,18,38,261.756,87,0,1,0,1,0,0,89,170,31,4,09-Sep,Medical consultation,Administrative,Monday,High school,Autumn,36-45,Obese,81-90,No
+28,23,4,1,225,26,9,28,261.756,87,0,1,1,0,0,2,69,169,24,1,09-Sep,Medical consultation,Administrative,Wednesday,High school,Autumn,27-35,Normal,81-90,No
+22,23,2,1,179,26,9,30,261.756,87,0,3,0,0,0,0,56,171,19,2,09-Sep,Medical consultation,Administrative,Monday,Postgraduate,Autumn,27-35,Normal,81-90,No
+13,23,3,4,369,17,12,31,261.756,87,0,1,3,1,0,0,70,169,25,8,09-Sep,Medical consultation,Administrative,Tuesday,High school,Autumn,27-35,Overweight,81-90,No
+10,22,3,4,361,52,3,28,261.756,87,0,1,1,1,0,4,80,172,27,8,09-Sep,Patient follow-up,Administrative,Tuesday,High school,Autumn,27-35,Overweight,81-90,No
+32,4,5,4,289,48,29,49,284.853,91,0,1,0,0,0,2,108,172,36,1,10-Oct,Endocrine disorders,Medical,Thursday,High school,Autumn,46-58,Obese,91-95,No
+25,11,5,4,235,16,8,32,284.853,91,0,3,0,0,0,0,75,178,25,3,10-Oct,Digestive system,Medical,Thursday,Postgraduate,Autumn,27-35,Overweight,91-95,No
+24,26,6,4,246,25,16,41,284.853,91,0,1,0,1,0,0,67,170,23,8,10-Oct,Unjustified absence,Unjustified,Friday,High school,Autumn,36-45,Normal,91-95,No
+32,14,4,4,289,48,29,49,284.853,91,0,1,0,0,0,2,108,172,36,3,10-Oct,Genitourinary,Medical,Wednesday,High school,Autumn,46-58,Obese,91-95,No
+15,28,4,4,291,31,12,40,284.853,91,0,1,1,1,0,1,73,171,25,2,10-Oct,Dental consultation,Administrative,Wednesday,High school,Autumn,36-45,Overweight,91-95,No
+34,23,3,4,118,10,10,37,284.853,91,0,1,0,0,0,0,83,172,28,2,10-Oct,Medical consultation,Administrative,Tuesday,High school,Autumn,36-45,Overweight,91-95,No
+32,23,5,4,289,48,29,49,284.853,91,0,1,0,0,0,2,108,172,36,2,10-Oct,Medical consultation,Administrative,Thursday,High school,Autumn,46-58,Obese,91-95,No
+15,23,6,4,291,31,12,40,284.853,91,0,1,1,1,0,1,73,171,25,1,10-Oct,Medical consultation,Administrative,Friday,High school,Autumn,36-45,Overweight,91-95,No
+28,23,3,4,225,26,9,28,284.853,91,0,1,1,0,0,2,69,169,24,2,10-Oct,Medical consultation,Administrative,Tuesday,High school,Autumn,27-35,Normal,91-95,No
+13,23,3,4,369,17,12,31,284.853,91,0,1,3,1,0,0,70,169,25,8,10-Oct,Medical consultation,Administrative,Tuesday,High school,Autumn,27-35,Overweight,91-95,No
+13,23,3,4,369,17,12,31,284.853,91,0,1,3,1,0,0,70,169,25,3,10-Oct,Medical consultation,Administrative,Tuesday,High school,Autumn,27-35,Overweight,91-95,No
+28,23,3,4,225,26,9,28,284.853,91,0,1,1,0,0,2,69,169,24,4,10-Oct,Medical consultation,Administrative,Tuesday,High school,Autumn,27-35,Normal,91-95,No
+13,26,3,4,369,17,12,31,284.853,91,0,1,3,1,0,0,70,169,25,8,10-Oct,Unjustified absence,Unjustified,Tuesday,High school,Autumn,27-35,Overweight,91-95,No
+3,28,4,4,179,51,18,38,284.853,91,0,1,0,1,0,0,89,170,31,3,10-Oct,Dental consultation,Administrative,Wednesday,High school,Autumn,36-45,Obese,91-95,No
+9,1,4,4,228,14,16,58,284.853,91,0,1,2,0,0,1,65,172,22,1,10-Oct,Infectious diseases,Medical,Wednesday,High school,Autumn,46-58,Normal,91-95,No
+15,23,4,4,291,31,12,40,284.853,91,0,1,1,1,0,1,73,171,25,1,10-Oct,Medical consultation,Administrative,Wednesday,High school,Autumn,36-45,Overweight,91-95,No
+13,10,5,4,369,17,12,31,284.853,91,0,1,3,1,0,0,70,169,25,8,10-Oct,Respiratory system,Medical,Thursday,High school,Autumn,27-35,Overweight,91-95,No
+28,13,5,4,225,26,9,28,284.853,91,0,1,1,0,0,2,69,169,24,1,10-Oct,Musculoskeletal,Medical,Thursday,High school,Autumn,27-35,Normal,91-95,No
+13,10,6,4,369,17,12,31,284.853,91,0,1,3,1,0,0,70,169,25,8,10-Oct,Respiratory system,Medical,Friday,High school,Autumn,27-35,Overweight,91-95,No
+28,10,6,4,225,26,9,28,284.853,91,0,1,1,0,0,2,69,169,24,3,10-Oct,Respiratory system,Medical,Friday,High school,Autumn,27-35,Normal,91-95,No
+6,23,2,4,189,29,13,33,284.853,91,0,1,2,0,0,2,69,167,25,8,10-Oct,Medical consultation,Administrative,Monday,High school,Autumn,27-35,Overweight,91-95,No
+25,6,2,4,235,16,8,32,284.853,91,0,3,0,0,0,0,75,178,25,8,10-Oct,Nervous system,Medical,Monday,Postgraduate,Autumn,27-35,Overweight,91-95,No
+33,10,2,4,248,25,14,47,284.853,91,0,1,2,0,0,1,86,165,32,8,10-Oct,Respiratory system,Medical,Monday,High school,Autumn,46-58,Obese,91-95,No
+28,0,2,4,225,26,9,28,284.853,91,1,1,1,0,0,2,69,169,24,0,10-Oct,Not specified,Not specified,Monday,High school,Autumn,27-35,Normal,91-95,Yes
+28,13,3,4,225,26,9,28,284.853,91,0,1,1,0,0,2,69,169,24,3,10-Oct,Musculoskeletal,Medical,Tuesday,High school,Autumn,27-35,Normal,91-95,No
+3,21,3,4,179,51,18,38,268.519,93,0,1,0,1,0,0,89,170,31,1,11-Nov,Health-service factors,Medical,Tuesday,High school,Autumn,36-45,Obese,91-95,No
+34,28,4,4,118,10,10,37,268.519,93,0,1,0,0,0,0,83,172,28,3,11-Nov,Dental consultation,Administrative,Wednesday,High school,Autumn,36-45,Overweight,91-95,No
+18,2,4,4,330,16,4,28,268.519,93,0,2,0,0,0,0,84,182,25,24,11-Nov,Neoplasms,Medical,Wednesday,Graduate,Autumn,27-35,Overweight,91-95,No
+3,28,6,4,179,51,18,38,268.519,93,0,1,0,1,0,0,89,170,31,1,11-Nov,Dental consultation,Administrative,Friday,High school,Autumn,36-45,Obese,91-95,No
+34,9,3,4,118,10,10,37,268.519,93,0,1,0,0,0,0,83,172,28,8,11-Nov,Circulatory system,Medical,Tuesday,High school,Autumn,36-45,Overweight,91-95,No
+11,24,4,4,289,36,13,33,268.519,93,0,1,2,1,0,1,90,172,30,8,11-Nov,Blood donation,Administrative,Wednesday,High school,Autumn,27-35,Obese,91-95,No
+25,1,6,4,235,16,8,32,268.519,93,0,3,0,0,0,0,75,178,25,8,11-Nov,Infectious diseases,Medical,Friday,Postgraduate,Autumn,27-35,Overweight,91-95,No
+28,23,6,4,225,26,9,28,268.519,93,0,1,1,0,0,2,69,169,24,4,11-Nov,Medical consultation,Administrative,Friday,High school,Autumn,27-35,Normal,91-95,No
+10,22,3,4,361,52,3,28,268.519,93,0,1,1,1,0,4,80,172,27,8,11-Nov,Patient follow-up,Administrative,Tuesday,High school,Autumn,27-35,Overweight,91-95,No
+15,28,4,4,291,31,12,40,268.519,93,0,1,1,1,0,1,73,171,25,2,11-Nov,Dental consultation,Administrative,Wednesday,High school,Autumn,36-45,Overweight,91-95,No
+34,13,5,4,118,10,10,37,268.519,93,0,1,0,0,0,0,83,172,28,2,11-Nov,Musculoskeletal,Medical,Thursday,High school,Autumn,36-45,Overweight,91-95,No
+28,14,5,4,225,26,9,28,268.519,93,0,1,1,0,0,2,69,169,24,3,11-Nov,Genitourinary,Medical,Thursday,High school,Autumn,27-35,Normal,91-95,No
+3,28,2,4,179,51,18,38,268.519,93,0,1,0,1,0,0,89,170,31,1,11-Nov,Dental consultation,Administrative,Monday,High school,Autumn,36-45,Obese,91-95,No
+34,23,2,4,118,10,10,37,268.519,93,0,1,0,0,0,0,83,172,28,8,11-Nov,Medical consultation,Administrative,Monday,High school,Autumn,36-45,Overweight,91-95,No
+34,8,3,4,118,10,10,37,268.519,93,0,1,0,0,0,0,83,172,28,8,11-Nov,Ear diseases,Medical,Tuesday,High school,Autumn,36-45,Overweight,91-95,No
+28,23,3,4,225,26,9,28,268.519,93,0,1,1,0,0,2,69,169,24,2,11-Nov,Medical consultation,Administrative,Tuesday,High school,Autumn,27-35,Normal,91-95,No
+15,0,3,4,291,31,12,40,268.519,93,1,1,1,1,0,1,73,171,25,0,11-Nov,Not specified,Not specified,Tuesday,High school,Autumn,36-45,Overweight,91-95,Yes
+11,0,4,4,289,36,13,33,268.519,93,1,1,2,1,0,1,90,172,30,0,11-Nov,Not specified,Not specified,Wednesday,High school,Autumn,27-35,Obese,91-95,Yes
+33,14,5,4,248,25,14,47,268.519,93,0,1,2,0,0,1,86,165,32,4,11-Nov,Genitourinary,Medical,Thursday,High school,Autumn,46-58,Obese,91-95,No
+5,0,5,4,235,20,13,43,268.519,93,1,1,1,1,0,0,106,167,38,0,11-Nov,Not specified,Not specified,Thursday,High school,Autumn,36-45,Obese,91-95,Yes
+28,23,6,4,225,26,9,28,268.519,93,0,1,1,0,0,2,69,169,24,2,11-Nov,Medical consultation,Administrative,Friday,High school,Autumn,27-35,Normal,91-95,No
+13,26,6,4,369,17,12,31,268.519,93,0,1,3,1,0,0,70,169,25,8,11-Nov,Unjustified absence,Unjustified,Friday,High school,Autumn,27-35,Overweight,91-95,No
+10,28,2,4,361,52,3,28,268.519,93,0,1,1,1,0,4,80,172,27,2,11-Nov,Dental consultation,Administrative,Monday,High school,Autumn,27-35,Overweight,91-95,No
+3,13,3,4,179,51,18,38,280.549,98,0,1,0,1,0,0,89,170,31,32,12-Dec,Musculoskeletal,Medical,Tuesday,High school,Winter,36-45,Obese,96-100,No
+15,28,4,4,291,31,12,40,280.549,98,0,1,1,1,0,1,73,171,25,1,12-Dec,Dental consultation,Administrative,Wednesday,High school,Winter,36-45,Overweight,96-100,No
+28,23,4,4,225,26,9,28,280.549,98,0,1,1,0,0,2,69,169,24,3,12-Dec,Medical consultation,Administrative,Wednesday,High school,Winter,27-35,Normal,96-100,No
+22,13,6,4,179,26,9,30,280.549,98,0,3,0,0,0,0,56,171,19,1,12-Dec,Musculoskeletal,Medical,Friday,Postgraduate,Winter,27-35,Normal,96-100,No
+28,23,6,4,225,26,9,28,280.549,98,0,1,1,0,0,2,69,169,24,3,12-Dec,Medical consultation,Administrative,Friday,High school,Winter,27-35,Normal,96-100,No
+10,14,5,4,361,52,3,28,280.549,98,0,1,1,1,0,4,80,172,27,4,12-Dec,Genitourinary,Medical,Thursday,High school,Winter,27-35,Overweight,96-100,No
+17,18,6,4,179,22,17,40,280.549,98,0,2,2,0,1,0,63,170,22,2,12-Dec,Symptoms / abnormal findings,Medical,Friday,Graduate,Winter,36-45,Normal,96-100,No
+5,26,6,4,235,20,13,43,280.549,98,0,1,1,1,0,0,106,167,38,8,12-Dec,Unjustified absence,Unjustified,Friday,High school,Winter,36-45,Obese,96-100,No
+12,18,2,4,233,51,1,31,280.549,98,0,2,1,1,0,8,68,178,21,8,12-Dec,Symptoms / abnormal findings,Medical,Monday,Graduate,Winter,27-35,Normal,96-100,No
+22,13,3,4,179,26,9,30,280.549,98,0,3,0,0,0,0,56,171,19,16,12-Dec,Musculoskeletal,Medical,Tuesday,Postgraduate,Winter,27-35,Normal,96-100,No
+28,23,3,4,225,26,9,28,280.549,98,0,1,1,0,0,2,69,169,24,2,12-Dec,Medical consultation,Administrative,Tuesday,High school,Winter,27-35,Normal,96-100,No
+28,23,5,4,225,26,9,28,280.549,98,0,1,1,0,0,2,69,169,24,3,12-Dec,Medical consultation,Administrative,Thursday,High school,Winter,27-35,Normal,96-100,No
+28,23,2,4,225,26,9,28,280.549,98,0,1,1,0,0,2,69,169,24,2,12-Dec,Medical consultation,Administrative,Monday,High school,Winter,27-35,Normal,96-100,No
+14,18,3,2,155,12,14,34,280.549,98,0,1,2,1,0,0,95,196,25,80,12-Dec,Symptoms / abnormal findings,Medical,Tuesday,High school,Winter,27-35,Overweight,96-100,No
+22,12,2,2,179,26,9,30,313.532,96,0,3,0,0,0,0,56,171,19,24,01-Jan,Skin diseases,Medical,Monday,Postgraduate,Winter,27-35,Normal,96-100,No
+22,12,5,2,179,26,9,30,313.532,96,0,3,0,0,0,0,56,171,19,16,01-Jan,Skin diseases,Medical,Thursday,Postgraduate,Winter,27-35,Normal,96-100,No
+17,25,5,2,179,22,17,40,313.532,96,0,2,2,0,1,0,63,170,22,2,01-Jan,Laboratory examination,Administrative,Thursday,Graduate,Winter,36-45,Normal,96-100,No
+17,25,6,2,179,22,17,40,313.532,96,0,2,2,0,1,0,63,170,22,2,01-Jan,Laboratory examination,Administrative,Friday,Graduate,Winter,36-45,Normal,96-100,No
+22,13,2,2,179,26,9,30,313.532,96,0,3,0,0,0,0,56,171,19,3,01-Jan,Musculoskeletal,Medical,Monday,Postgraduate,Winter,27-35,Normal,96-100,No
+17,25,4,2,179,22,17,40,313.532,96,0,2,2,0,1,0,63,170,22,2,01-Jan,Laboratory examination,Administrative,Wednesday,Graduate,Winter,36-45,Normal,96-100,No
+32,10,5,2,289,48,29,49,313.532,96,0,1,0,0,0,2,108,172,36,8,01-Jan,Respiratory system,Medical,Thursday,High school,Winter,46-58,Obese,96-100,No
+17,18,6,2,179,22,17,40,313.532,96,0,2,2,0,1,0,63,170,22,3,01-Jan,Symptoms / abnormal findings,Medical,Friday,Graduate,Winter,36-45,Normal,96-100,No
+22,27,2,2,179,26,9,30,313.532,96,0,3,0,0,0,0,56,171,19,2,01-Jan,Physiotherapy,Administrative,Monday,Postgraduate,Winter,27-35,Normal,96-100,No
+14,18,3,2,155,12,14,34,313.532,96,0,1,2,1,0,0,95,196,25,8,01-Jan,Symptoms / abnormal findings,Medical,Tuesday,High school,Winter,27-35,Overweight,96-100,No
+22,27,4,2,179,26,9,30,313.532,96,0,3,0,0,0,0,56,171,19,2,01-Jan,Physiotherapy,Administrative,Wednesday,Postgraduate,Winter,27-35,Normal,96-100,No
+3,27,4,2,179,51,18,38,313.532,96,0,1,0,1,0,0,89,170,31,3,01-Jan,Physiotherapy,Administrative,Wednesday,High school,Winter,36-45,Obese,96-100,No
+11,13,4,2,289,36,13,33,313.532,96,0,1,2,1,0,1,90,172,30,8,01-Jan,Musculoskeletal,Medical,Wednesday,High school,Winter,27-35,Obese,96-100,No
+3,27,5,2,179,51,18,38,313.532,96,0,1,0,1,0,0,89,170,31,3,01-Jan,Physiotherapy,Administrative,Thursday,High school,Winter,36-45,Obese,96-100,No
+3,27,6,2,179,51,18,38,313.532,96,0,1,0,1,0,0,89,170,31,2,01-Jan,Physiotherapy,Administrative,Friday,High school,Winter,36-45,Obese,96-100,No
+3,13,3,2,179,51,18,38,264.249,97,0,1,0,1,0,0,89,170,31,8,02-Feb,Musculoskeletal,Medical,Tuesday,High school,Winter,36-45,Obese,96-100,No
+28,23,3,2,225,26,9,28,264.249,97,0,1,1,0,0,2,69,169,24,3,02-Feb,Medical consultation,Administrative,Tuesday,High school,Winter,27-35,Normal,96-100,No
+33,1,4,2,248,25,14,47,264.249,97,0,1,2,0,0,1,86,165,32,8,02-Feb,Infectious diseases,Medical,Wednesday,High school,Winter,46-58,Obese,96-100,No
+3,27,4,2,179,51,18,38,264.249,97,0,1,0,1,0,0,89,170,31,2,02-Feb,Physiotherapy,Administrative,Wednesday,High school,Winter,36-45,Obese,96-100,No
+28,28,5,2,225,26,9,28,264.249,97,0,1,1,0,0,2,69,169,24,3,02-Feb,Dental consultation,Administrative,Thursday,High school,Winter,27-35,Normal,96-100,No
+3,27,5,2,179,51,18,38,264.249,97,0,1,0,1,0,0,89,170,31,2,02-Feb,Physiotherapy,Administrative,Thursday,High school,Winter,36-45,Obese,96-100,No
+22,27,5,2,179,26,9,30,264.249,97,0,3,0,0,0,0,56,171,19,2,02-Feb,Physiotherapy,Administrative,Thursday,Postgraduate,Winter,27-35,Normal,96-100,No
+29,28,6,2,225,15,15,41,264.249,97,0,4,2,1,0,2,94,182,28,2,02-Feb,Dental consultation,Administrative,Friday,Master/Doctor,Winter,36-45,Overweight,96-100,No
+3,27,6,2,179,51,18,38,264.249,97,0,1,0,1,0,0,89,170,31,2,02-Feb,Physiotherapy,Administrative,Friday,High school,Winter,36-45,Obese,96-100,No
+12,19,2,2,233,51,1,31,264.249,97,0,2,1,1,0,8,68,178,21,2,02-Feb,Injury and poisoning,Medical,Monday,Graduate,Winter,27-35,Normal,96-100,No
+3,27,2,2,179,51,18,38,264.249,97,0,1,0,1,0,0,89,170,31,2,02-Feb,Physiotherapy,Administrative,Monday,High school,Winter,36-45,Obese,96-100,No
+28,7,3,2,225,26,9,28,264.249,97,0,1,1,0,0,2,69,169,24,8,02-Feb,Eye diseases,Medical,Tuesday,High school,Winter,27-35,Normal,96-100,No
+3,27,4,2,179,51,18,38,264.249,97,0,1,0,1,0,0,89,170,31,3,02-Feb,Physiotherapy,Administrative,Wednesday,High school,Winter,36-45,Obese,96-100,No
+3,27,5,2,179,51,18,38,264.249,97,0,1,0,1,0,0,89,170,31,3,02-Feb,Physiotherapy,Administrative,Thursday,High school,Winter,36-45,Obese,96-100,No
+28,25,5,2,225,26,9,28,264.249,97,0,1,1,0,0,2,69,169,24,3,02-Feb,Laboratory examination,Administrative,Thursday,High school,Winter,27-35,Normal,96-100,No
+22,13,5,2,179,26,9,30,264.249,97,0,3,0,0,0,0,56,171,19,2,02-Feb,Musculoskeletal,Medical,Thursday,Postgraduate,Winter,27-35,Normal,96-100,No
+17,23,6,2,179,22,17,40,264.249,97,0,2,2,0,1,0,63,170,22,2,02-Feb,Medical consultation,Administrative,Friday,Graduate,Winter,36-45,Normal,96-100,No
+3,27,6,2,179,51,18,38,264.249,97,0,1,0,1,0,0,89,170,31,3,02-Feb,Physiotherapy,Administrative,Friday,High school,Winter,36-45,Obese,96-100,No
+12,12,4,2,233,51,1,31,264.249,97,0,2,1,1,0,8,68,178,21,3,02-Feb,Skin diseases,Medical,Wednesday,Graduate,Winter,27-35,Normal,96-100,No
+22,27,4,2,179,26,9,30,264.249,97,0,3,0,0,0,0,56,171,19,2,02-Feb,Physiotherapy,Administrative,Wednesday,Postgraduate,Winter,27-35,Normal,96-100,No
+3,13,5,2,179,51,18,38,264.249,97,0,1,0,1,0,0,89,170,31,8,02-Feb,Musculoskeletal,Medical,Thursday,High school,Winter,36-45,Obese,96-100,No
+14,25,2,2,155,12,14,34,264.249,97,0,1,2,1,0,0,95,196,25,5,02-Feb,Laboratory examination,Administrative,Monday,High school,Winter,27-35,Overweight,96-100,No
+25,25,2,2,235,16,8,32,264.249,97,0,3,0,0,0,0,75,178,25,3,02-Feb,Laboratory examination,Administrative,Monday,Postgraduate,Winter,27-35,Overweight,96-100,No
+28,7,2,2,225,26,9,28,264.249,97,0,1,1,0,0,2,69,169,24,2,02-Feb,Eye diseases,Medical,Monday,High school,Winter,27-35,Normal,96-100,No
+3,27,3,2,179,51,18,38,264.249,97,0,1,0,1,0,0,89,170,31,2,02-Feb,Physiotherapy,Administrative,Tuesday,High school,Winter,36-45,Obese,96-100,No
+33,23,3,2,248,25,14,47,264.249,97,0,1,2,0,0,1,86,165,32,2,02-Feb,Medical consultation,Administrative,Tuesday,High school,Winter,46-58,Obese,96-100,No
+28,25,3,2,225,26,9,28,264.249,97,0,1,1,0,0,2,69,169,24,2,02-Feb,Laboratory examination,Administrative,Tuesday,High school,Winter,27-35,Normal,96-100,No
+25,25,6,2,235,16,8,32,264.249,97,0,3,0,0,0,0,75,178,25,2,02-Feb,Laboratory examination,Administrative,Friday,Postgraduate,Winter,27-35,Overweight,96-100,No
+3,27,2,2,179,51,18,38,222.196,99,0,1,0,1,0,0,89,170,31,2,03-Mar,Physiotherapy,Administrative,Monday,High school,Spring,36-45,Obese,96-100,No
+33,23,2,2,248,25,14,47,222.196,99,0,1,2,0,0,1,86,165,32,2,03-Mar,Medical consultation,Administrative,Monday,High school,Spring,46-58,Obese,96-100,No
+9,25,3,2,228,14,16,58,222.196,99,0,1,2,0,0,1,65,172,22,3,03-Mar,Laboratory examination,Administrative,Tuesday,High school,Spring,46-58,Normal,96-100,No
+33,25,3,2,248,25,14,47,222.196,99,0,1,2,0,0,1,86,165,32,3,03-Mar,Laboratory examination,Administrative,Tuesday,High school,Spring,46-58,Obese,96-100,No
+9,12,3,2,228,14,16,58,222.196,99,0,1,2,0,0,1,65,172,22,112,03-Mar,Skin diseases,Medical,Tuesday,High school,Spring,46-58,Normal,96-100,No
+3,27,4,2,179,51,18,38,222.196,99,0,1,0,1,0,0,89,170,31,2,03-Mar,Physiotherapy,Administrative,Wednesday,High school,Spring,36-45,Obese,96-100,No
+28,27,5,2,225,26,9,28,222.196,99,0,1,1,0,0,2,69,169,24,2,03-Mar,Physiotherapy,Administrative,Thursday,High school,Spring,27-35,Normal,96-100,No
+3,27,5,2,179,51,18,38,222.196,99,0,1,0,1,0,0,89,170,31,3,03-Mar,Physiotherapy,Administrative,Thursday,High school,Spring,36-45,Obese,96-100,No
+28,25,5,2,225,26,9,28,222.196,99,0,1,1,0,0,2,69,169,24,2,03-Mar,Laboratory examination,Administrative,Thursday,High school,Spring,27-35,Normal,96-100,No
+22,27,6,2,179,26,9,30,222.196,99,0,3,0,0,0,0,56,171,19,3,03-Mar,Physiotherapy,Administrative,Friday,Postgraduate,Spring,27-35,Normal,96-100,No
+25,25,2,2,235,16,8,32,222.196,99,0,3,0,0,0,0,75,178,25,3,03-Mar,Laboratory examination,Administrative,Monday,Postgraduate,Spring,27-35,Overweight,96-100,No
+10,19,2,2,361,52,3,28,222.196,99,0,1,1,1,0,4,80,172,27,8,03-Mar,Injury and poisoning,Medical,Monday,High school,Spring,27-35,Overweight,96-100,No
+3,13,3,2,179,51,18,38,222.196,99,0,1,0,1,0,0,89,170,31,8,03-Mar,Musculoskeletal,Medical,Tuesday,High school,Spring,36-45,Obese,96-100,No
+22,27,6,2,179,26,9,30,222.196,99,0,3,0,0,0,0,56,171,19,2,03-Mar,Physiotherapy,Administrative,Friday,Postgraduate,Spring,27-35,Normal,96-100,No
+3,10,2,2,179,51,18,38,222.196,99,0,1,0,1,0,0,89,170,31,4,03-Mar,Respiratory system,Medical,Monday,High school,Spring,36-45,Obese,96-100,No
+33,13,2,2,248,25,14,47,222.196,99,0,1,2,0,0,1,86,165,32,2,03-Mar,Musculoskeletal,Medical,Monday,High school,Spring,46-58,Obese,96-100,No
+3,27,2,2,179,51,18,38,222.196,99,0,1,0,1,0,0,89,170,31,3,03-Mar,Physiotherapy,Administrative,Monday,High school,Spring,36-45,Obese,96-100,No
+28,7,2,2,225,26,9,28,222.196,99,0,1,1,0,0,2,69,169,24,8,03-Mar,Eye diseases,Medical,Monday,High school,Spring,27-35,Normal,96-100,No
+3,27,3,2,179,51,18,38,222.196,99,0,1,0,1,0,0,89,170,31,2,03-Mar,Physiotherapy,Administrative,Tuesday,High school,Spring,36-45,Obese,96-100,No
+11,23,4,2,289,36,13,33,222.196,99,0,1,2,1,0,1,90,172,30,8,03-Mar,Medical consultation,Administrative,Wednesday,High school,Spring,27-35,Obese,96-100,No
+9,25,4,2,228,14,16,58,222.196,99,0,1,2,0,0,1,65,172,22,2,03-Mar,Laboratory examination,Administrative,Wednesday,High school,Spring,46-58,Normal,96-100,No
+33,23,5,2,248,25,14,47,222.196,99,0,1,2,0,0,1,86,165,32,3,03-Mar,Medical consultation,Administrative,Thursday,High school,Spring,46-58,Obese,96-100,No
+22,23,6,2,179,26,9,30,222.196,99,0,3,0,0,0,0,56,171,19,2,03-Mar,Medical consultation,Administrative,Friday,Postgraduate,Spring,27-35,Normal,96-100,No
+3,27,6,2,179,51,18,38,222.196,99,0,1,0,1,0,0,89,170,31,3,03-Mar,Physiotherapy,Administrative,Friday,High school,Spring,36-45,Obese,96-100,No
+3,27,3,3,179,51,18,38,222.196,99,0,1,0,1,0,0,89,170,31,3,03-Mar,Physiotherapy,Administrative,Tuesday,High school,Spring,36-45,Obese,96-100,No
+16,23,4,3,118,15,24,46,222.196,99,0,1,2,1,1,0,75,175,25,8,03-Mar,Medical consultation,Administrative,Wednesday,High school,Spring,46-58,Overweight,96-100,No
+14,13,4,3,155,12,14,34,222.196,99,0,1,2,1,0,0,95,196,25,24,03-Mar,Musculoskeletal,Medical,Wednesday,High school,Spring,27-35,Overweight,96-100,No
+3,27,4,3,179,51,18,38,222.196,99,0,1,0,1,0,0,89,170,31,3,03-Mar,Physiotherapy,Administrative,Wednesday,High school,Spring,36-45,Obese,96-100,No
+3,27,5,3,179,51,18,38,222.196,99,0,1,0,1,0,0,89,170,31,3,03-Mar,Physiotherapy,Administrative,Thursday,High school,Spring,36-45,Obese,96-100,No
+22,13,2,3,179,26,9,30,222.196,99,0,3,0,0,0,0,56,171,19,2,03-Mar,Musculoskeletal,Medical,Monday,Postgraduate,Spring,27-35,Normal,96-100,No
+11,19,2,3,289,36,13,33,222.196,99,0,1,2,1,0,1,90,172,30,104,03-Mar,Injury and poisoning,Medical,Monday,High school,Spring,27-35,Obese,96-100,No
+13,22,4,3,369,17,12,31,222.196,99,0,1,3,1,0,0,70,169,25,8,03-Mar,Patient follow-up,Administrative,Wednesday,High school,Spring,27-35,Overweight,96-100,No
+28,13,2,3,225,26,9,28,246.288,91,0,1,1,0,0,2,69,169,24,8,04-Apr,Musculoskeletal,Medical,Monday,High school,Spring,27-35,Normal,91-95,No
+34,10,2,3,118,10,10,37,246.288,91,0,1,0,0,0,0,83,172,28,8,04-Apr,Respiratory system,Medical,Monday,High school,Spring,36-45,Overweight,91-95,No
+10,19,3,3,361,52,3,28,246.288,91,0,1,1,1,0,4,80,172,27,8,04-Apr,Injury and poisoning,Medical,Tuesday,High school,Spring,27-35,Overweight,91-95,No
+33,19,4,3,248,25,14,47,246.288,91,0,1,2,0,0,1,86,165,32,8,04-Apr,Injury and poisoning,Medical,Wednesday,High school,Spring,46-58,Obese,91-95,No
+6,13,5,3,189,29,13,33,246.288,91,0,1,2,0,0,2,69,167,25,8,04-Apr,Musculoskeletal,Medical,Thursday,High school,Spring,27-35,Overweight,91-95,No
+22,27,6,3,179,26,9,30,246.288,91,0,3,0,0,0,0,56,171,19,2,04-Apr,Physiotherapy,Administrative,Friday,Postgraduate,Spring,27-35,Normal,91-95,No
+13,7,2,3,369,17,12,31,246.288,91,0,1,3,1,0,0,70,169,25,24,04-Apr,Eye diseases,Medical,Monday,High school,Spring,27-35,Overweight,91-95,No
+17,16,3,3,179,22,17,40,246.288,91,0,2,2,0,1,0,63,170,22,2,04-Apr,Perinatal conditions,Medical,Tuesday,Graduate,Spring,36-45,Normal,91-95,No
+36,23,3,3,118,13,18,50,246.288,91,0,1,1,1,0,0,98,178,31,3,04-Apr,Medical consultation,Administrative,Tuesday,High school,Spring,46-58,Obese,91-95,No
+10,23,3,3,361,52,3,28,246.288,91,0,1,1,1,0,4,80,172,27,2,04-Apr,Medical consultation,Administrative,Tuesday,High school,Spring,27-35,Overweight,91-95,No
+34,10,4,3,118,10,10,37,246.288,91,0,1,0,0,0,0,83,172,28,2,04-Apr,Respiratory system,Medical,Wednesday,High school,Spring,36-45,Overweight,91-95,No
+1,22,6,3,235,11,14,37,246.288,91,0,3,1,0,0,1,88,172,29,8,04-Apr,Patient follow-up,Administrative,Friday,Postgraduate,Spring,36-45,Overweight,91-95,No
+28,19,2,3,225,26,9,28,246.288,91,0,1,1,0,0,2,69,169,24,8,04-Apr,Injury and poisoning,Medical,Monday,High school,Spring,27-35,Normal,91-95,No
+25,16,3,3,235,16,8,32,246.288,91,0,3,0,0,0,0,75,178,25,3,04-Apr,Perinatal conditions,Medical,Tuesday,Postgraduate,Spring,27-35,Overweight,91-95,No
+14,28,3,3,155,12,14,34,246.288,91,0,1,2,1,0,0,95,196,25,4,04-Apr,Dental consultation,Administrative,Tuesday,High school,Spring,27-35,Overweight,91-95,No
+28,19,5,3,225,26,9,28,246.288,91,0,1,1,0,0,2,69,169,24,8,04-Apr,Injury and poisoning,Medical,Thursday,High school,Spring,27-35,Normal,91-95,No
+36,14,5,3,118,13,18,50,246.288,91,0,1,1,1,0,0,98,178,31,2,04-Apr,Genitourinary,Medical,Thursday,High school,Spring,46-58,Obese,91-95,No
+1,22,2,3,235,11,14,37,237.656,99,0,3,1,0,0,1,88,172,29,8,05-May,Patient follow-up,Administrative,Monday,Postgraduate,Spring,36-45,Overweight,96-100,No
+29,19,4,3,225,15,15,41,237.656,99,0,4,2,1,0,2,94,182,28,3,05-May,Injury and poisoning,Medical,Wednesday,Master/Doctor,Spring,36-45,Overweight,96-100,No
+25,28,4,3,235,16,8,32,237.656,99,0,3,0,0,0,0,75,178,25,2,05-May,Dental consultation,Administrative,Wednesday,Postgraduate,Spring,27-35,Overweight,96-100,No
+34,8,4,3,118,10,10,37,237.656,99,0,1,0,0,0,0,83,172,28,3,05-May,Ear diseases,Medical,Wednesday,High school,Spring,36-45,Overweight,96-100,No
+5,26,4,3,235,20,13,43,237.656,99,0,1,1,1,0,0,106,167,38,8,05-May,Unjustified absence,Unjustified,Wednesday,High school,Spring,36-45,Obese,96-100,No
+22,13,5,3,179,26,9,30,237.656,99,0,3,0,0,0,0,56,171,19,1,05-May,Musculoskeletal,Medical,Thursday,Postgraduate,Spring,27-35,Normal,96-100,No
+15,28,5,3,291,31,12,40,237.656,99,0,1,1,1,0,1,73,171,25,2,05-May,Dental consultation,Administrative,Thursday,High school,Spring,36-45,Overweight,96-100,No
+29,14,5,3,225,15,15,41,237.656,99,0,4,2,1,0,2,94,182,28,8,05-May,Genitourinary,Medical,Thursday,Master/Doctor,Spring,36-45,Overweight,96-100,No
+26,19,6,3,300,26,13,43,237.656,99,0,1,2,1,1,1,77,175,25,64,05-May,Injury and poisoning,Medical,Friday,High school,Spring,36-45,Overweight,96-100,No
+29,22,6,3,225,15,15,41,237.656,99,0,4,2,1,0,2,94,182,28,8,05-May,Patient follow-up,Administrative,Friday,Master/Doctor,Spring,36-45,Overweight,96-100,No
+22,27,6,3,179,26,9,30,237.656,99,0,3,0,0,0,0,56,171,19,2,05-May,Physiotherapy,Administrative,Friday,Postgraduate,Spring,27-35,Normal,96-100,No
+36,23,2,3,118,13,18,50,237.656,99,0,1,1,1,0,0,98,178,31,2,05-May,Medical consultation,Administrative,Monday,High school,Spring,46-58,Obese,96-100,No
+36,5,3,3,118,13,18,50,237.656,99,0,1,1,1,0,0,98,178,31,3,05-May,Mental disorders,Medical,Tuesday,High school,Spring,46-58,Obese,96-100,No
+34,28,3,3,118,10,10,37,237.656,99,0,1,0,0,0,0,83,172,28,1,05-May,Dental consultation,Administrative,Tuesday,High school,Spring,36-45,Overweight,96-100,No
+36,0,3,3,118,13,18,50,237.656,99,1,1,1,1,0,0,98,178,31,0,05-May,Not specified,Not specified,Tuesday,High school,Spring,46-58,Obese,96-100,Yes
+22,27,4,3,179,26,9,30,237.656,99,0,3,0,0,0,0,56,171,19,2,05-May,Physiotherapy,Administrative,Wednesday,Postgraduate,Spring,27-35,Normal,96-100,No
+23,0,4,3,378,49,11,36,237.656,99,1,1,2,0,1,4,65,174,21,0,05-May,Not specified,Not specified,Wednesday,High school,Spring,36-45,Normal,96-100,Yes
+17,16,6,3,179,22,17,40,237.656,99,0,2,2,0,1,0,63,170,22,1,05-May,Perinatal conditions,Medical,Friday,Graduate,Spring,36-45,Normal,96-100,No
+14,10,2,3,155,12,14,34,237.656,99,0,1,2,1,0,0,95,196,25,48,05-May,Respiratory system,Medical,Monday,High school,Spring,27-35,Overweight,96-100,No
+25,10,2,3,235,16,8,32,237.656,99,0,3,0,0,0,0,75,178,25,8,05-May,Respiratory system,Medical,Monday,Postgraduate,Spring,27-35,Overweight,96-100,No
+15,22,4,3,291,31,12,40,237.656,99,0,1,1,1,0,1,73,171,25,8,05-May,Patient follow-up,Administrative,Wednesday,High school,Spring,36-45,Overweight,96-100,No
+17,10,4,3,179,22,17,40,237.656,99,0,2,2,0,1,0,63,170,22,8,05-May,Respiratory system,Medical,Wednesday,Graduate,Spring,36-45,Normal,96-100,No
+28,6,4,3,225,26,9,28,237.656,99,0,1,1,0,0,2,69,169,24,3,05-May,Nervous system,Medical,Wednesday,High school,Spring,27-35,Normal,96-100,No
+18,10,5,3,330,16,4,28,237.656,99,0,2,0,0,0,0,84,182,25,8,05-May,Respiratory system,Medical,Thursday,Graduate,Spring,27-35,Overweight,96-100,No
+25,23,5,3,235,16,8,32,237.656,99,0,3,0,0,0,0,75,178,25,2,05-May,Medical consultation,Administrative,Thursday,Postgraduate,Spring,27-35,Overweight,96-100,No
+10,7,2,3,361,52,3,28,237.656,99,0,1,1,1,0,4,80,172,27,8,05-May,Eye diseases,Medical,Monday,High school,Spring,27-35,Overweight,96-100,No
+14,23,4,3,155,12,14,34,237.656,99,0,1,2,1,0,0,95,196,25,2,05-May,Medical consultation,Administrative,Wednesday,High school,Spring,27-35,Overweight,96-100,No
+17,25,6,3,179,22,17,40,237.656,99,0,2,2,0,1,0,63,170,22,8,05-May,Laboratory examination,Administrative,Friday,Graduate,Spring,36-45,Normal,96-100,No
+14,10,6,3,155,12,14,34,237.656,99,0,1,2,1,0,0,95,196,25,8,05-May,Respiratory system,Medical,Friday,High school,Spring,27-35,Overweight,96-100,No
+28,11,2,3,225,26,9,28,237.656,99,0,1,1,0,0,2,69,169,24,1,05-May,Digestive system,Medical,Monday,High school,Spring,27-35,Normal,96-100,No
+16,7,4,3,118,15,24,46,275.089,96,0,1,2,1,1,0,75,175,25,8,06-Jun,Eye diseases,Medical,Wednesday,High school,Summer,46-58,Overweight,96-100,No
+22,27,4,3,179,26,9,30,275.089,96,0,3,0,0,0,0,56,171,19,3,06-Jun,Physiotherapy,Administrative,Wednesday,Postgraduate,Summer,27-35,Normal,96-100,No
+34,26,6,3,118,10,10,37,275.089,96,0,1,0,0,0,0,83,172,28,8,06-Jun,Unjustified absence,Unjustified,Friday,High school,Summer,36-45,Overweight,96-100,No
+34,10,4,3,118,10,10,37,275.089,96,0,1,0,0,0,0,83,172,28,8,06-Jun,Respiratory system,Medical,Wednesday,High school,Summer,36-45,Overweight,96-100,No
+23,22,5,3,378,49,11,36,275.089,96,0,1,2,0,1,4,65,174,21,8,06-Jun,Patient follow-up,Administrative,Thursday,High school,Summer,36-45,Normal,96-100,No
+36,19,5,3,118,13,18,50,275.089,96,0,1,1,1,0,0,98,178,31,24,06-Jun,Injury and poisoning,Medical,Thursday,High school,Summer,46-58,Obese,96-100,No
+12,19,6,3,233,51,1,31,275.089,96,0,2,1,1,0,8,68,178,21,8,06-Jun,Injury and poisoning,Medical,Friday,Graduate,Summer,27-35,Normal,96-100,No
+22,27,6,3,179,26,9,30,275.089,96,0,3,0,0,0,0,56,171,19,2,06-Jun,Physiotherapy,Administrative,Friday,Postgraduate,Summer,27-35,Normal,96-100,No
+2,0,2,3,235,29,12,48,275.089,96,1,1,1,0,1,5,88,163,33,0,06-Jun,Not specified,Not specified,Monday,High school,Summer,46-58,Obese,96-100,Yes
+21,0,2,3,268,11,8,33,275.089,96,1,2,0,0,0,0,79,178,25,0,06-Jun,Not specified,Not specified,Monday,Graduate,Summer,27-35,Overweight,96-100,Yes
+36,19,5,3,118,13,18,50,275.089,96,0,1,1,1,0,0,98,178,31,3,06-Jun,Injury and poisoning,Medical,Thursday,High school,Summer,46-58,Obese,96-100,No
+22,13,5,3,179,26,9,30,275.089,96,0,3,0,0,0,0,56,171,19,2,06-Jun,Musculoskeletal,Medical,Thursday,Postgraduate,Summer,27-35,Normal,96-100,No
+15,28,5,3,291,31,12,40,275.089,96,0,1,1,1,0,1,73,171,25,2,06-Jun,Dental consultation,Administrative,Thursday,High school,Summer,36-45,Overweight,96-100,No
+22,13,2,1,179,26,9,30,275.089,96,0,3,0,0,0,0,56,171,19,3,06-Jun,Musculoskeletal,Medical,Monday,Postgraduate,Summer,27-35,Normal,96-100,No
+34,25,2,1,118,10,10,37,275.089,96,0,1,0,0,0,0,83,172,28,3,06-Jun,Laboratory examination,Administrative,Monday,High school,Summer,36-45,Overweight,96-100,No
+12,22,5,1,233,51,1,31,275.089,96,0,2,1,1,0,8,68,178,21,8,06-Jun,Patient follow-up,Administrative,Thursday,Graduate,Summer,27-35,Normal,96-100,No
+34,8,6,1,118,10,10,37,275.089,96,0,1,0,0,0,0,83,172,28,2,06-Jun,Ear diseases,Medical,Friday,High school,Summer,36-45,Overweight,96-100,No
+34,10,4,1,118,10,10,37,275.089,96,0,1,0,0,0,0,83,172,28,3,06-Jun,Respiratory system,Medical,Wednesday,High school,Summer,36-45,Overweight,96-100,No
+12,22,4,1,233,51,1,31,275.089,96,0,2,1,1,0,8,68,178,21,3,06-Jun,Patient follow-up,Administrative,Wednesday,Graduate,Summer,27-35,Normal,96-100,No
+5,26,4,1,235,20,13,43,264.604,93,0,1,1,1,0,0,106,167,38,4,07-Jul,Unjustified absence,Unjustified,Wednesday,High school,Summer,36-45,Obese,91-95,No
+12,19,6,1,233,51,1,31,264.604,93,0,2,1,1,0,8,68,178,21,2,07-Jul,Injury and poisoning,Medical,Friday,Graduate,Summer,27-35,Normal,91-95,No
+9,6,2,1,228,14,16,58,264.604,93,0,1,2,0,0,1,65,172,22,8,07-Jul,Nervous system,Medical,Monday,High school,Summer,46-58,Normal,91-95,No
+34,28,2,1,118,10,10,37,264.604,93,0,1,0,0,0,0,83,172,28,4,07-Jul,Dental consultation,Administrative,Monday,High school,Summer,36-45,Overweight,91-95,No
+9,6,3,1,228,14,16,58,264.604,93,0,1,2,0,0,1,65,172,22,120,07-Jul,Nervous system,Medical,Tuesday,High school,Summer,46-58,Normal,91-95,No
+6,22,3,1,189,29,13,33,264.604,93,0,1,2,0,0,2,69,167,25,16,07-Jul,Patient follow-up,Administrative,Tuesday,High school,Summer,27-35,Overweight,91-95,No
+34,23,4,1,118,10,10,37,264.604,93,0,1,0,0,0,0,83,172,28,2,07-Jul,Medical consultation,Administrative,Wednesday,High school,Summer,36-45,Overweight,91-95,No
+10,22,4,1,361,52,3,28,264.604,93,0,1,1,1,0,4,80,172,27,8,07-Jul,Patient follow-up,Administrative,Wednesday,High school,Summer,27-35,Overweight,91-95,No
+28,22,4,1,225,26,9,28,264.604,93,0,1,1,0,0,2,69,169,24,8,07-Jul,Patient follow-up,Administrative,Wednesday,High school,Summer,27-35,Normal,91-95,No
+13,13,2,1,369,17,12,31,264.604,93,0,1,3,1,0,0,70,169,25,80,07-Jul,Musculoskeletal,Medical,Monday,High school,Summer,27-35,Overweight,91-95,No
+11,14,3,1,289,36,13,33,264.604,93,0,1,2,1,0,1,90,172,30,8,07-Jul,Genitourinary,Medical,Tuesday,High school,Summer,27-35,Obese,91-95,No
+1,11,3,1,235,11,14,37,264.604,93,0,3,1,0,0,1,88,172,29,4,07-Jul,Digestive system,Medical,Tuesday,Postgraduate,Summer,36-45,Overweight,91-95,No
+4,0,3,1,118,14,13,40,271.219,95,0,1,1,1,0,8,98,170,34,0,00-Unknown,Not specified,Not specified,Tuesday,High school,Unknown,36-45,Obese,91-95,No
+8,0,4,2,231,35,14,39,271.219,95,0,1,2,1,0,2,100,170,35,0,00-Unknown,Not specified,Not specified,Wednesday,High school,Unknown,36-45,Obese,91-95,No
+35,0,6,3,179,45,14,53,271.219,95,0,1,1,0,0,1,77,175,25,0,00-Unknown,Not specified,Not specified,Friday,High school,Unknown,46-58,Overweight,91-95,No
