@@ -1,0 +1,10 @@
+raw shape: 740 rows x 21 columns
+duplicates dropped: 34
+employees: 36
+absence records: 706
+total absence hours: 5043
+records with unknown month (dropped from month views): 3
+records with unspecified reason: 43
+disciplinary failures: 40
+UCI season code -> month-derived season: 1=Summer, 2=Winter, 3=Spring, 4=Autumn
+columns: employee_id, reason_code, day_code, uci_season_code, transport_expense, distance_km, service_years, age, workload_avg, hit_target, disciplinary_failure, education_code, children, social_drinker, social_smoker, pets, weight_kg, height_cm, bmi, absence_hours, month, reason_label, reason_group, day_name, education_label, season, age_group, bmi_class, hit_target_band, disciplinary_label
