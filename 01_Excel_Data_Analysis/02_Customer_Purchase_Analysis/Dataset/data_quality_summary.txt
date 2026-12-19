@@ -1,0 +1,6 @@
+raw shape: 3,900 rows x 18 columns
+missing values: 0
+duplicate rows: 0
+unique customer IDs: 3,900 (rows: 3,900)
+purchase amount: min 20 max 100 total 233,081 mean 59.76
+review rating: min 2.5 max 5.0 mean 3.75

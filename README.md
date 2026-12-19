@@ -4,8 +4,8 @@
 
 ### 50 Data Analyst projects across 16 categories — Excel, SQL, Python, Statistics, Visualization, Power BI, Tableau, Databases, Cloud, Warehousing, ETL, Big Data, Advanced Analytics and a Capstone.
 
-![Progress](https://img.shields.io/badge/Progress-2%25-red?style=for-the-badge)
-![Projects](https://img.shields.io/badge/Projects-1%2F50-orange?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-4%25-red?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Projects-2%2F50-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -57,12 +57,12 @@ Every project is developed one at a time, validated (numbers cross-checked indep
 ## 🗺️ Roadmap
 
 <details>
-<summary><b>01. Excel Data Analysis</b> (1/5)</summary>
+<summary><b>01. Excel Data Analysis</b> (2/5)</summary>
 
 | # | Project | Status |
 |---|---|---|
 | 01 | Sales Performance Dashboard | ✅ Completed |
-| 02 | Customer Purchase Analysis | ⏳ Pending |
+| 02 | Customer Purchase Analysis | ✅ Completed |
 | 03 | Inventory Analysis Dashboard | ⏳ Pending |
 | 04 | Employee Performance Analysis | ⏳ Pending |
 | 05 | Financial Expense Analysis | ⏳ Pending |
@@ -238,11 +238,11 @@ Every project is developed one at a time, validated (numbers cross-checked indep
 
 ## 📊 Progress
 
-- Completed: **1 / 50**
-- In progress: **Project 02**
-- Completion: **2%**
+- Completed: **2 / 50**
+- In progress: **Project 03**
+- Completion: **4%**
 
-![Progress Bar](https://progress-bar.xyz/2/?title=Completed&width=400)
+![Progress Bar](https://progress-bar.xyz/4/?title=Completed&width=400)
 
 ---
 

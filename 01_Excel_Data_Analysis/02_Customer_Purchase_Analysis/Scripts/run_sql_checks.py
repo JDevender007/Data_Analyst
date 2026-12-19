@@ -1,0 +1,38 @@
+"""Run Project 02's SQL checks against the purchase data with DuckDB.
+
+Usage (from the project root):
+    python Scripts/run_sql_checks.py
+"""
+from pathlib import Path
+
+import duckdb
+
+ROOT = Path(__file__).resolve().parents[1]
+CSV = ROOT / "Dataset" / "shopping_trends.csv"
+SQL_DIR = ROOT / "SQL"
+
+
+def statements(text: str):
+    clean = "\n".join(line for line in text.splitlines() if not line.strip().startswith("--"))
+    for stmt in clean.split(";"):
+        if stmt.strip():
+            yield stmt.strip()
+
+
+def main() -> None:
+    if not CSV.exists():
+        raise SystemExit(f"dataset not found: {CSV}")
+    con = duckdb.connect()
+    csv_sql = str(CSV).replace("\\", "/").replace("'", "''")
+    con.execute(f"CREATE VIEW shopping_trends AS SELECT * FROM read_csv_auto('{csv_sql}', header=true)")
+    for sql_file in sorted(SQL_DIR.glob("*.sql")):
+        print(f"\n{'=' * 70}\n{sql_file.name}\n{'=' * 70}")
+        for i, stmt in enumerate(statements(sql_file.read_text(encoding="utf-8")), start=1):
+            result = con.execute(stmt).df()
+            print(f"\n-- statement {i}")
+            print(result.to_string(index=False) if not result.empty else "(no rows)")
+    con.close()
+
+
+if __name__ == "__main__":
+    main()
