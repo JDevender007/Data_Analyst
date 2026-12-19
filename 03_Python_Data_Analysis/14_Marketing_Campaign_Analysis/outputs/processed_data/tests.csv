@@ -1,0 +1,8 @@
+factor,chi2,dof,p_value,significant,cramers_v,min_expected_count,assumption_ok
+poutcome,4230.5,2,0.0,True,0.32,154.7,True
+month,3101.1,9,0.0,True,0.274,20.5,True
+job,961.2,11,4.189763287563623e-199,True,0.153,37.2,True
+contact,862.3,1,1.5259856523129964e-189,True,0.145,1694.8,True
+campaign_band,202.2,3,1.4178904456548336e-43,True,0.07,271.0,True
+housing,5.7,2,0.05829447669453452,False,0.012,111.5,True
+loan,1.1,2,0.5786752870441754,False,0.005,111.5,True

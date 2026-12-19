@@ -4,8 +4,8 @@
 
 ### 50 Data Analyst projects across 16 categories — Excel, SQL, Python, Statistics, Visualization, Power BI, Tableau, Databases, Cloud, Warehousing, ETL, Big Data, Advanced Analytics and a Capstone.
 
-![Progress](https://img.shields.io/badge/Progress-26%25-red?style=for-the-badge)
-![Projects](https://img.shields.io/badge/Projects-13%2F50-orange?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-28%25-red?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Projects-14%2F50-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -83,14 +83,14 @@ Every project is developed one at a time, validated (numbers cross-checked indep
 </details>
 
 <details>
-<summary><b>03. Python Data Analysis</b> (3/5)</summary>
+<summary><b>03. Python Data Analysis</b> (4/5)</summary>
 
 | # | Project | Status |
 |---|---|---|
 | 11 | Customer Purchase Behavior Analysis | ✅ Completed |
 | 12 | E-Commerce Data Analysis | ✅ Completed |
 | 13 | Retail Sales Analysis | ✅ Completed |
-| 14 | Marketing Campaign Analysis | ⏳ Pending |
+| 14 | Marketing Campaign Analysis | ✅ Completed |
 | 15 | Financial Data Analysis | ⏳ Pending |
 
 </details>
@@ -238,11 +238,11 @@ Every project is developed one at a time, validated (numbers cross-checked indep
 
 ## 📊 Progress
 
-- Completed: **13 / 50**
-- In progress: **Project 14**
-- Completion: **26%**
+- Completed: **14 / 50**
+- In progress: **Project 15**
+- Completion: **28%**
 
-![Progress Bar](https://progress-bar.xyz/26/?title=Completed&width=400)
+![Progress Bar](https://progress-bar.xyz/28/?title=Completed&width=400)
 
 ---
 
