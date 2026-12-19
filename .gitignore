@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+ *.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Excel lock/temp files
+~$*.xlsx
+~$*.xlsm
+~$*.xlsb
+~$*.csv
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
