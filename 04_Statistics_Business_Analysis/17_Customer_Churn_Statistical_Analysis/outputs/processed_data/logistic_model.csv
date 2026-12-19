@@ -1,0 +1,6 @@
+,coef,odds_ratio,p_value,ci_low_or,ci_high_or
+const,-3.625,0.027,3.41e-85,0.019,0.038
+tenure,-0.036,0.965,1.23e-68,0.961,0.969
+MonthlyCharges,0.029,1.029,8.2e-100,1.026,1.032
+is_month_to_month,2.023,7.558,4.26e-34,5.457,10.467
+is_one_year,0.96,2.612,2.72e-08,1.862,3.665

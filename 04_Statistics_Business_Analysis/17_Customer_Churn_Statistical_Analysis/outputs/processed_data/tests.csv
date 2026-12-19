@@ -1,0 +1,8 @@
+factor,chi2,dof,p_value,significant,cramers_v,min_expected,assumption_ok
+Contract,1184.6,2,5.86e-258,True,0.41,390.9,True
+InternetService,732.3,2,9.57e-160,True,0.322,405.0,True
+PaymentMethod,648.1,3,3.68e-140,True,0.303,403.9,True
+PaperlessBilling,258.3,1,4.07e-58,True,0.191,762.1,True
+Dependents,189.1,1,4.92e-43,True,0.164,559.9,True
+Partner,158.7,1,2.14e-36,True,0.15,902.8,True
+SeniorCitizen,159.4,1,1.51e-36,True,0.15,303.1,True
