@@ -1,0 +1,207 @@
+/// Transactional fact table: one row per order line from the Sample Superstore workbook (9,994 rows, 2014-2017). Carries the additive measures Sales, Quantity, Discount and Profit plus foreign keys to the Date, Customer and Product dimensions.
+table Orders
+	lineageTag: 4d9e2f7a-1c8b-4f3e-9a6d-2e7b5c8f1a01
+
+	/// Technical row identifier from the source workbook. Hidden.
+	column 'Row ID'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Row ID
+
+	/// Unique order number. Several order lines can share the same Order ID.
+	column 'Order ID'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Order ID
+
+	/// Date the order was placed. Active relationship to the Date dimension.
+	column 'Order Date'
+		dataType: dateTime
+		formatString: mm/dd/yyyy
+		summarizeBy: none
+		sourceColumn: Order Date
+
+	/// Date the order was shipped.
+	column 'Ship Date'
+		dataType: dateTime
+		formatString: mm/dd/yyyy
+		summarizeBy: none
+		sourceColumn: Ship Date
+
+	/// Shipping mode selected by the customer (Standard Class, Second Class, First Class, Same Day).
+	column 'Ship Mode'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Ship Mode
+
+	/// Foreign key to the Customer dimension. Hidden.
+	column 'Customer ID'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Customer ID
+
+	/// Customer display name as recorded on the order.
+	column 'Customer Name'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Customer Name
+
+	/// Customer segment: Consumer, Corporate or Home Office.
+	column Segment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Segment
+
+	/// Destination country of the order.
+	column Country
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Country
+
+	/// Destination city of the order.
+	column City
+		dataType: string
+		summarizeBy: none
+		sourceColumn: City
+
+	/// Destination state or province of the order.
+	column State
+		dataType: string
+		summarizeBy: none
+		sourceColumn: State
+
+	/// Destination postal code. Technical column, hidden.
+	column 'Postal Code'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Postal Code
+
+	/// Sales region of the order (West, East, Central, South).
+	column Region
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Region
+
+	/// Foreign key to the Product dimension. Hidden.
+	column 'Product ID'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Product ID
+
+	/// Product category: Furniture, Office Supplies or Technology.
+	column Category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Category
+
+	/// Product sub-category (17 members, e.g. Chairs, Phones, Storage).
+	column 'Sub-Category'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Sub-Category
+
+	/// Full product name as printed on the order line.
+	column 'Product Name'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Product Name
+
+	/// Line-level revenue after discounts. Additive.
+	column Sales
+		dataType: decimal
+		formatString: #,0.00
+		summarizeBy: sum
+		sourceColumn: Sales
+
+	/// Units ordered on this line. Additive.
+	column Quantity
+		dataType: int64
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+	/// Discount rate applied to the line (0 to 0.9). Use the Avg Discount measure instead of implicit summarization.
+	column Discount
+		dataType: decimal
+		formatString: 0.0%
+		summarizeBy: none
+		sourceColumn: Discount
+
+	/// Line-level profit after discounts and cost. Additive; negative values indicate losses.
+	column Profit
+		dataType: decimal
+		formatString: #,0.00
+		summarizeBy: sum
+		sourceColumn: Profit
+
+	/// Sum of line revenue across the current filter context.
+	measure 'Total Sales' =
+			SUM ( Orders[Sales] )
+		formatString: "$#,0"
+		displayFolder: Core
+
+	/// Number of distinct orders across the current filter context.
+	measure 'Total Orders' =
+			DISTINCTCOUNT ( Orders[Order ID] )
+		formatString: "#,0"
+		displayFolder: Core
+
+	/// Units sold across the current filter context.
+	measure 'Total Quantity' =
+			SUM ( Orders[Quantity] )
+		formatString: "#,0"
+		displayFolder: Core
+
+	/// Sum of line profit across the current filter context.
+	measure 'Total Profit' =
+			SUM ( Orders[Profit] )
+		formatString: "$#,0"
+		displayFolder: Core
+
+	/// Profit as a share of sales. Blank-safe via DIVIDE.
+	measure 'Profit Margin %' =
+			DIVIDE ( [Total Profit], [Total Sales] )
+		formatString: "0.0%"
+		displayFolder: Profitability
+
+	/// Average revenue per distinct order.
+	measure 'Avg Order Value' =
+			DIVIDE ( [Total Sales], [Total Orders] )
+		formatString: "$#,0.00"
+		displayFolder: Profitability
+
+	/// Average discount rate applied to order lines.
+	measure 'Avg Discount' =
+			AVERAGE ( Orders[Discount] )
+		formatString: "0.0%"
+		displayFolder: Profitability
+
+	/// Sales of the calendar year preceding the latest year in the current filter context. Evaluated at year grain: filter the report to a single year for a like-for-like comparison.
+	measure 'Sales Last Year' =
+			CALCULATE ( [Total Sales], REMOVEFILTERS ( 'Date' ), 'Date'[Year] = MAX ( 'Date'[Year] ) - 1 )
+		formatString: "$#,0"
+		displayFolder: Time Intelligence
+
+	/// Year-over-year sales change versus Sales Last Year. Evaluated at year grain: filter the report to a single year for a like-for-like comparison.
+	measure 'YoY Growth %' =
+			DIVIDE ( [Total Sales] - [Sales Last Year], [Sales Last Year] )
+		formatString: "0.0%"
+		displayFolder: Time Intelligence
+
+	partition Orders-7c1e4b92-5a3f-4d28-9e6b-0f8a2c4d6e01 = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Contents(DataPath, true),
+				    Orders$ = Source{[Item="Orders",Kind="Sheet"]}[Data],
+				    #"Changed Type" = Table.TransformColumnTypes(Orders$,{{"Row ID", Int64.Type}, {"Order ID", type text}, {"Order Date", type date}, {"Ship Date", type date}, {"Ship Mode", type text}, {"Customer ID", type text}, {"Customer Name", type text}, {"Segment", type text}, {"Country", type text}, {"City", type text}, {"State", type text}, {"Postal Code", Int64.Type}, {"Region", type text}, {"Product ID", type text}, {"Category", type text}, {"Sub-Category", type text}, {"Product Name", type text}, {"Sales", type number}, {"Quantity", Int64.Type}, {"Discount", type number}, {"Profit", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,13 @@
+/// Executive Sales semantic model. Star schema: Orders fact table with Date, Customer and Product dimensions. Measures cover core totals, profitability ratios and year-over-year sales.
+model ExecutiveSales
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+	ref table Orders
+	ref table Date
+	ref table Customer
+	ref table Product

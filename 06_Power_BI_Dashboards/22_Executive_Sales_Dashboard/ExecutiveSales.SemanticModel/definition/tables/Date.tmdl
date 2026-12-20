@@ -1,0 +1,76 @@
+/// Date dimension: one row per calendar day spanning the full order-date range of the source data (2014-01-03 to 2017-12-30). Provides Year, Quarter, Month and Year Month labels for slicing and trending.
+table Date
+	lineageTag: 1a5c9f47-8d2b-4e6a-b3f9-5e2c7a1d6e04
+
+	/// Calendar date. Key of the dimension and the join target for Orders[Order Date].
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: mm/dd/yyyy
+		summarizeBy: none
+		sourceColumn: Date
+
+	/// Calendar year (e.g. 2016).
+	column Year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Year
+
+	/// Year and quarter label (e.g. 2016 Q3).
+	column Quarter
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	/// Month number 1-12. Sort key for the Month label. Hidden.
+	column 'Month Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Month Number
+
+	/// Full month name (e.g. September). Sorted by Month Number.
+	column Month
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Number'
+
+	/// Sortable year-month key (e.g. 201609). Hidden.
+	column 'Year Month Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Year Month Number
+
+	/// Abbreviated year-month label (e.g. Sep 2016). Sorted by Year Month Number; axis label for the monthly trend chart.
+	column 'Year Month'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Year Month
+		sortByColumn: 'Year Month Number'
+
+	partition Date-8d3f6b19-5c2a-4e7f-a9b4-1f6d8c2e5a04 = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Contents(DataPath, true),
+				    Orders$ = Source{[Item="Orders",Kind="Sheet"]}[Data],
+				    #"Changed Type" = Table.TransformColumnTypes(Orders$,{{"Order Date", type date}}),
+				    Start = List.Min(Table.Column(#"Changed Type", "Order Date")),
+				    End = List.Max(Table.Column(#"Changed Type", "Order Date")),
+				    DateList = List.Dates(Start, Date.Days(End - Start) + 1, #duration(1, 0, 0, 0)),
+				    #"As Table" = #table(type table [Date = date], List.Transform(DateList, each {_})),
+				    #"Add Year" = Table.AddColumn(#"As Table", "Year", each Date.Year([Date]), Int64.Type),
+				    #"Add Quarter" = Table.AddColumn(#"Add Year", "Quarter", each "Q" & Text.From(Date.QuarterOfYear([Date])) & " " & Text.From(Date.Year([Date])), type text),
+				    #"Add Month Number" = Table.AddColumn(#"Add Quarter", "Month Number", each Date.Month([Date]), Int64.Type),
+				    #"Add Month" = Table.AddColumn(#"Add Month Number", "Month", each Date.MonthName([Date]), type text),
+				    #"Add Year Month Number" = Table.AddColumn(#"Add Month", "Year Month Number", each Date.Year([Date]) * 100 + Date.Month([Date]), Int64.Type),
+				    #"Add Year Month" = Table.AddColumn(#"Add Year Month Number", "Year Month", each Text.From([Month]) & " " & Text.From([Year]), type text)
+				in
+				    #"Add Year Month"
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,36 @@
+/// Customer dimension: one row per customer, derived from the order lines by distinct Customer ID. Provides Segment slicing for the executive dashboard.
+table Customer
+	lineageTag: 9b4f6c21-7e3a-4d5b-8c9f-3a1e6d2b4c02
+
+	/// Customer identifier. Key of the dimension and the join target for Orders[Customer ID].
+	column 'Customer ID'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Customer ID
+
+	/// Customer display name.
+	column 'Customer Name'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Customer Name
+
+	/// Customer segment: Consumer, Corporate or Home Office.
+	column Segment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Segment
+
+	partition Customer-2f8d5a13-6b9c-4e07-a4d1-8c3b7e9f2a02 = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Contents(DataPath, true),
+				    Orders$ = Source{[Item="Orders",Kind="Sheet"]}[Data],
+				    #"Changed Type" = Table.TransformColumnTypes(Orders$,{{"Customer ID", type text}, {"Customer Name", type text}, {"Segment", type text}}),
+				    #"Select Columns" = Table.SelectColumns(#"Changed Type",{"Customer ID", "Customer Name", "Segment"}),
+				    #"Distinct Rows" = Table.Distinct(#"Select Columns")
+				in
+				    #"Distinct Rows"
+
+	annotation PBI_ResultType = Table

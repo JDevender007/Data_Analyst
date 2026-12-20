@@ -1,0 +1,42 @@
+/// Product dimension: one row per product, derived from the order lines by distinct Product ID. Provides Category and Sub-Category slicing for the executive dashboard.
+table Product
+	lineageTag: 6e1a8d34-2f7b-4c9e-b5a8-4d6c1e9f3b03
+
+	/// Product identifier. Key of the dimension and the join target for Orders[Product ID].
+	column 'Product ID'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Product ID
+
+	/// Full product name as printed on the order line.
+	column 'Product Name'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Product Name
+
+	/// Product category: Furniture, Office Supplies or Technology.
+	column Category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Category
+
+	/// Product sub-category (17 members, e.g. Chairs, Phones, Storage).
+	column 'Sub-Category'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Sub-Category
+
+	partition Product-5c7b9e12-4a8d-4f36-9b2e-7d1a5c8f4b03 = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Contents(DataPath, true),
+				    Orders$ = Source{[Item="Orders",Kind="Sheet"]}[Data],
+				    #"Changed Type" = Table.TransformColumnTypes(Orders$,{{"Product ID", type text}, {"Product Name", type text}, {"Category", type text}, {"Sub-Category", type text}}),
+				    #"Select Columns" = Table.SelectColumns(#"Changed Type",{"Product ID", "Product Name", "Category", "Sub-Category"}),
+				    #"Distinct Rows" = Table.Distinct(#"Select Columns")
+				in
+				    #"Distinct Rows"
+
+	annotation PBI_ResultType = Table

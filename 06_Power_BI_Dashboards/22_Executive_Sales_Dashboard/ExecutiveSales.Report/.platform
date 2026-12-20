@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "ExecutiveSales"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e7b2f4c9-3a51-4d8e-9c6f-2b8a1d5e7f30"
+  }
+}

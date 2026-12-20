@@ -1,0 +1,10 @@
+{
+  "total_sales": 2297200.86,
+  "total_profit": 286397.02,
+  "profit_margin_pct": 0.124672,
+  "total_orders": 5009,
+  "total_quantity": 37873,
+  "avg_order_value": 458.61,
+  "avg_discount": 0.156203,
+  "distinct_customers": 793
+}
