@@ -4,8 +4,8 @@
 
 ### 50 Data Analyst projects across 16 categories — Excel, SQL, Python, Statistics, Visualization, Power BI, Tableau, Databases, Cloud, Warehousing, ETL, Big Data, Advanced Analytics and a Capstone.
 
-![Progress](https://img.shields.io/badge/Progress-48%25-red?style=for-the-badge)
-![Projects](https://img.shields.io/badge/Projects-24%2F50-orange?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-50%25-red?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Projects-25%2F50-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -118,14 +118,14 @@ Every project is developed one at a time, validated (numbers cross-checked indep
 </details>
 
 <details>
-<summary><b>06. Power BI</b> (3/5)</summary>
+<summary><b>06. Power BI</b> (4/5)</summary>
 
 | # | Project | Status |
 |---|---|---|
 | 22 | Executive Sales Dashboard | ✅ Completed |
 | 23 | HR Analytics Dashboard | ✅ Completed |
 | 24 | Finance Analytics Dashboard | ✅ Completed |
-| 25 | Marketing Analytics Dashboard | ⏳ Pending |
+| 25 | Marketing Analytics Dashboard | ✅ Completed |
 | 26 | Supply Chain Dashboard | ⏳ Pending |
 
 </details>
@@ -238,11 +238,11 @@ Every project is developed one at a time, validated (numbers cross-checked indep
 
 ## 📊 Progress
 
-- Completed: **24 / 50**
-- In progress: **Project 25 (Power BI category)**
-- Completion: **48%**
+- Completed: **25 / 50**
+- In progress: **Project 26 (Power BI category)**
+- Completion: **50%**
 
-![Progress Bar](https://progress-bar.xyz/48/?title=Completed&width=400)
+![Progress Bar](https://progress-bar.xyz/50/?title=Completed&width=400)
 
 ---
 
