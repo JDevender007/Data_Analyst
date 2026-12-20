@@ -94,7 +94,7 @@ Power BI Developer Mode (PBIP) · TMDL · PBIR · `pbir` CLI · Python 3.13 · p
 ## 🔬 Methodology
 
 1. **Mirror** — copy sheet `Orders` from the source workbook to UTF-8 CSV so the repo is self-contained.
-2. **Model (TMDL)** — `Orders` fact (21 columns) with an M partition reading `Excel.Contents(DataPath, true)`; `Date` (generated calendar), `Customer`, `Product` dimensions; 3 one-to-many relationships; 9 measures (`Total Sales`, `Total Profit`, `Profit Margin %`, `Total Orders`, `Total Quantity`, `Avg Order Value`, `Avg Discount`, `Sales Last Year`, `YoY Growth %`).
+2. **Model (TMDL)** — `Orders` fact (21 columns) with an M partition reading the in-repo CSV mirror via `Csv.Document(File.Contents(DataPath))` (the `DataPath` parameter points at `Dataset/raw/superstore_orders.csv`); `Date` (generated calendar), `Customer`, `Product` dimensions; 3 one-to-many relationships; 9 measures (`Total Sales`, `Total Profit`, `Profit Margin %`, `Total Orders`, `Total Quantity`, `Avg Order Value`, `Avg Discount`, `Sales Last Year`, `YoY Growth %`).
 3. **Report (PBIR)** — one page, 1280×720: title banner, 4 KPI cards, monthly dual-axis trend (sales + profit), sub-category bar, regional detail table, segment donut, category slicer. Every field binding written as `role:Table.Field` and checked against the model.
 4. **Validate** — `pbir validate --all` (schema + field resolution + QA) and a Python validator that parses the TMDL/PBIR text directly: refs vs table files, partitions, relationship endpoints, unbound fields, canvas bounds, visual overlaps.
 5. **Cross-check** — pandas reproduces every measure from the raw rows; 17 tests pin the published totals ($2,297,200.86 sales, $286,397.02 profit, 5,009 orders).

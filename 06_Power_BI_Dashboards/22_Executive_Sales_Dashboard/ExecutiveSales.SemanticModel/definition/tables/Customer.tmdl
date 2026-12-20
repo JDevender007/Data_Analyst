@@ -25,9 +25,9 @@ table Customer
 		mode: import
 		source =
 				let
-				    Source = Excel.Contents(DataPath, true),
-				    Orders$ = Source{[Item="Orders",Kind="Sheet"]}[Data],
-				    #"Changed Type" = Table.TransformColumnTypes(Orders$,{{"Customer ID", type text}, {"Customer Name", type text}, {"Segment", type text}}),
+				Source = Csv.Document(File.Contents(DataPath), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Customer ID", type text}, {"Customer Name", type text}, {"Segment", type text}}),
 				    #"Select Columns" = Table.SelectColumns(#"Changed Type",{"Customer ID", "Customer Name", "Segment"}),
 				    #"Distinct Rows" = Table.Distinct(#"Select Columns")
 				in

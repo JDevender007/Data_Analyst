@@ -144,7 +144,7 @@ def test_source_parameter_and_partitions_reference_it():
     assert "IsParameterQuery=true" in expression_text
     for tmdl in (MODEL_DIR / "definition" / "tables").glob("*.tmdl"):
         text = tmdl.read_text(encoding="utf-8")
-        assert "Excel.Contents(DataPath" in text, f"{tmdl.name} ignores DataPath"
+        assert "File.Contents(DataPath" in text, f"{tmdl.name} ignores DataPath"
 
 
 def test_tmdl_files_use_tab_indentation():
