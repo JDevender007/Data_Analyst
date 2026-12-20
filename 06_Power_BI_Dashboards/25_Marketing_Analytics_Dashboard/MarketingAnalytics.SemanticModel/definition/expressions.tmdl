@@ -1,0 +1,1 @@
+expression DataPath = "D:\Projects\Data_Analyst\06_Power_BI_Dashboards\25_Marketing_Analytics_Dashboard\Dataset\raw\online_shoppers_intention.csv" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]

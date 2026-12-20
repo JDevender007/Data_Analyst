@@ -1,0 +1,13 @@
+/// Marketing analytics semantic model. Grain table: Session (one row per e-commerce shopping session) with Month, VisitorType and TrafficType dimensions. Measures cover volume, conversion, engagement and page value.
+model MarketingAnalytics
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+	ref table Session
+	ref table Month
+	ref table VisitorType
+	ref table TrafficType

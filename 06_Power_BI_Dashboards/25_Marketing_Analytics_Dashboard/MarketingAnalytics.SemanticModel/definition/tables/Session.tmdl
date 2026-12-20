@@ -1,0 +1,202 @@
+/// Session grain table: one row per e-commerce shopping session from the UCI
+/// Online Shoppers Purchasing Intention extract (12,330 sessions, 10 observed months).
+/// Joins to Month, VisitorType and TrafficType; Converted is the purchase flag.
+table Session
+	lineageTag: c3e8a1f6-5b47-4d92-8a05-6f1d9c2b7e48
+
+	/// Surrogate key: 1-based row number of the session in the extract. Grain of the fact table.
+	column 'Session Key'
+		dataType: int64
+		isKey
+		isHidden
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Session Key
+	/// Three-letter month code of the session. Foreign key to the Month dimension. Hidden.
+	column 'Month Key'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Month Key
+	/// Visitor type of the session. Foreign key to the VisitorType dimension. Hidden.
+	column 'Visitor Type Key'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Visitor Type Key
+	/// Anonymised traffic-source code. Foreign key to the TrafficType dimension. Hidden.
+	column 'Traffic Type Key'
+		dataType: int64
+		isHidden
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Traffic Type Key
+	/// Number of administrative pages visited in the session.
+	column Administrative
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Administrative
+	/// Seconds spent on administrative pages.
+	column 'Administrative Duration'
+		dataType: double
+		formatString: "0.0"
+		summarizeBy: none
+		sourceColumn: Administrative Duration
+	/// Number of informational pages visited.
+	column Informational
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Informational
+	/// Seconds spent on informational pages.
+	column 'Informational Duration'
+		dataType: double
+		formatString: "0.0"
+		summarizeBy: none
+		sourceColumn: Informational Duration
+	/// Number of product-related pages visited.
+	column 'Product Related'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Product Related
+	/// Seconds spent on product-related pages.
+	column 'Product Related Duration'
+		dataType: double
+		formatString: "0.0"
+		summarizeBy: none
+		sourceColumn: Product Related Duration
+	/// Average bounce rate of the pages visited in the session (0-0.2).
+	column 'Bounce Rates'
+		dataType: double
+		formatString: "0.0%"
+		summarizeBy: none
+		sourceColumn: Bounce Rates
+	/// Average exit rate of the pages visited in the session (0-0.2).
+	column 'Exit Rates'
+		dataType: double
+		formatString: "0.0%"
+		summarizeBy: none
+		sourceColumn: Exit Rates
+	/// Average value of the pages visited before a transaction. Zero for sessions that never reached a value-bearing page.
+	column 'Page Values'
+		dataType: double
+		formatString: "0.00"
+		summarizeBy: none
+		sourceColumn: Page Values
+	/// Closeness of the session to a special day (Mother's Day, Valentine's), 0-1.
+	column 'Special Day'
+		dataType: double
+		formatString: "0.0"
+		summarizeBy: none
+		sourceColumn: Special Day
+	/// Whether the session happened on a weekend.
+	column Weekend
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: Weekend
+	/// 1 when the session ended in a purchase (Revenue = TRUE), else 0.
+	column Converted
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Converted
+	/// Administrative + Informational + Product Related pages viewed in the session.
+	column 'Total Pages'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Total Pages
+	/// Sum of the three duration columns, in seconds.
+	column 'Total Duration'
+		dataType: double
+		formatString: "0.0"
+		summarizeBy: none
+		sourceColumn: Total Duration
+	/// Bucket of Page Values: 0 (no value), 0-10, 10-50, 50-100, 100+. Used to show value concentration.
+	column 'Page Value Band'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Page Value Band
+	/// Anonymised operating-system code (UCI publishes no mapping).
+	column 'Operating System'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Operating System
+	/// Anonymised browser code (UCI publishes no mapping).
+	column Browser
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Browser
+	/// Anonymised geographic region code (UCI publishes no mapping).
+	column Region
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Region
+
+	/// Number of shopping sessions in the current filter context.
+	measure 'Sessions' =
+			COUNTROWS ( Session )
+		formatString: "#,##0"
+		displayFolder: Overview
+	/// Sessions that ended in a purchase.
+	measure 'Conversions' =
+			SUM ( Session[Converted] )
+		formatString: "#,##0"
+		displayFolder: Overview
+	/// Purchases divided by sessions. Blank-safe via DIVIDE.
+	measure 'Conversion Rate' =
+			DIVIDE ( [Conversions], [Sessions] )
+		formatString: "0.0%"
+		displayFolder: Overview
+	/// Average Page Values score per session. The single strongest signal of purchase intent.
+	measure 'Avg Page Value' =
+			AVERAGE ( Session[Page Values] )
+		formatString: "0.00"
+		displayFolder: Engagement
+	/// Average bounce rate across sessions.
+	measure 'Avg Bounce Rate' =
+			AVERAGE ( Session[Bounce Rates] )
+		formatString: "0.0%"
+		displayFolder: Engagement
+	/// Average exit rate across sessions.
+	measure 'Avg Exit Rate' =
+			AVERAGE ( Session[Exit Rates] )
+		formatString: "0.0%"
+		displayFolder: Engagement
+	/// Average time spent per session, in minutes.
+	measure 'Avg Session Minutes' =
+			AVERAGE ( Session[Total Duration] ) / 60
+		formatString: "0.0"
+		displayFolder: Engagement
+	/// Average number of pages viewed per session.
+	measure 'Pages per Session' =
+			DIVIDE ( SUM ( Session[Total Pages] ), [Sessions] )
+		formatString: "0.0"
+		displayFolder: Engagement
+
+	partition Session-6b2d9f84-1c73-4a58-9e06-3d8b5a2c7f19 = m
+		mode: import
+		source =
+				let
+				Source = Csv.Document(File.Contents(DataPath), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Normalised Month" = Table.TransformColumns(#"Promoted Headers", {{"Month", each if _ = "June" then "Jun" else _, type text}}),
+				#"Normalised Flags" = Table.TransformColumns(#"Normalised Month", {{"Weekend", each Text.Upper(Text.From(_)) = "TRUE", type logical}, {"Revenue", each Text.Upper(Text.From(_)) = "TRUE", type logical}}),
+				#"Changed Type" = Table.TransformColumnTypes(#"Normalised Flags",{{"Administrative", Int64.Type}, {"Administrative_Duration", type number}, {"Informational", Int64.Type}, {"Informational_Duration", type number}, {"ProductRelated", Int64.Type}, {"ProductRelated_Duration", type number}, {"BounceRates", type number}, {"ExitRates", type number}, {"PageValues", type number}, {"SpecialDay", type number}, {"OperatingSystems", Int64.Type}, {"Browser", Int64.Type}, {"Region", Int64.Type}, {"TrafficType", Int64.Type}}),
+				#"Added Converted" = Table.AddColumn(#"Changed Type", "Converted", each if [Revenue] then 1 else 0, Int64.Type),
+				#"Added Total Pages" = Table.AddColumn(#"Added Converted", "Total Pages", each [Administrative] + [Informational] + [ProductRelated], Int64.Type),
+				#"Added Total Duration" = Table.AddColumn(#"Added Total Pages", "Total Duration", each [Administrative_Duration] + [Informational_Duration] + [ProductRelated_Duration], type number),
+				#"Added Page Value Band" = Table.AddColumn(#"Added Total Duration", "Page Value Band", each if [PageValues] = 0 then "0 (no value)" else if [PageValues] < 10 then "0-10" else if [PageValues] < 50 then "10-50" else if [PageValues] < 100 then "50-100" else "100+", type text),
+				#"Renamed Columns" = Table.RenameColumns(#"Added Page Value Band", {{"Month", "Month Key"}, {"VisitorType", "Visitor Type Key"}, {"TrafficType", "Traffic Type Key"}, {"Administrative_Duration", "Administrative Duration"}, {"Informational_Duration", "Informational Duration"}, {"ProductRelated", "Product Related"}, {"ProductRelated_Duration", "Product Related Duration"}, {"BounceRates", "Bounce Rates"}, {"ExitRates", "Exit Rates"}, {"PageValues", "Page Values"}, {"SpecialDay", "Special Day"}, {"OperatingSystems", "Operating System"}}),
+				#"Added Index" = Table.AddIndexColumn(#"Renamed Columns", "Session Key", 1, 1, Int64.Type),
+				#"Removed Revenue" = Table.RemoveColumns(#"Added Index", {"Revenue"}),
+				#"Reordered" = Table.ReorderColumns(#"Removed Revenue", {"Session Key", "Month Key", "Visitor Type Key", "Traffic Type Key", "Administrative", "Administrative Duration", "Informational", "Informational Duration", "Product Related", "Product Related Duration", "Bounce Rates", "Exit Rates", "Page Values", "Special Day", "Weekend", "Converted", "Total Pages", "Total Duration", "Page Value Band", "Operating System", "Browser", "Region"})
+				in
+				    #"Reordered"
+
+	annotation PBI_ResultType = Table

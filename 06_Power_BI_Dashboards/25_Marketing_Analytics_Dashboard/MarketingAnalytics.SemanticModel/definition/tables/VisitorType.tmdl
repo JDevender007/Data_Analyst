@@ -1,0 +1,30 @@
+/// VisitorType dimension: returning, new and other visitors.
+/// New visitors convert at roughly twice the rate of returning ones in this extract.
+table VisitorType
+	lineageTag: d8a3f5c1-9b46-4e27-8c05-7a2e1d6b9f34
+
+	/// Raw UCI visitor type. Key of the dimension and the join target for Session[Visitor Type Key].
+	column 'Visitor Type Key'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Visitor Type Key
+	/// Report-friendly label for the visitor type.
+	column 'Visitor Type Label'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Visitor Type Label
+
+	partition VisitorType-3c9e1a75-6d48-4b20-bf13-8e5a2c7d9f06 = m
+		mode: import
+		source =
+				let
+				Source = Table.FromRows({
+					{"Returning_Visitor", "Returning visitor"},
+					{"New_Visitor", "New visitor"},
+					{"Other", "Other"}
+				}, type table [Visitor Type Key = text, Visitor Type Label = text])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

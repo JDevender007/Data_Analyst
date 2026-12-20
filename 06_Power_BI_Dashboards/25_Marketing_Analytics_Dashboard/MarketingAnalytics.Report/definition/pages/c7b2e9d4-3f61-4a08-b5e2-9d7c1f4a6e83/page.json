@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "c7b2e9d4-3f61-4a08-b5e2-9d7c1f4a6e83",
+  "displayName": "Marketing Dashboard",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

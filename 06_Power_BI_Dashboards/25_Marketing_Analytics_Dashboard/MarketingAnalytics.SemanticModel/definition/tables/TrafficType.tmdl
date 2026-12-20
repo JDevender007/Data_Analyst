@@ -1,0 +1,48 @@
+/// TrafficType dimension: the twenty anonymised traffic-source codes in the extract.
+/// Labels are deliberately generic ('Traffic source N') - UCI publishes no mapping.
+table TrafficType
+	lineageTag: f2b7d4a9-5c18-4e63-9a27-6d3f8b1c5e90
+
+	/// Anonymised traffic-source code. Key of the dimension and the join target for Session[Traffic Type Key].
+	column 'Traffic Type Key'
+		dataType: int64
+		isKey
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Traffic Type Key
+	/// Display label. UCI anonymises the codes, so no real channel name is claimed.
+	column 'Traffic Source'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Traffic Source
+
+	partition TrafficType-8a1c6e34-2f95-4d78-b0a6-5c9e3d7b1f42 = m
+		mode: import
+		source =
+				let
+				Source = Table.FromRows({
+					{1, "Traffic source 1"},
+					{2, "Traffic source 2"},
+					{3, "Traffic source 3"},
+					{4, "Traffic source 4"},
+					{5, "Traffic source 5"},
+					{6, "Traffic source 6"},
+					{7, "Traffic source 7"},
+					{8, "Traffic source 8"},
+					{9, "Traffic source 9"},
+					{10, "Traffic source 10"},
+					{11, "Traffic source 11"},
+					{12, "Traffic source 12"},
+					{13, "Traffic source 13"},
+					{14, "Traffic source 14"},
+					{15, "Traffic source 15"},
+					{16, "Traffic source 16"},
+					{17, "Traffic source 17"},
+					{18, "Traffic source 18"},
+					{19, "Traffic source 19"},
+					{20, "Traffic source 20"}
+				}, type table [Traffic Type Key = Int64.Type, Traffic Source = text])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

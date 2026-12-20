@@ -1,0 +1,21 @@
+Traffic Type Key,Traffic Source,sessions,conversions,conversion_rate
+2,Traffic source 2,3913,847,0.21645796064400716
+1,Traffic source 1,2451,262,0.10689514483884129
+3,Traffic source 3,2052,180,0.08771929824561403
+4,Traffic source 4,1069,165,0.15434985968194576
+13,Traffic source 13,738,43,0.058265582655826556
+10,Traffic source 10,450,90,0.2
+6,Traffic source 6,444,53,0.11936936936936937
+8,Traffic source 8,343,95,0.27696793002915454
+5,Traffic source 5,260,56,0.2153846153846154
+11,Traffic source 11,247,47,0.1902834008097166
+20,Traffic source 20,198,50,0.25252525252525254
+9,Traffic source 9,42,4,0.09523809523809523
+7,Traffic source 7,40,12,0.3
+15,Traffic source 15,38,0,0.0
+19,Traffic source 19,17,1,0.058823529411764705
+14,Traffic source 14,13,2,0.15384615384615385
+18,Traffic source 18,10,0,0.0
+16,Traffic source 16,3,1,0.3333333333333333
+12,Traffic source 12,1,0,0.0
+17,Traffic source 17,1,0,0.0

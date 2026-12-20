@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "MarketingAnalytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b6d1f8a3-2e57-4c90-8a14-5f7b3e9d2c68"
+  }
+}

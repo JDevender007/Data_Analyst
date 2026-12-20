@@ -1,0 +1,11 @@
+relationship 4a7d2e91-6b38-4f05-a2c7-9e1d8b3f6c50
+	fromColumn: Session.'Month Key'
+	toColumn: Month.'Month Key'
+
+relationship 7c1e5b84-3d26-4a97-8f10-2b6e9c4d7a35
+	fromColumn: Session.'Visitor Type Key'
+	toColumn: VisitorType.'Visitor Type Key'
+
+relationship 2f9a6c47-8e13-4b82-9d05-5a7c1e8f3b26
+	fromColumn: Session.'Traffic Type Key'
+	toColumn: TrafficType.'Traffic Type Key'

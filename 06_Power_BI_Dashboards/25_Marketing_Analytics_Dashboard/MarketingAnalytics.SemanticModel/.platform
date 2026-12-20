@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "displayName": "MarketingAnalytics",
+    "type": "SemanticModel"
+  },
+  "config": "{\"logicalId\":\"8d3f6b12-4c97-4e5a-b1d8-7f2c9a6e3b04\"}"
+}

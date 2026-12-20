@@ -1,0 +1,52 @@
+/// Month dimension: all twelve calendar months. The extract only contains sessions
+/// for ten of them (no January or April), so those two slice to blank measures.
+/// Month Index exists so visuals can sort chronologically.
+table Month
+	lineageTag: a5f1c8d3-7e29-4b64-9f18-2c6a4d8b1e57
+
+	/// Three-letter month code. Key of the dimension and the join target for Session[Month Key].
+	column 'Month Key'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Month Key
+	/// Full month name used on report visuals.
+	column 'Month Name'
+		dataType: string
+		sortByColumn: 'Month Index'
+		summarizeBy: none
+		sourceColumn: Month Name
+	/// Calendar month number (1-12). Sorts the month visuals chronologically instead of alphabetically.
+	column 'Month Index'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Month Index
+	/// Calendar quarter (Q1-Q4) for seasonality roll-ups.
+	column Quarter
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	partition Month-4e7a2c95-8b31-4f06-a5d9-1e3c7b9f2d68 = m
+		mode: import
+		source =
+				let
+				Source = Table.FromRows({
+					{"Jan", "January", 1, "Q1"},
+					{"Feb", "February", 2, "Q1"},
+					{"Mar", "March", 3, "Q1"},
+					{"Apr", "April", 4, "Q2"},
+					{"May", "May", 5, "Q2"},
+					{"Jun", "June", 6, "Q2"},
+					{"Jul", "July", 7, "Q3"},
+					{"Aug", "August", 8, "Q3"},
+					{"Sep", "September", 9, "Q3"},
+					{"Oct", "October", 10, "Q4"},
+					{"Nov", "November", 11, "Q4"},
+					{"Dec", "December", 12, "Q4"}
+				}, type table [Month Key = text, Month Name = text, Month Index = Int64.Type, Quarter = text])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
