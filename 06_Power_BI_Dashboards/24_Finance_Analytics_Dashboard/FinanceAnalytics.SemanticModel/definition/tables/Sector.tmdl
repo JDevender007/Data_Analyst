@@ -1,0 +1,45 @@
+/// Sector dimension: the twelve SIC major-group roll-ups plus Unclassified.
+/// The same rule is implemented in src/data_loader.py for the Python analysis.
+table Sector
+	lineageTag: b9d4e7c2-1a58-4f63-8e07-6c2b9d4a5e18
+
+	/// Reporting sector code. Key of the dimension and the join target for Financials[Sector Code].
+	column 'Sector Code'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Sector Code
+	/// Human-readable sector name used on report visuals.
+	column 'Sector Name'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Sector Name
+	/// SIC major groups that roll up into this sector.
+	column 'SIC Range'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: SIC Range
+
+	partition Sector-5c3a9f26-8e17-4b52-a6d9-3f7c1e8b4a65 = m
+		mode: import
+		source =
+				let
+				Source = Table.FromRows({
+					{"AGR", "Agriculture, Forestry & Fishing", "01-09"},
+					{"ENR", "Mining & Energy", "10-14"},
+					{"CON", "Construction", "15-17"},
+					{"CGR", "Consumer & Retail", "20-23, 52-59, 75-79"},
+					{"MET", "Manufacturing & Materials", "24-27, 30-35"},
+					{"CHE", "Chemicals & Pharmaceuticals", "28-29"},
+					{"TEC", "Technology & Electronics", "36-39"},
+					{"UTL", "Transportation & Utilities", "40-49"},
+					{"WHS", "Wholesale Trade", "50-51"},
+					{"FIN", "Finance & Insurance", "60-67"},
+					{"BIZ", "Business Services", "70-73"},
+					{"HLT", "Healthcare & Social Assistance", "80-89"},
+					{"UNC", "Unclassified", "n/a"}
+				}, type table [Sector Code = text, Sector Name = text, SIC Range = text])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

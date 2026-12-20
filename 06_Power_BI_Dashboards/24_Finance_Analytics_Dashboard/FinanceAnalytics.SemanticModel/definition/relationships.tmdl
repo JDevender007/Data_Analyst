@@ -1,0 +1,7 @@
+relationship 3c8f1d52-9a74-4e6b-8f21-6d0c5b7e4a19
+	fromColumn: Financials.'Company Key'
+	toColumn: Company.'Company Key'
+
+relationship 9b4e7a63-2c85-4f1d-a937-8e6b1c5d2f70
+	fromColumn: Financials.'Sector Code'
+	toColumn: Sector.'Sector Code'

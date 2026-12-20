@@ -1,0 +1,2 @@
+expression DataPath = "D:\Projects\Data_Analyst\06_Power_BI_Dashboards\24_Finance_Analytics_Dashboard\Dataset\raw\fundamentals_FY2025_long.csv" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+expression CompaniesPath = "D:\Projects\Data_Analyst\06_Power_BI_Dashboards\24_Finance_Analytics_Dashboard\Dataset\raw\companies.csv" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]

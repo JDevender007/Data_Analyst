@@ -1,0 +1,12 @@
+/// Finance Analytics semantic model. Grain table: Financials (one row per company, FY2025, USD-reported facts) with Company and Sector dimensions. Measures cover scale, profitability, leverage and cash flow.
+model FinanceAnalytics
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+	ref table Financials
+	ref table Company
+	ref table Sector

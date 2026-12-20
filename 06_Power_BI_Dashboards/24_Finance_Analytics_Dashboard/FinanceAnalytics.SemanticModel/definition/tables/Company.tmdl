@@ -1,0 +1,69 @@
+/// Company dimension: the 6,019 registrants in the SEC company master, keyed by CIK.
+/// Carries the listing attributes and the SIC-derived sector used for slicing.
+table Company
+	lineageTag: 6a1f8e35-4c72-4b90-8d51-9f3e2b7c6a04
+
+	/// SEC CIK identifier. Key of the dimension and the join target for Financials[Company Key].
+	column 'Company Key'
+		dataType: int64
+		isKey
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Company Key
+	/// Registrant name as filed with the SEC.
+	column 'Company Name'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Company Name
+	/// Primary trading ticker where one is assigned.
+	column Ticker
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Ticker
+	/// Listing venue (NYSE, Nasdaq, OTC, CBOE, ...).
+	column Exchange
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Exchange
+	/// Standard Industrial Classification code assigned by the SEC.
+	column SIC
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: SIC
+	/// Plain-language description of the SIC code.
+	column 'SIC Description'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: SIC Description
+	/// SEC filer category (large accelerated, accelerated, ...).
+	column 'Filer Category'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Filer Category
+	/// US state or country of incorporation.
+	column 'State of Incorporation'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: State of Incorporation
+	/// SIC major-group roll-up. Denormalised copy of the sector also carried by Financials.
+	column 'Sector Code'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Sector Code
+
+	partition Company-7e2c5a91-3b68-4d17-9f4a-1c6d8e5b3f92 = m
+		mode: import
+		source =
+				let
+				CompaniesSource = Csv.Document(File.Contents(CompaniesPath), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(CompaniesSource, [PromoteAllScalars=true]),
+				#"Selected Columns" = Table.SelectColumns(#"Promoted Headers", {"cik", "entity_name", "ticker", "exchange", "sic", "sic_description", "filer_category", "state_of_incorporation"}),
+				#"Changed Type" = Table.TransformColumnTypes(#"Selected Columns",{{"cik", Int64.Type}, {"entity_name", type text}, {"ticker", type text}, {"exchange", type text}, {"sic", Int64.Type}, {"sic_description", type text}, {"filer_category", type text}, {"state_of_incorporation", type text}}),
+				#"Added Sector Code" = Table.AddColumn(#"Changed Type", "Sector Code", each let raw = try Number.IntegerDivide(Number.From([sic]), 100) otherwise -1, g = if raw = null then -1 else raw in if g >= 1 and g <= 9 then "AGR" else if g >= 10 and g <= 14 then "ENR" else if g >= 15 and g <= 17 then "CON" else if (g >= 20 and g <= 23) or (g >= 52 and g <= 59) or (g >= 75 and g <= 79) then "CGR" else if g >= 50 and g <= 51 then "WHS" else if g >= 60 and g <= 67 then "FIN" else if g >= 70 and g <= 73 then "BIZ" else if g >= 80 and g <= 89 then "HLT" else if g >= 28 and g <= 29 then "CHE" else if (g >= 24 and g <= 27) or (g >= 30 and g <= 35) then "MET" else if g >= 36 and g <= 39 then "TEC" else if g >= 40 and g <= 49 then "UTL" else "UNC", type text),
+				#"Renamed Columns" = Table.RenameColumns(#"Added Sector Code", {{"cik", "Company Key"}, {"entity_name", "Company Name"}, {"sic", "SIC"}, {"sic_description", "SIC Description"}, {"filer_category", "Filer Category"}, {"state_of_incorporation", "State of Incorporation"}}),
+				#"Sorted Rows" = Table.Sort(#"Renamed Columns", {{"Company Key", Order.Ascending}})
+				in
+				    #"Sorted Rows"
+
+	annotation PBI_ResultType = Table
