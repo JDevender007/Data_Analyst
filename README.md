@@ -4,8 +4,8 @@
 
 ### 50 Data Analyst projects across 16 categories — Excel, SQL, Python, Statistics, Visualization, Power BI, Tableau, Databases, Cloud, Warehousing, ETL, Big Data, Advanced Analytics and a Capstone.
 
-![Progress](https://img.shields.io/badge/Progress-40%25-red?style=for-the-badge)
-![Projects](https://img.shields.io/badge/Projects-20%2F50-orange?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-42%25-red?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Projects-21%2F50-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -107,13 +107,13 @@ Every project is developed one at a time, validated (numbers cross-checked indep
 </details>
 
 <details>
-<summary><b>05. Data Visualization</b> (2/3)</summary>
+<summary><b>05. Data Visualization</b> (3/3)</summary>
 
 | # | Project | Status |
 |---|---|---|
 | 19 | Global Sales Visualization | ✅ Completed |
 | 20 | COVID-19 Data Visualization | ✅ Completed |
-| 21 | World Economic Data Visualization | ⏳ Pending |
+| 21 | World Economic Data Visualization | ✅ Completed |
 
 </details>
 
@@ -238,11 +238,11 @@ Every project is developed one at a time, validated (numbers cross-checked indep
 
 ## 📊 Progress
 
-- Completed: **20 / 50**
-- In progress: **Project 21 (Data Visualization category)**
-- Completion: **40%**
+- Completed: **21 / 50**
+- In progress: **Project 22 (Power BI category)**
+- Completion: **42%**
 
-![Progress Bar](https://progress-bar.xyz/40/?title=Completed&width=400)
+![Progress Bar](https://progress-bar.xyz/42/?title=Completed&width=400)
 
 ---
 

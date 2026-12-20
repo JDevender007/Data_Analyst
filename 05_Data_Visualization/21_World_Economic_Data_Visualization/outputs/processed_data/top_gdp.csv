@@ -1,0 +1,16 @@
+iso3,country,region,income,value_year,gdp_usd
+USA,United States,North America,High income,2024,29298013000000.0
+CHN,China,East Asia & Pacific,Upper middle income,2024,18729668435848.0
+DEU,Germany,Europe & Central Asia,High income,2024,4748338173578.12
+JPN,Japan,East Asia & Pacific,High income,2024,4190008188358.57
+IND,India,South Asia,Lower middle income,2024,3759774813082.04
+GBR,United Kingdom,Europe & Central Asia,High income,2024,3712801461775.17
+FRA,France,Europe & Central Asia,High income,2024,3177042334047.97
+ITA,Italy,Europe & Central Asia,High income,2024,2392704527602.27
+CAN,Canada,North America,High income,2024,2270076189683.46
+RUS,Russian Federation,Europe & Central Asia,High income,2024,2186462268812.56
+BRA,Brazil,Latin America & Caribbean,Upper middle income,2024,2185821610689.31
+KOR,"Korea, Rep.",East Asia & Pacific,High income,2024,1880776895571.65
+MEX,Mexico,Latin America & Caribbean,Upper middle income,2024,1834644075031.88
+AUS,Australia,East Asia & Pacific,High income,2024,1759147904508.03
+ESP,Spain,Europe & Central Asia,High income,2024,1730280428778.12

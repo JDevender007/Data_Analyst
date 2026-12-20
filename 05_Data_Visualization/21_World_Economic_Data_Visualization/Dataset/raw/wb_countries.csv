@@ -1,0 +1,297 @@
+iso3,name,region,region_id,income,capital
+ABW,Aruba,Latin America & Caribbean ,LCN,High income,Oranjestad
+AFE,Africa Eastern and Southern,Aggregates,NA,Aggregates,
+AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",MEA,Low income,Kabul
+AFR,Africa,Aggregates,NA,Aggregates,
+AFW,Africa Western and Central,Aggregates,NA,Aggregates,
+AGO,Angola,Sub-Saharan Africa ,SSF,Lower middle income,Luanda
+ALB,Albania,Europe & Central Asia,ECS,Upper middle income,Tirane
+AND,Andorra,Europe & Central Asia,ECS,High income,Andorra la Vella
+ARB,Arab World,Aggregates,NA,Aggregates,
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",MEA,High income,Abu Dhabi
+ARG,Argentina,Latin America & Caribbean ,LCN,Upper middle income,Buenos Aires
+ARM,Armenia,Europe & Central Asia,ECS,Upper middle income,Yerevan
+ASM,American Samoa,East Asia & Pacific,EAS,High income,Pago Pago
+ATG,Antigua and Barbuda,Latin America & Caribbean ,LCN,High income,Saint John's
+AUS,Australia,East Asia & Pacific,EAS,High income,Canberra
+AUT,Austria,Europe & Central Asia,ECS,High income,Vienna
+AZE,Azerbaijan,Europe & Central Asia,ECS,Upper middle income,Baku
+BDI,Burundi,Sub-Saharan Africa ,SSF,Low income,Bujumbura
+BEA,East Asia & Pacific (IBRD-only countries),Aggregates,NA,Aggregates,
+BEC,Europe & Central Asia (IBRD-only countries),Aggregates,NA,Aggregates,
+BEL,Belgium,Europe & Central Asia,ECS,High income,Brussels
+BEN,Benin,Sub-Saharan Africa ,SSF,Lower middle income,Porto-Novo
+BFA,Burkina Faso,Sub-Saharan Africa ,SSF,Low income,Ouagadougou
+BGD,Bangladesh,South Asia,SAS,Lower middle income,Dhaka
+BGR,Bulgaria,Europe & Central Asia,ECS,High income,Sofia
+BHI,IBRD countries classified as high income,Aggregates,NA,Aggregates,
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",MEA,High income,Manama
+BHS,"Bahamas, The",Latin America & Caribbean ,LCN,High income,Nassau
+BIH,Bosnia and Herzegovina,Europe & Central Asia,ECS,Upper middle income,Sarajevo
+BLA,Latin America & the Caribbean (IBRD-only countries),Aggregates,NA,Aggregates,
+BLR,Belarus,Europe & Central Asia,ECS,Upper middle income,Minsk
+BLZ,Belize,Latin America & Caribbean ,LCN,Upper middle income,Belmopan
+BMN,"Middle East, North Africa, Afghanistan & Pakistan (IBRD only)",Aggregates,NA,Aggregates,
+BMU,Bermuda,North America,NAC,High income,Hamilton
+BOL,Bolivia,Latin America & Caribbean ,LCN,Lower middle income,La Paz
+BRA,Brazil,Latin America & Caribbean ,LCN,Upper middle income,Brasilia
+BRB,Barbados,Latin America & Caribbean ,LCN,High income,Bridgetown
+BRN,Brunei Darussalam,East Asia & Pacific,EAS,High income,Bandar Seri Begawan
+BSS,Sub-Saharan Africa (IBRD-only countries),Aggregates,NA,Aggregates,
+BTN,Bhutan,South Asia,SAS,Lower middle income,Thimphu
+BWA,Botswana,Sub-Saharan Africa ,SSF,Upper middle income,Gaborone
+CAA,Sub-Saharan Africa (IFC classification),Aggregates,NA,Aggregates,
+CAF,Central African Republic,Sub-Saharan Africa ,SSF,Low income,Bangui
+CAN,Canada,North America,NAC,High income,Ottawa
+CEA,East Asia and the Pacific (IFC classification),Aggregates,NA,Aggregates,
+CEB,Central Europe and the Baltics,Aggregates,NA,Aggregates,
+CEU,Europe and Central Asia (IFC classification),Aggregates,NA,Aggregates,
+CHE,Switzerland,Europe & Central Asia,ECS,High income,Bern
+CHI,Channel Islands,Europe & Central Asia,ECS,High income,
+CHL,Chile,Latin America & Caribbean ,LCN,High income,Santiago
+CHN,China,East Asia & Pacific,EAS,Upper middle income,Beijing
+CIV,Cote d'Ivoire,Sub-Saharan Africa ,SSF,Lower middle income,Yamoussoukro
+CLA,Latin America and the Caribbean (IFC classification),Aggregates,NA,Aggregates,
+CME,Middle East and North Africa (IFC classification),Aggregates,NA,Aggregates,
+CMR,Cameroon,Sub-Saharan Africa ,SSF,Lower middle income,Yaounde
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa ,SSF,Low income,Kinshasa
+COG,"Congo, Rep.",Sub-Saharan Africa ,SSF,Lower middle income,Brazzaville
+COL,Colombia,Latin America & Caribbean ,LCN,Upper middle income,Bogota
+COM,Comoros,Sub-Saharan Africa ,SSF,Lower middle income,Moroni
+CPV,Cabo Verde,Sub-Saharan Africa ,SSF,Upper middle income,Praia
+CRI,Costa Rica,Latin America & Caribbean ,LCN,High income,San Jose
+CSA,South Asia (IFC classification),Aggregates,NA,Aggregates,
+CSS,Caribbean small states,Aggregates,NA,Aggregates,
+CUB,Cuba,Latin America & Caribbean ,LCN,Upper middle income,Havana
+CUW,Curacao,Latin America & Caribbean ,LCN,High income,Willemstad
+CYM,Cayman Islands,Latin America & Caribbean ,LCN,High income,George Town
+CYP,Cyprus,Europe & Central Asia,ECS,High income,Nicosia
+CZE,Czechia,Europe & Central Asia,ECS,High income,Prague
+DEA,East Asia & Pacific (IDA-eligible countries),Aggregates,NA,Aggregates,
+DEC,Europe & Central Asia (IDA-eligible countries),Aggregates,NA,Aggregates,
+DEU,Germany,Europe & Central Asia,ECS,High income,Berlin
+DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",MEA,Lower middle income,Djibouti
+DLA,Latin America & the Caribbean (IDA-eligible countries),Aggregates,NA,Aggregates,
+DMA,Dominica,Latin America & Caribbean ,LCN,Upper middle income,Roseau
+DMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA total)",Aggregates,NA,Aggregates,
+DNK,Denmark,Europe & Central Asia,ECS,High income,Copenhagen
+DNS,IDA countries in Sub-Saharan Africa not classified as fragile situations ,Aggregates,NA,Aggregates,
+DOM,Dominican Republic,Latin America & Caribbean ,LCN,Upper middle income,Santo Domingo
+DSA,South Asia (IDA-eligible countries),Aggregates,NA,Aggregates,
+DSF,IDA countries in Sub-Saharan Africa classified as fragile situations ,Aggregates,NA,Aggregates,
+DSS,Sub-Saharan Africa (IDA-eligible countries),Aggregates,NA,Aggregates,
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",MEA,Upper middle income,Algiers
+EAP,East Asia & Pacific (excluding high income),Aggregates,NA,Aggregates,
+EAR,Early-demographic dividend,Aggregates,NA,Aggregates,
+EAS,East Asia & Pacific,Aggregates,NA,Aggregates,
+ECA,Europe & Central Asia (excluding high income),Aggregates,NA,Aggregates,
+ECS,Europe & Central Asia,Aggregates,NA,Aggregates,
+ECU,Ecuador,Latin America & Caribbean ,LCN,Upper middle income,Quito
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",MEA,Lower middle income,Cairo
+EMU,Euro area,Aggregates,NA,Aggregates,
+ERI,Eritrea,Sub-Saharan Africa ,SSF,Low income,Asmara
+ESP,Spain,Europe & Central Asia,ECS,High income,Madrid
+EST,Estonia,Europe & Central Asia,ECS,High income,Tallinn
+ETH,Ethiopia,Sub-Saharan Africa ,SSF,Low income,Addis Ababa
+EUU,European Union,Aggregates,NA,Aggregates,
+FCV,"Fragility, Conflict, and Violence (FCV) situations",Aggregates,NA,Aggregates,
+FIN,Finland,Europe & Central Asia,ECS,High income,Helsinki
+FJI,Fiji,East Asia & Pacific,EAS,Upper middle income,Suva
+FRA,France,Europe & Central Asia,ECS,High income,Paris
+FRO,Faroe Islands,Europe & Central Asia,ECS,High income,Torshavn
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,EAS,Upper middle income,Palikir
+FXS,"IDA countries classified as fragile situations, excluding Sub-Saharan Africa",Aggregates,NA,Aggregates,
+GAB,Gabon,Sub-Saharan Africa ,SSF,Upper middle income,Libreville
+GBR,United Kingdom,Europe & Central Asia,ECS,High income,London
+GEO,Georgia,Europe & Central Asia,ECS,Upper middle income,Tbilisi
+GHA,Ghana,Sub-Saharan Africa ,SSF,Lower middle income,Accra
+GIB,Gibraltar,Europe & Central Asia,ECS,High income,
+GIN,Guinea,Sub-Saharan Africa ,SSF,Lower middle income,Conakry
+GMB,"Gambia, The",Sub-Saharan Africa ,SSF,Low income,Banjul
+GNB,Guinea-Bissau,Sub-Saharan Africa ,SSF,Low income,Bissau
+GNQ,Equatorial Guinea,Sub-Saharan Africa ,SSF,Upper middle income,Malabo
+GRC,Greece,Europe & Central Asia,ECS,High income,Athens
+GRD,Grenada,Latin America & Caribbean ,LCN,Upper middle income,Saint George's
+GRL,Greenland,Europe & Central Asia,ECS,High income,Nuuk
+GTM,Guatemala,Latin America & Caribbean ,LCN,Upper middle income,Guatemala City
+GUM,Guam,East Asia & Pacific,EAS,High income,Agana
+GUY,Guyana,Latin America & Caribbean ,LCN,High income,Georgetown
+HIC,High income,Aggregates,NA,Aggregates,
+HKG,"Hong Kong SAR, China",East Asia & Pacific,EAS,High income,
+HND,Honduras,Latin America & Caribbean ,LCN,Lower middle income,Tegucigalpa
+HPC,Heavily indebted poor countries (HIPC),Aggregates,NA,Aggregates,
+HRV,Croatia,Europe & Central Asia,ECS,High income,Zagreb
+HTI,Haiti,Latin America & Caribbean ,LCN,Lower middle income,Port-au-Prince
+HUN,Hungary,Europe & Central Asia,ECS,High income,Budapest
+IBB,"IBRD, including blend",Aggregates,NA,Aggregates,
+IBD,IBRD only,Aggregates,NA,Aggregates,
+IBT,IDA & IBRD total,Aggregates,NA,Aggregates,
+IDA,IDA total,Aggregates,NA,Aggregates,
+IDB,IDA blend,Aggregates,NA,Aggregates,
+IDN,Indonesia,East Asia & Pacific,EAS,Upper middle income,Jakarta
+IDX,IDA only,Aggregates,NA,Aggregates,
+IMN,Isle of Man,Europe & Central Asia,ECS,High income,Douglas
+IND,India,South Asia,SAS,Lower middle income,New Delhi
+INX,Not classified,Aggregates,NA,Aggregates,
+IRL,Ireland,Europe & Central Asia,ECS,High income,Dublin
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",MEA,Upper middle income,Tehran
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",MEA,Upper middle income,Baghdad
+ISL,Iceland,Europe & Central Asia,ECS,High income,Reykjavik
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",MEA,High income,
+ITA,Italy,Europe & Central Asia,ECS,High income,Rome
+JAM,Jamaica,Latin America & Caribbean ,LCN,Upper middle income,Kingston
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",MEA,Upper middle income,Amman
+JPN,Japan,East Asia & Pacific,EAS,High income,Tokyo
+KAZ,Kazakhstan,Europe & Central Asia,ECS,Upper middle income,Astana
+KEN,Kenya,Sub-Saharan Africa ,SSF,Lower middle income,Nairobi
+KGZ,Kyrgyz Republic,Europe & Central Asia,ECS,Lower middle income,Bishkek
+KHM,Cambodia,East Asia & Pacific,EAS,Lower middle income,Phnom Penh
+KIR,Kiribati,East Asia & Pacific,EAS,Lower middle income,Tarawa
+KNA,St. Kitts and Nevis,Latin America & Caribbean ,LCN,High income,Basseterre
+KOR,"Korea, Rep.",East Asia & Pacific,EAS,High income,Seoul
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",MEA,High income,Kuwait City
+LAC,Latin America & Caribbean (excluding high income),Aggregates,NA,Aggregates,
+LAO,Lao PDR,East Asia & Pacific,EAS,Lower middle income,Vientiane
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",MEA,Lower middle income,Beirut
+LBR,Liberia,Sub-Saharan Africa ,SSF,Low income,Monrovia
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",MEA,Upper middle income,Tripoli
+LCA,St. Lucia,Latin America & Caribbean ,LCN,Upper middle income,Castries
+LCN,Latin America & Caribbean ,Aggregates,NA,Aggregates,
+LDC,Least developed countries: UN classification,Aggregates,NA,Aggregates,
+LIC,Low income,Aggregates,NA,Aggregates,
+LIE,Liechtenstein,Europe & Central Asia,ECS,High income,Vaduz
+LKA,Sri Lanka,South Asia,SAS,Upper middle income,Colombo
+LMC,Lower middle income,Aggregates,NA,Aggregates,
+LMY,Low & middle income,Aggregates,NA,Aggregates,
+LSO,Lesotho,Sub-Saharan Africa ,SSF,Lower middle income,Maseru
+LTE,Late-demographic dividend,Aggregates,NA,Aggregates,
+LTU,Lithuania,Europe & Central Asia,ECS,High income,Vilnius
+LUX,Luxembourg,Europe & Central Asia,ECS,High income,Luxembourg
+LVA,Latvia,Europe & Central Asia,ECS,High income,Riga
+MAC,"Macao SAR, China",East Asia & Pacific,EAS,High income,
+MAF,St. Martin (French part),Latin America & Caribbean ,LCN,High income,Marigot
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",MEA,Lower middle income,Rabat
+MCO,Monaco,Europe & Central Asia,ECS,High income,Monaco
+MDA,Moldova,Europe & Central Asia,ECS,Upper middle income,Chisinau
+MDE,Middle East (developing only),Aggregates,NA,Aggregates,
+MDG,Madagascar,Sub-Saharan Africa ,SSF,Low income,Antananarivo
+MDV,Maldives,South Asia,SAS,Upper middle income,Male
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",Aggregates,NA,Aggregates,
+MEX,Mexico,Latin America & Caribbean ,LCN,Upper middle income,Mexico City
+MHL,Marshall Islands,East Asia & Pacific,EAS,Upper middle income,Majuro
+MIC,Middle income,Aggregates,NA,Aggregates,
+MKD,North Macedonia,Europe & Central Asia,ECS,Upper middle income,Skopje
+MLI,Mali,Sub-Saharan Africa ,SSF,Low income,Bamako
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",MEA,High income,Valletta
+MMR,Myanmar,East Asia & Pacific,EAS,Lower middle income,Naypyidaw
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",Aggregates,NA,Aggregates,
+MNE,Montenegro,Europe & Central Asia,ECS,Upper middle income,Podgorica
+MNG,Mongolia,East Asia & Pacific,EAS,Upper middle income,Ulaanbaatar
+MNP,Northern Mariana Islands,East Asia & Pacific,EAS,High income,Saipan
+MOZ,Mozambique,Sub-Saharan Africa ,SSF,Low income,Maputo
+MRT,Mauritania,Sub-Saharan Africa ,SSF,Lower middle income,Nouakchott
+MUS,Mauritius,Sub-Saharan Africa ,SSF,Upper middle income,Port Louis
+MWI,Malawi,Sub-Saharan Africa ,SSF,Low income,Lilongwe
+MYS,Malaysia,East Asia & Pacific,EAS,Upper middle income,Kuala Lumpur
+NAC,North America,Aggregates,NA,Aggregates,
+NAF,North Africa,Aggregates,NA,Aggregates,
+NAM,Namibia,Sub-Saharan Africa ,SSF,Lower middle income,Windhoek
+NCL,New Caledonia,East Asia & Pacific,EAS,High income,Noum'ea
+NER,Niger,Sub-Saharan Africa ,SSF,Low income,Niamey
+NGA,Nigeria,Sub-Saharan Africa ,SSF,Lower middle income,Abuja
+NIC,Nicaragua,Latin America & Caribbean ,LCN,Lower middle income,Managua
+NLD,Netherlands,Europe & Central Asia,ECS,High income,Amsterdam
+NOR,Norway,Europe & Central Asia,ECS,High income,Oslo
+NPL,Nepal,South Asia,SAS,Lower middle income,Kathmandu
+NRS,Non-resource rich Sub-Saharan Africa countries,Aggregates,NA,Aggregates,
+NRU,Naoero,East Asia & Pacific,EAS,High income,Yaren District
+NXS,"IDA countries not classified as fragile situations, excluding Sub-Saharan Africa",Aggregates,NA,Aggregates,
+NZL,New Zealand,East Asia & Pacific,EAS,High income,Wellington
+OED,OECD members,Aggregates,NA,Aggregates,
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",MEA,High income,Muscat
+OSS,Other small states,Aggregates,NA,Aggregates,
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",MEA,Lower middle income,Islamabad
+PAN,Panama,Latin America & Caribbean ,LCN,High income,Panama City
+PER,Peru,Latin America & Caribbean ,LCN,Upper middle income,Lima
+PHL,Philippines,East Asia & Pacific,EAS,Upper middle income,Manila
+PLW,Palau,East Asia & Pacific,EAS,High income,Koror
+PNG,Papua New Guinea,East Asia & Pacific,EAS,Lower middle income,Port Moresby
+POL,Poland,Europe & Central Asia,ECS,High income,Warsaw
+PRE,Pre-demographic dividend,Aggregates,NA,Aggregates,
+PRI,Puerto Rico (US),Latin America & Caribbean ,LCN,High income,San Juan
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,EAS,Low income,Pyongyang
+PRT,Portugal,Europe & Central Asia,ECS,High income,Lisbon
+PRY,Paraguay,Latin America & Caribbean ,LCN,Upper middle income,Asuncion
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",MEA,Lower middle income,
+PSS,Pacific island small states,Aggregates,NA,Aggregates,
+PST,Post-demographic dividend,Aggregates,NA,Aggregates,
+PYF,French Polynesia,East Asia & Pacific,EAS,High income,Papeete
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",MEA,High income,Doha
+ROU,Romania,Europe & Central Asia,ECS,High income,Bucharest
+RRS,Resource rich Sub-Saharan Africa countries,Aggregates,NA,Aggregates,
+RUS,Russian Federation,Europe & Central Asia,ECS,High income,Moscow
+RWA,Rwanda,Sub-Saharan Africa ,SSF,Low income,Kigali
+SAS,South Asia,Aggregates,NA,Aggregates,
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",MEA,High income,Riyadh
+SDN,Sudan,Sub-Saharan Africa ,SSF,Low income,Khartoum
+SEN,Senegal,Sub-Saharan Africa ,SSF,Lower middle income,Dakar
+SGP,Singapore,East Asia & Pacific,EAS,High income,Singapore
+SLB,Solomon Islands,East Asia & Pacific,EAS,Lower middle income,Honiara
+SLE,Sierra Leone,Sub-Saharan Africa ,SSF,Low income,Freetown
+SLV,El Salvador,Latin America & Caribbean ,LCN,Upper middle income,San Salvador
+SMR,San Marino,Europe & Central Asia,ECS,High income,San Marino
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa ,SSF,Low income,Mogadishu
+SRB,Serbia,Europe & Central Asia,ECS,Upper middle income,Belgrade
+SSA,Sub-Saharan Africa (excluding high income),Aggregates,NA,Aggregates,
+SSD,South Sudan,Sub-Saharan Africa ,SSF,Low income,Juba
+SSF,Sub-Saharan Africa ,Aggregates,NA,Aggregates,
+SST,Small states,Aggregates,NA,Aggregates,
+STP,Sao Tome and Principe,Sub-Saharan Africa ,SSF,Lower middle income,Sao Tome
+SUR,Suriname,Latin America & Caribbean ,LCN,Upper middle income,Paramaribo
+SVK,Slovak Republic,Europe & Central Asia,ECS,High income,Bratislava
+SVN,Slovenia,Europe & Central Asia,ECS,High income,Ljubljana
+SWE,Sweden,Europe & Central Asia,ECS,High income,Stockholm
+SWZ,Eswatini,Sub-Saharan Africa ,SSF,Lower middle income,Mbabane
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean ,LCN,High income,Philipsburg
+SXZ,Sub-Saharan Africa excluding South Africa,Aggregates,NA,Aggregates,
+SYC,Seychelles,Sub-Saharan Africa ,SSF,High income,Victoria
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",MEA,Low income,Damascus
+TCA,Turks and Caicos Islands,Latin America & Caribbean ,LCN,High income,Grand Turk
+TCD,Chad,Sub-Saharan Africa ,SSF,Low income,N'Djamena
+TEA,East Asia & Pacific (IDA & IBRD countries),Aggregates,NA,Aggregates,
+TEC,Europe & Central Asia (IDA & IBRD countries),Aggregates,NA,Aggregates,
+TGO,Togo,Sub-Saharan Africa ,SSF,Lower middle income,Lome
+THA,Thailand,East Asia & Pacific,EAS,Upper middle income,Bangkok
+TJK,Tajikistan,Europe & Central Asia,ECS,Lower middle income,Dushanbe
+TKM,Turkmenistan,Europe & Central Asia,ECS,Upper middle income,Ashgabat
+TLA,Latin America & the Caribbean (IDA & IBRD countries),Aggregates,NA,Aggregates,
+TLS,Timor-Leste,East Asia & Pacific,EAS,Lower middle income,Dili
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",Aggregates,NA,Aggregates,
+TON,Tonga,East Asia & Pacific,EAS,Upper middle income,Nuku'alofa
+TSA,South Asia (IDA & IBRD),Aggregates,NA,Aggregates,
+TSS,Sub-Saharan Africa (IDA & IBRD countries),Aggregates,NA,Aggregates,
+TTO,Trinidad and Tobago,Latin America & Caribbean ,LCN,High income,Port-of-Spain
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",MEA,Lower middle income,Tunis
+TUR,Turkiye,Europe & Central Asia,ECS,Upper middle income,Ankara
+TUV,Tuvalu,East Asia & Pacific,EAS,Upper middle income,Funafuti
+TZA,Tanzania,Sub-Saharan Africa ,SSF,Lower middle income,Dodoma
+UGA,Uganda,Sub-Saharan Africa ,SSF,Low income,Kampala
+UKR,Ukraine,Europe & Central Asia,ECS,Upper middle income,Kiev
+UMC,Upper middle income,Aggregates,NA,Aggregates,
+URY,Uruguay,Latin America & Caribbean ,LCN,High income,Montevideo
+USA,United States,North America,NAC,High income,Washington D.C.
+UZB,Uzbekistan,Europe & Central Asia,ECS,Lower middle income,Tashkent
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean ,LCN,Upper middle income,Kingstown
+VEN,"Venezuela, RB",Latin America & Caribbean ,LCN,Lower middle income,Caracas
+VGB,British Virgin Islands,Latin America & Caribbean ,LCN,High income,Road Town
+VIR,Virgin Islands (U.S.),Latin America & Caribbean ,LCN,High income,Charlotte Amalie
+VNM,Viet Nam,East Asia & Pacific,EAS,Upper middle income,Hanoi
+VUT,Vanuatu,East Asia & Pacific,EAS,Lower middle income,Port-Vila
+WLD,World,Aggregates,NA,Aggregates,
+WSM,Samoa,East Asia & Pacific,EAS,Upper middle income,Apia
+XKX,Kosovo,Europe & Central Asia,ECS,Upper middle income,Pristina
+XZN,Sub-Saharan Africa excluding South Africa and Nigeria,Aggregates,NA,Aggregates,
+YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",MEA,Low income,Sana'a
+ZAF,South Africa,Sub-Saharan Africa ,SSF,Upper middle income,Pretoria
+ZMB,Zambia,Sub-Saharan Africa ,SSF,Lower middle income,Lusaka
+ZWE,Zimbabwe,Sub-Saharan Africa ,SSF,Lower middle income,Harare
