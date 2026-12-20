@@ -1,0 +1,247 @@
+/// Employee grain table: one row per worker (1,470 rows, IBM HR attrition extract).
+/// Constant columns (EmployeeCount, Over18, StandardHours) are dropped in the M query.
+table Employee
+	lineageTag: 4d7b2e91-6c05-4a3f-b8e2-1f9a6d4c7b15
+
+	/// Employee key; grain of the fact table.
+	column 'Employee Number'
+		dataType: int64
+		isKey
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Employee Number
+	/// Age in years.
+	column Age
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Age
+	/// Self-reported gender.
+	column Gender
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Gender
+	/// Whether the worker left the company (Yes/No). Drives the attrition measures.
+	column Attrition
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Attrition
+	/// Owning department. Foreign key to the Department dimension. Hidden.
+	column Department
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Department
+	/// Job role within the department. Foreign key to the Job Role dimension. Hidden.
+	column 'Job Role'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Job Role
+	/// Travel frequency band (Travel_Rarely / Travel_Frequently / Non-Travel).
+	column 'Business Travel'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Business Travel
+	/// Daily pay rate as published in the HR extract.
+	column 'Daily Rate'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Daily Rate
+	/// Commute distance in miles.
+	column 'Distance From Home'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Distance From Home
+	/// Education level ordinal (1 Below College .. 5 Doctor).
+	column Education
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Education
+	/// Field of study.
+	column 'Education Field'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Education Field
+	/// Environment satisfaction score (1 Low .. 5 Very High).
+	column 'Environment Satisfaction'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Environment Satisfaction
+	/// Hourly pay rate as published in the HR extract.
+	column 'Hourly Rate'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Hourly Rate
+	/// Job involvement score (1 Low .. 5 Very High).
+	column 'Job Involvement'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Job Involvement
+	/// Career level 1-5.
+	column 'Job Level'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Job Level
+	/// Job satisfaction score (1 Low .. 5 Very High).
+	column 'Job Satisfaction'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Job Satisfaction
+	/// Marital status (Single / Married / Divorced).
+	column 'Marital Status'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Marital Status
+	/// Monthly salary in USD. Compensation KPI.
+	column 'Monthly Income'
+		dataType: int64
+		formatString: "$#,0"
+		summarizeBy: none
+		sourceColumn: Monthly Income
+	/// Monthly rate as published in the HR extract.
+	column 'Monthly Rate'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Monthly Rate
+	/// Number of companies worked before joining.
+	column 'Previous Companies'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Previous Companies
+	/// Whether the worker is on overtime (Yes/No).
+	column Overtime
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Overtime
+	/// Last salary hike percentage.
+	column 'Salary Hike %'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Salary Hike %
+	/// Performance rating (3 Good .. 5 Outstanding).
+	column 'Performance Rating'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Performance Rating
+	/// Relationship satisfaction score (1 Low .. 5 Very High).
+	column 'Relationship Satisfaction'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Relationship Satisfaction
+	/// Stock option grant level 0-3.
+	column 'Stock Option Level'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Stock Option Level
+	/// Total years of work experience.
+	column 'Total Working Years'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Total Working Years
+	/// Training sessions attended last year.
+	column 'Training Last Year'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Training Last Year
+	/// Work-life balance score (1 Bad .. 5 Best).
+	column 'Work Life Balance'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Work Life Balance
+	/// Tenure at the company. Tenure KPI.
+	column 'Years At Company'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Years At Company
+	/// Years in the current role.
+	column 'Years In Current Role'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Years In Current Role
+	/// Years since the last promotion.
+	column 'Years Since Last Promotion'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Years Since Last Promotion
+	/// Years with the current manager.
+	column 'Years With Manager'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Years With Manager
+
+	/// Number of employees in the current filter context.
+	measure 'Headcount' =
+			COUNTROWS ( Employee )
+		formatString: "#,0"
+		displayFolder: Workforce
+	/// Employees recorded as leavers in the current filter context.
+	measure 'Attrition Count' =
+			COUNTIFS ( Employee[Attrition], "Yes" )
+		formatString: "#,0"
+		displayFolder: Attrition
+	/// Share of the filtered workforce that left. Blank-safe via DIVIDE.
+	measure 'Attrition Rate' =
+			DIVIDE ( [Attrition Count], [Headcount] )
+		formatString: "0.0%"
+		displayFolder: Attrition
+	/// Average monthly salary across the filtered workforce.
+	measure 'Avg Monthly Income' =
+			AVERAGE ( Employee[Monthly Income] )
+		formatString: "$#,0"
+		displayFolder: Compensation
+	/// Average age of the filtered workforce.
+	measure 'Avg Age' =
+			AVERAGE ( Employee[Age] )
+		formatString: "0.0"
+		displayFolder: Workforce
+	/// Average years of tenure at the company.
+	measure 'Avg Tenure' =
+			AVERAGE ( Employee[Years At Company] )
+		formatString: "0.0"
+		displayFolder: Workforce
+	/// Share of the filtered workforce working overtime.
+	measure 'Overtime Share' =
+			DIVIDE ( COUNTIFS ( Employee[Overtime], "Yes" ), [Headcount] )
+		formatString: "0.0%"
+		displayFolder: Workforce
+	/// Average job satisfaction score (1-5) across the filtered workforce.
+	measure 'Avg Job Satisfaction' =
+			AVERAGE ( Employee[Job Satisfaction] )
+		formatString: "0.0"
+		displayFolder: Engagement
+
+	partition Employee-9c4e7a18-3b6d-4f25-a9e7-5c8d1f6b2a04 = m
+		mode: import
+		source =
+				let
+				Source = Csv.Document(File.Contents(DataPath), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Age", Int64.Type}, {"Attrition", type text}, {"BusinessTravel", type text}, {"DailyRate", Int64.Type}, {"Department", type text}, {"DistanceFromHome", Int64.Type}, {"Education", Int64.Type}, {"EducationField", type text}, {"EmployeeNumber", Int64.Type}, {"EnvironmentSatisfaction", Int64.Type}, {"Gender", type text}, {"HourlyRate", Int64.Type}, {"JobInvolvement", Int64.Type}, {"JobLevel", Int64.Type}, {"JobRole", type text}, {"JobSatisfaction", Int64.Type}, {"MaritalStatus", type text}, {"MonthlyIncome", Int64.Type}, {"MonthlyRate", Int64.Type}, {"NumCompaniesWorked", Int64.Type}, {"OverTime", type text}, {"PercentSalaryHike", Int64.Type}, {"PerformanceRating", Int64.Type}, {"RelationshipSatisfaction", Int64.Type}, {"StockOptionLevel", Int64.Type}, {"TotalWorkingYears", Int64.Type}, {"TrainingTimesLastYear", Int64.Type}, {"WorkLifeBalance", Int64.Type}, {"YearsAtCompany", Int64.Type}, {"YearsInCurrentRole", Int64.Type}, {"YearsSinceLastPromotion", Int64.Type}, {"YearsWithCurrManager", Int64.Type}}),
+				    #"Removed Constants" = Table.RemoveColumns(#"Changed Type",{"EmployeeCount", "Over18", "StandardHours"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Removed Constants",{{"EmployeeNumber", "Employee Number"}, {"BusinessTravel", "Business Travel"}, {"DailyRate", "Daily Rate"}, {"DistanceFromHome", "Distance From Home"}, {"EducationField", "Education Field"}, {"EnvironmentSatisfaction", "Environment Satisfaction"}, {"HourlyRate", "Hourly Rate"}, {"JobInvolvement", "Job Involvement"}, {"JobLevel", "Job Level"}, {"JobRole", "Job Role"}, {"JobSatisfaction", "Job Satisfaction"}, {"MaritalStatus", "Marital Status"}, {"MonthlyIncome", "Monthly Income"}, {"MonthlyRate", "Monthly Rate"}, {"NumCompaniesWorked", "Previous Companies"}, {"OverTime", "Overtime"}, {"PercentSalaryHike", "Salary Hike %"}, {"PerformanceRating", "Performance Rating"}, {"RelationshipSatisfaction", "Relationship Satisfaction"}, {"StockOptionLevel", "Stock Option Level"}, {"TotalWorkingYears", "Total Working Years"}, {"TrainingTimesLastYear", "Training Last Year"}, {"WorkLifeBalance", "Work Life Balance"}, {"YearsAtCompany", "Years At Company"}, {"YearsInCurrentRole", "Years In Current Role"}, {"YearsSinceLastPromotion", "Years Since Last Promotion"}, {"YearsWithCurrManager", "Years With Manager"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table

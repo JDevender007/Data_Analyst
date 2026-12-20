@@ -1,0 +1,1 @@
+expression DataPath = "D:\Projects\Data_Analyst\06_Power_BI_Dashboards\23_HR_Analytics_Dashboard\Dataset\raw\ibm_hr_attrition.csv" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]

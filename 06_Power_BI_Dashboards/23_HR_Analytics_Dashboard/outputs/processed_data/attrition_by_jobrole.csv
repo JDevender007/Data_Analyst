@@ -1,0 +1,10 @@
+JobRole,headcount,attrition_count,avg_monthly_income,attrition_rate
+Sales Representative,83,33,2626.0,0.39759036144578314
+Laboratory Technician,259,62,3237.17,0.23938223938223938
+Human Resources,52,12,4235.75,0.23076923076923078
+Sales Executive,326,57,6924.28,0.17484662576687116
+Research Scientist,292,47,3239.97,0.16095890410958905
+Manufacturing Director,145,10,7295.14,0.06896551724137931
+Healthcare Representative,131,9,7528.76,0.06870229007633588
+Manager,102,5,17181.68,0.049019607843137254
+Research Director,80,2,16033.55,0.025

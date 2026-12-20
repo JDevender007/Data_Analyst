@@ -1,0 +1,12 @@
+/// HR Analytics semantic model. Grain table: Employee (one row per worker, 1,470 rows) with Department and Job Role dimensions. Measures cover headcount, attrition, compensation and engagement.
+model HRAnalytics
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+	ref table Employee
+	ref table Department
+	ref table JobRole

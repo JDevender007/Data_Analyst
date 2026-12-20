@@ -1,0 +1,39 @@
+/// Job Role dimension: the nine roles of the extract. Job Family is the HR taxonomy
+/// that rolls roles up (Management, Human Resources, Research & Development, Sales);
+/// Role Level separates the single management role from individual contributors.
+table JobRole
+	lineageTag: 7a0e5b24-9f38-4d6c-b125-4c9d8a7f0e48
+
+	/// Job role name. Key of the dimension and the join target for Employee[Job Role].
+	column 'Job Role'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Job Role
+	/// HR taxonomy roll-up of the role: Management, Human Resources, Research & Development or Sales.
+	column 'Job Family'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Job Family
+	/// Management vs Individual Contributor.
+	column 'Role Level'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Role Level
+
+	partition JobRole-8b1f6c35-a049-4e7d-c236-5dae9b8f1f59 = m
+		mode: import
+		source =
+				let
+				Source = Csv.Document(File.Contents(DataPath), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Select Role" = Table.SelectColumns(#"Promoted Headers",{"JobRole"}),
+				    #"Distinct Roles" = Table.Distinct(#"Select Role"),
+				    #"Renamed Columns" = Table.RenameColumns(#"Distinct Roles",{"JobRole", "Job Role"}),
+				    #"Sorted Rows" = Table.Sort(#"Renamed Columns",{"Job Role", Order.Ascending}),
+				    #"Add Job Family" = Table.AddColumn(#"Sorted Rows", "Job Family", each if [Job Role] = "Human Resources" then "Human Resources" else if [Job Role] = "Manager" then "Management" else if List.Contains({"Sales Executive", "Sales Representative"}, [Job Role]) then "Sales" else "Research & Development", type text),
+				    #"Add Role Level" = Table.AddColumn(#"Add Job Family", "Role Level", each if [Job Role] = "Manager" then "Management" else "Individual Contributor", type text)
+				in
+				    #"Add Role Level"
+
+	annotation PBI_ResultType = Table

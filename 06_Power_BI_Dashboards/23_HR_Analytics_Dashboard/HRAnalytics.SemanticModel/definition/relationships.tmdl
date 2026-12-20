@@ -1,0 +1,7 @@
+relationship a1e5d7c3-2f84-4b96-9c07-3d6a8e1f5b22
+	fromColumn: Employee.Department
+	toColumn: Department.Department
+
+relationship b2f6e8d4-3a95-4c07-ad18-4e7b9f2a6c33
+	fromColumn: Employee.'Job Role'
+	toColumn: JobRole.'Job Role'

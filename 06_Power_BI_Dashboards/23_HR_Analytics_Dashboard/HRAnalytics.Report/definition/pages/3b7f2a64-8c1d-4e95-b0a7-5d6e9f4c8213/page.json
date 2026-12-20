@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "3b7f2a64-8c1d-4e95-b0a7-5d6e9f4c8213",
+  "displayName": "HR Dashboard",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

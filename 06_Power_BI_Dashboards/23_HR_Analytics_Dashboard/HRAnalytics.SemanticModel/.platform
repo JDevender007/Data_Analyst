@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "displayName": "HRAnalytics",
+    "type": "SemanticModel"
+  },
+  "config": "{\"logicalId\":\"c4f81a27-9d63-4b5e-8a12-7e6d0c3b9f41\"}"
+}
