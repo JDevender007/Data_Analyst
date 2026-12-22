@@ -1,0 +1,14 @@
+/// Supply chain semantic model. Grain table: OrderLine (one row per order line) with Date, Product, Region and ShippingMode dimensions. Measures cover volume, revenue, profit and delivery reliability.
+model SupplyChain
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+	ref table OrderLine
+	ref table Date
+	ref table Product
+	ref table Region
+	ref table ShippingMode

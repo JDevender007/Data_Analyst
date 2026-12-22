@@ -1,0 +1,15 @@
+relationship 5d2a8f41-9c63-4e07-b8a5-1f7e3d6c2b90
+	fromColumn: OrderLine.'Order Date Key'
+	toColumn: Date.'Date Key'
+
+relationship 8b6e3c19-4a72-4d58-9f01-6c2b5e8a7d34
+	fromColumn: OrderLine.'Product Key'
+	toColumn: Product.'Product Key'
+
+relationship 1c9f5e28-7b43-4a96-8d17-2e5a6c1b9f05
+	fromColumn: OrderLine.'Region Key'
+	toColumn: Region.'Region Key'
+
+relationship 6a4d1b93-2e58-4f70-a6c9-8b3d5e2f1c47
+	fromColumn: OrderLine.'Shipping Mode Key'
+	toColumn: ShippingMode.'Shipping Mode Key'

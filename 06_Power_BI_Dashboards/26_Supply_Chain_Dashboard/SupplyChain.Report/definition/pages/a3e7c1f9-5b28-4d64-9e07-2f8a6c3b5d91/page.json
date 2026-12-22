@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "a3e7c1f9-5b28-4d64-9e07-2f8a6c3b5d91",
+  "displayName": "Supply Chain Dashboard",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

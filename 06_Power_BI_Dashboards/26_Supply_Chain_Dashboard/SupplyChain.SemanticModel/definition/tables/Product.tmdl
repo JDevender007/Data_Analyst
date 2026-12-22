@@ -1,0 +1,41 @@
+/// Product dimension: the 118 products with their category and department,
+/// grouped from the order lines.
+table Product
+	lineageTag: a9f4d2e7-6c31-4b85-9e07-5a8d1f3c6b29
+
+	/// Product card id. Key of the dimension and join target for OrderLine[Product Key].
+	column 'Product Key'
+		dataType: int64
+		isKey
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Product Key
+	/// Product name.
+	column Product
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Product
+	/// Product category.
+	column Category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Category
+	/// Merchandising department.
+	column Department
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Department
+
+	partition Product-7c2e5a91-3f84-4d60-a1b8-9e4c6d2f5a13 = m
+		mode: import
+		source =
+				let
+				Source = Csv.Document(File.Contents(DataPath), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Selected Columns" = Table.SelectColumns(#"Promoted Headers", {"Product Key", "Product", "Category", "Department"}),
+				#"Distinct Rows" = Table.Distinct(#"Selected Columns"),
+				#"Sorted Rows" = Table.Sort(#"Distinct Rows", {{"Product Key", Order.Ascending}})
+				in
+				    #"Sorted Rows"
+
+	annotation PBI_ResultType = Table

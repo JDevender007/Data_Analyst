@@ -1,0 +1,51 @@
+{
+  "name": "title-banner",
+  "visual": {
+    "visualType": "textbox",
+    "query": {
+      "queryState": {}
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Supply Chain Performance ",
+                    "textStyle": {
+                      "fontSize": "24px",
+                      "fontWeight": "bold",
+                      "color": "#1F2937",
+                      "fontFamily": "Segoe UI Semibold"
+                    }
+                  },
+                  {
+                    "value": "— 180,519 order lines · revenue, profit & delivery reliability",
+                    "textStyle": {
+                      "fontSize": "16px",
+                      "fontWeight": "normal",
+                      "color": "#4B5563",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "position": {
+    "x": 18,
+    "y": 18,
+    "width": 1244,
+    "height": 76,
+    "z": 0,
+    "tabOrder": 0
+  },
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json"
+}

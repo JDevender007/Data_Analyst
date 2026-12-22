@@ -1,0 +1,10 @@
+{
+  "order_lines": 180519,
+  "orders": 65752,
+  "total_sales": 36784735.12623,
+  "total_profit": 3966902.9699999997,
+  "profit_margin": 0.1078410094944881,
+  "late_delivery_rate": 0.5482913155955883,
+  "avg_shipping_days": 3.4976539865609713,
+  "avg_delay_days": 0.5658074773292561
+}

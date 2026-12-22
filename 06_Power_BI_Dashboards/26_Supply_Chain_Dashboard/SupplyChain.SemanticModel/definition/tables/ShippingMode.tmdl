@@ -1,0 +1,32 @@
+/// ShippingMode dimension: the four shipping modes with the days each one promises.
+/// Faster modes promise fewer days, which is why they are late more often.
+table ShippingMode
+	lineageTag: d3b7f1a5-8e42-4c69-b0d8-9a5e2f7c4d16
+
+	/// Shipping mode name. Key of the dimension and join target for OrderLine[Shipping Mode Key].
+	column 'Shipping Mode Key'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Shipping Mode Key
+	/// Days the mode promises: Same Day 0, First Class 1, Second Class 2, Standard Class 4.
+	column 'Scheduled Days'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Scheduled Days
+
+	partition ShippingMode-1a6c9e45-7b23-4f80-8d51-3e9b5c2a6f47 = m
+		mode: import
+		source =
+				let
+				Source = Table.FromRows({
+					{"Same Day", 0},
+					{"First Class", 1},
+					{"Second Class", 2},
+					{"Standard Class", 4}
+				}, type table [Shipping Mode Key = text, Scheduled Days = Int64.Type])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

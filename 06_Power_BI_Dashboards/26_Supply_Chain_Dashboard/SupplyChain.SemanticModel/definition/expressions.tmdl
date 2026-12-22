@@ -1,0 +1,1 @@
+expression DataPath = "D:\Projects\Data_Analyst\06_Power_BI_Dashboards\26_Supply_Chain_Dashboard\Dataset\raw\dataCo_supply_chain_curated.csv" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]

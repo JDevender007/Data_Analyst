@@ -1,0 +1,30 @@
+/// Region dimension: the 23 order regions and their macro market (23 rows = 5 markets).
+table Region
+	lineageTag: f6b1e8c3-2a47-4d95-8c60-7e3a5b9d1f28
+
+	/// Order region name. Key of the dimension and join target for OrderLine[Region Key].
+	column 'Region Key'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Region Key
+	/// Macro market the region belongs to (Africa, Europe, LATAM, Pacific Asia, USCA).
+	column Market
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Market
+
+	partition Region-5e9a3c71-8d64-4b02-9f5a-2c7b1e4d6a38 = m
+		mode: import
+		source =
+				let
+				Source = Csv.Document(File.Contents(DataPath), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Selected Columns" = Table.SelectColumns(#"Promoted Headers", {"Order Region", "Market"}),
+				#"Renamed Columns" = Table.RenameColumns(#"Selected Columns", {{"Order Region", "Region Key"}}),
+				#"Distinct Rows" = Table.Distinct(#"Renamed Columns"),
+				#"Sorted Rows" = Table.Sort(#"Distinct Rows", {{"Region Key", Order.Ascending}})
+				in
+				    #"Sorted Rows"
+
+	annotation PBI_ResultType = Table

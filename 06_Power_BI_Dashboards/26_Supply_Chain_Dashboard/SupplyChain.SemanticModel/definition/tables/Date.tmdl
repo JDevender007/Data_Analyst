@@ -1,0 +1,66 @@
+/// Date dimension: every calendar day from the first order (2015-01-01) to the
+/// last shipment (2018-02-06), with year/quarter/month attributes.
+table Date
+	lineageTag: e2c6f9a4-1b58-4d37-8a90-6f3d2e7c1b05
+
+	/// Date as yyyymmdd. Key of the dimension and join target for OrderLine[Order Date Key].
+	column 'Date Key'
+		dataType: int64
+		isKey
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Date Key
+	/// Calendar date.
+	column Date
+		dataType: dateTime
+		formatString: "mm/dd/yyyy"
+		summarizeBy: none
+		sourceColumn: Date
+	/// Calendar year (2015-2018).
+	column Year
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Year
+	/// Calendar quarter (Q1-Q4).
+	column Quarter
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Quarter
+	/// Calendar month number (1-12). Sorts Month Name chronologically.
+	column Month
+		dataType: int64
+		isHidden
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Month
+	/// Full month name, sorted by Month.
+	column 'Month Name'
+		dataType: string
+		sortByColumn: Month
+		summarizeBy: none
+		sourceColumn: Month Name
+	/// Day of month.
+	column Day
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Day
+
+	partition Date-4d8b1e63-9a27-4c50-b7f2-1e6a3d9c5b84 = m
+		mode: import
+		source =
+				let
+				Source = List.Dates(#date(2015,1,1), Duration.Days(#date(2018,2,6) - #date(2015,1,1)) + 1, #duration(1,0,0,0)),
+				#"Converted Table" = Table.FromList(Source, Splitter.SplitByNothing(), {"Date"}, null, ExtraValues.Error),
+				#"Added Date Key" = Table.AddColumn(#"Converted Table", "Date Key", each Number.From(Date.ToText([Date], "yyyyMMdd")), Int64.Type),
+				#"Added Year" = Table.AddColumn(#"Added Date Key", "Year", each Date.Year([Date]), Int64.Type),
+				#"Added Quarter" = Table.AddColumn(#"Added Year", "Quarter", each "Q" & Text.From(Date.QuarterOfYear([Date])), type text),
+				#"Added Month" = Table.AddColumn(#"Added Quarter", "Month", each Date.Month([Date]), Int64.Type),
+				#"Added Month Name" = Table.AddColumn(#"Added Month", "Month Name", each Date.MonthName([Date]), type text),
+				#"Added Day" = Table.AddColumn(#"Added Month Name", "Day", each Date.Day([Date]), Int64.Type),
+				#"Reordered" = Table.ReorderColumns(#"Added Day", {"Date Key", "Date", "Year", "Quarter", "Month", "Month Name", "Day"})
+				in
+				    #"Reordered"
+
+	annotation PBI_ResultType = Table

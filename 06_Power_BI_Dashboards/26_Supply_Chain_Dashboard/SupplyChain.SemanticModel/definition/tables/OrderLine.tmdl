@@ -1,0 +1,155 @@
+/// Order-line grain table: one row per line of the 65,752 DataCo orders
+/// (180,519 lines, 2015-2018). Joins to Date, Product, Region and ShippingMode;
+/// Late Delivery Risk is the 0/1 delivery flag.
+table OrderLine
+	lineageTag: b7e2a5c8-4f19-4d63-9a07-3c8e1b6d5f42
+
+	/// Unique identifier of the order line. Grain of the fact table.
+	column 'Order Line Id'
+		dataType: int64
+		isKey
+		isHidden
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Order Line Id
+	/// Order identifier; an order spans several lines (2.75 on average).
+	column 'Order Id'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Order Id
+	/// Order date as yyyymmdd. Foreign key to the Date dimension. Hidden.
+	column 'Order Date Key'
+		dataType: int64
+		isHidden
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Order Date Key
+	/// Order region name. Foreign key to the Region dimension. Hidden.
+	column 'Region Key'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Region Key
+	/// Product card id. Foreign key to the Product dimension. Hidden.
+	column 'Product Key'
+		dataType: int64
+		isHidden
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Product Key
+	/// Shipping mode. Foreign key to the ShippingMode dimension. Hidden.
+	column 'Shipping Mode Key'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Shipping Mode Key
+	/// Date the order shipped. Not related to the Date dimension (Order Date drives trends).
+	column 'Shipping Date'
+		dataType: dateTime
+		formatString: "mm/dd/yyyy"
+		summarizeBy: none
+		sourceColumn: Shipping Date
+	/// Carrier status: Late delivery, Advance shipping, Shipping on time, Shipping canceled.
+	column 'Delivery Status'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Delivery Status
+	/// 1 when the delivery was late (Delivery Status = Late delivery), else 0.
+	column 'Late Delivery Risk'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Late Delivery Risk
+	/// Actual days between order and shipment.
+	column 'Days Shipping Real'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Days Shipping Real
+	/// Days the shipping mode promised: Same Day 0, First Class 1, Second Class 2, Standard Class 4.
+	column 'Days Shipping Scheduled'
+		dataType: int64
+		formatString: "0"
+		summarizeBy: none
+		sourceColumn: Days Shipping Scheduled
+	/// Units ordered on the line.
+	column Quantity
+		dataType: int64
+		formatString: "#,##0"
+		summarizeBy: none
+		sourceColumn: Quantity
+	/// Line revenue, USD.
+	column Sales
+		dataType: decimal
+		formatString: "$#,##0.00"
+		summarizeBy: none
+		sourceColumn: Sales
+	/// Discount applied to the line, USD.
+	column Discount
+		dataType: decimal
+		formatString: "$#,##0.00"
+		summarizeBy: none
+		sourceColumn: Discount
+	/// Line profit (can be negative), USD.
+	column Profit
+		dataType: decimal
+		formatString: "$#,##0.00"
+		summarizeBy: none
+		sourceColumn: Profit
+
+	/// Number of order lines in the current filter context.
+	measure 'Order Lines' =
+			COUNTROWS ( OrderLine )
+		formatString: "#,##0"
+		displayFolder: Volume
+	/// Distinct orders (an order spans several lines).
+	measure 'Orders' =
+			DISTINCTCOUNT ( OrderLine[Order Id] )
+		formatString: "#,##0"
+		displayFolder: Volume
+	/// Sum of line revenue, shown in millions of USD.
+	measure 'Total Sales' =
+			SUM ( OrderLine[Sales] )
+		formatString: "$#,##0,,"
+		displayFolder: Financial
+	/// Sum of line profit (negative lines drag it down), shown in millions of USD.
+	measure 'Total Profit' =
+			SUM ( OrderLine[Profit] )
+		formatString: "$#,##0,,"
+		displayFolder: Financial
+	/// Profit divided by sales. Blank-safe via DIVIDE.
+	measure 'Profit Margin' =
+			DIVIDE ( [Total Profit], [Total Sales] )
+		formatString: "0.0%"
+		displayFolder: Financial
+	/// Share of order lines delivered late.
+	measure 'Late Delivery Rate' =
+			DIVIDE ( SUM ( OrderLine[Late Delivery Risk] ), [Order Lines] )
+		formatString: "0.0%"
+		displayFolder: Delivery
+	/// Average actual days from order to shipment.
+	measure 'Avg Shipping Days' =
+			AVERAGE ( OrderLine[Days Shipping Real] )
+		formatString: "0.0"
+		displayFolder: Delivery
+	/// Actual minus promised days. Positive means slower than promised.
+	measure 'Avg Delay Days' =
+			AVERAGE ( OrderLine[Days Shipping Real] ) - AVERAGE ( OrderLine[Days Shipping Scheduled] )
+		formatString: "0.0"
+		displayFolder: Delivery
+
+	partition OrderLine-9f3c7b25-6a18-4e94-b0d6-5e2a8c1f7d03 = m
+		mode: import
+		source =
+				let
+				Source = Csv.Document(File.Contents(DataPath), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Order Id", Int64.Type}, {"Order Line Id", Int64.Type}, {"Order Date", type date}, {"Shipping Date", type date}, {"Market", type text}, {"Order Region", type text}, {"Department", type text}, {"Category", type text}, {"Product", type text}, {"Product Key", Int64.Type}, {"Shipping Mode", type text}, {"Delivery Status", type text}, {"Late Delivery Risk", Int64.Type}, {"Days Shipping Real", Int64.Type}, {"Days Shipping Scheduled", Int64.Type}, {"Quantity", Int64.Type}, {"Sales", type number}, {"Discount", type number}, {"Profit", type number}}),
+				#"Added Date Key" = Table.AddColumn(#"Changed Type", "Order Date Key", each Number.From(Date.ToText([Order Date], "yyyyMMdd")), Int64.Type),
+				#"Renamed Columns" = Table.RenameColumns(#"Added Date Key", {{"Order Region", "Region Key"}, {"Shipping Mode", "Shipping Mode Key"}}),
+				#"Reordered" = Table.ReorderColumns(#"Renamed Columns", {"Order Line Id", "Order Id", "Order Date Key", "Region Key", "Product Key", "Shipping Mode Key", "Shipping Date", "Delivery Status", "Late Delivery Risk", "Days Shipping Real", "Days Shipping Scheduled", "Quantity", "Sales", "Discount", "Profit"})
+				in
+				    #"Reordered"
+
+	annotation PBI_ResultType = Table
