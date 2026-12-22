@@ -1,0 +1,19 @@
+{
+  "kpis": {
+    "order_lines": 9994,
+    "orders": 5009,
+    "customers": 793,
+    "total_sales": 2297200.8603,
+    "total_profit": 286397.0217,
+    "profit_margin": 0.12467217240315605,
+    "avg_discount": 0.1562027216329798,
+    "loss_line_share": 0.18721232739643787
+  },
+  "loss_concentration": {
+    "loss_lines": 1871,
+    "loss_line_share": 0.18721232739643787,
+    "loss_amount": -156131.2857,
+    "gross_profit": 442528.3074,
+    "net_profit": 286397.0217
+  }
+}
